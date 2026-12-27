@@ -1,0 +1,58 @@
+# Sharedgraph documentation
+
+[![Documentation CI](https://img.shields.io/github/actions/workflow/status/hector-ae21/ai_sharedgraph-docs/pull-request.yml?branch=v0.x&logo=github&label=docs)](https://github.com/hector-ae21/ai_sharedgraph-docs/actions/workflows/pull-request.yml)
+[![Material for MkDocs](https://img.shields.io/badge/Material_for_MkDocs-9.8.3-526cfe?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+Source for the documentation of
+[Sharedgraph](https://github.com/hector-ae21/ai_sharedgraph), which shares the
+knowledge graph of every project with a team and its AI agents, using only Git.
+
+The published site is at <https://hector-ae21.github.io/ai_sharedgraph-docs/>. The
+current edition is `0.x`, with the alias `latest`. Publication tags share the
+`MAJOR.MINOR` of the version they describe, while their patch number advances
+independently of the package.
+
+## Local development
+
+Prerequisites: Python 3.13 and Node.js 24.
+
+```console
+python -m venv .venv
+.venv/bin/python -m pip install --require-hashes -r requirements.lock
+npm ci
+npx playwright install chromium
+npm run serve
+```
+
+On Windows PowerShell, replace `.venv/bin/` with `.venv/Scripts/`.
+
+Run every check with:
+
+```console
+npm run verify
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the content rules.
+
+## Unresolved output
+
+`TODO(output)` marks a place that still needs real output or a real number. Local
+checks list the markers. A publication fails while any is left.
+
+## Languages
+
+The English pages are under `docs/en/` and publish at the root of the edition.
+The Spanish pages are under `docs/es/`, with the same file names, and publish
+under `es/`. A page without a translation is shown in English with a notice.
+
+## Privacy
+
+The site has no analytics, advertising, cookie banner or remote font request.
+The fonts are served by the
+site itself.
+
+## License
+
+Documentation source and supporting code are available under the
+[MIT License](LICENSE).
