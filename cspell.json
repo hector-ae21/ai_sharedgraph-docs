@@ -1,0 +1,87 @@
+{
+  "version": "0.2",
+  "language": "en,en-US",
+  "import": [
+    "@cspell/dict-es-es/cspell-ext.json"
+  ],
+  "overrides": [
+    {
+      "filename": [
+        "docs/es/**",
+        "mkdocs.yml",
+        "overrides/partials/strings.html",
+        "cspell.json"
+      ],
+      "language": "es,en,en-US",
+      "words": [
+        "github",
+        "gitlab",
+        "sharedgraph",
+        "telemetría",
+        "Constrúyelo",
+        "publícalo",
+        "descartarlos",
+        "Quítalo",
+        "minificado",
+        "publícala",
+        "gemini"
+      ]
+    }
+  ],
+  "useGitignore": true,
+  "ignorePaths": [
+    ".venv/**",
+    "node_modules/**",
+    "overrides/partials/nav-item.html",
+    "overrides/partials/search.html",
+    "package-lock.json",
+    "requirements.lock",
+    "site/**"
+  ],
+  "words": [
+    "Arrechea",
+    "didactika",
+    "glpat",
+    "headerlink",
+    "katex",
+    "AKIA",
+    "fontawesome",
+    "inlinehilite",
+    "javascripts",
+    "Kitsuform",
+    "mkdocs",
+    "networkidle",
+    "Octoform",
+    "objectname",
+    "pousr",
+    "pymdownx",
+    "scrollwrap",
+    "squidfunk",
+    "twemoji",
+    "venv",
+    "WCAG",
+    "extrahead",
+    "Grotesk",
+    "wordmark",
+    "iconbtn",
+    "pageerror",
+    "requestfailed",
+    "endmacro",
+    "equalto",
+    "labelledby",
+    "rejectattr",
+    "sameas",
+    "selectattr",
+    "resilientmq",
+    "soat",
+    "sharedgraph",
+    "Sharedgraph",
+    "SHAREDGRAPH",
+    "graphify",
+    "VIEWPORTS",
+    "claude",
+    "sharedgraphyml",
+    "metajson",
+    "behaviour"
+  ]
+}
