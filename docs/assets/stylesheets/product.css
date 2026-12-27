@@ -1,0 +1,7 @@
+/* The name of this product is too long for the header of a 360px phone at full size. */
+
+@media screen and (min-width: 22.5em) and (max-width: 24em) {
+  .md-header .site-head .site-wordmark b {
+    font-size: 0.8rem;
+  }
+}
