@@ -1,0 +1,203 @@
+---
+title: Share the knowledge graph of every project with your team
+description: Sharedgraph shares the knowledge graph of every project with your team and its AI agents, using only Git.
+hide:
+  - toc
+---
+
+<div class="site-hero" markdown>
+
+<div class="site-hero__copy" markdown>
+
+<p class="site-eyebrow">Knowledge graphs over Git · Sharedgraph 0.x</p>
+
+# One graph of the code <span>for the whole team</span>
+
+<p class="site-lead">Sharedgraph builds the knowledge graph of a project, publishes
+it to a Git repository and lets your team and its AI agents query it. It never
+writes inside your project.</p>
+
+<div class="site-actions" markdown>
+
+[Get started](getting-started/installation.md){ .md-button .md-button--primary }
+[Read the commands](reference/commands.md){ .md-button }
+
+</div>
+
+</div>
+
+<div class="site-preview" markdown>
+
+<div class="site-logo-row" markdown>
+
+![Sharedgraph logo, three nodes connected to a shared center](assets/brand/sharedgraph-logo.svg){ loading=eager }
+
+<p>sharedgraph callers parseConfig --deep</p>
+
+</div>
+
+```text
+callers of parseConfig (graph da755e16cd, 0 behind)
+loadConfig src/config.js:6
+2 startServer src/server.js:4 via loadConfig
+3 main src/app.js:4 via startServer
+= 3 results, tests left out
+```
+
+</div>
+
+</div>
+
+<div class="site-facts" markdown>
+
+<div markdown>**Apache-2.0**<span markdown>License of the tool</span></div>
+<div markdown>**Node.js 24+**<span markdown>Runtime</span></div>
+<div markdown>**Git only**<span markdown>Graphs are stored in a repository</span></div>
+<div markdown>**0.x**<span markdown>Documented line</span></div>
+
+</div>
+
+## Three steps
+
+<div class="site-grid" markdown>
+
+<div class="site-card" markdown>
+
+<span class="site-step-number">01 · Build</span>
+
+### Build from a commit
+
+The graph comes from a clean export of one commit. Uncommitted files never reach
+a shared graph.
+
+</div>
+
+<div class="site-card" markdown>
+
+<span class="site-step-number">02 · Publish</span>
+
+### Store it in Git
+
+Each project has its own branch in a data repository. Nothing else is needed to
+share it.
+
+</div>
+
+<div class="site-card" markdown>
+
+<span class="site-step-number">03 · Query</span>
+
+### Ask who calls what
+
+`callers`, `calls` and `path` answer from the graph and from an exact text search
+of the project.
+
+</div>
+
+</div>
+
+## Safety
+
+<div class="site-grid" markdown>
+
+<div class="site-card" markdown>
+
+### Your project stays untouched
+
+No files, hooks or Git configuration are written inside a project.
+
+</div>
+
+<div class="site-card" markdown>
+
+### A failure does not stop the agent
+
+The session hook always exits 0 and prints nothing when it fails.
+
+</div>
+
+<div class="site-card" markdown>
+
+### Local analysis by default
+
+Nothing goes to an external model unless the `model` of the project allows it.
+There is no telemetry.
+
+</div>
+
+</div>
+
+## Find your way
+
+<div class="site-grid site-grid--two" markdown>
+
+<div class="site-card" markdown>
+
+### Get started
+
+Install, build a first graph and share it.
+
+[Open the installation](getting-started/installation.md)
+
+</div>
+
+<div class="site-card" markdown>
+
+### Guides
+
+Claude Code, the data repository, privacy and troubleshooting.
+
+[Open the Claude Code guide](guides/claude-code.md)
+
+</div>
+
+<div class="site-card" markdown>
+
+### Reference
+
+Commands, configuration, graph format and exit codes.
+
+[Open the reference](reference/commands.md)
+
+</div>
+
+<div class="site-card" markdown>
+
+### Measurements
+
+How the effect of the graph on an agent is measured.
+
+[Open the measurements](measurements/index.md)
+
+</div>
+
+</div>
+
+## Other tools
+
+These tools are separate from Sharedgraph. They manage the settings of a
+repository host from a YAML file.
+
+<div class="site-grid site-grid--two" markdown>
+
+<div class="site-card" markdown>
+
+### GitHub
+
+Octoform has a site of its own.
+
+[Open the Octoform documentation](https://hector-ae21.github.io/octoform-docs/)
+
+</div>
+
+<div class="site-card" markdown>
+
+### GitLab
+
+Kitsuform has a site of its own.
+
+[Open the Kitsuform documentation](https://hector-ae21.github.io/kitsuform-docs/)
+
+</div>
+
+</div>
