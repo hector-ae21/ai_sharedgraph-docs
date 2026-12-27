@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/getting-started/installation/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/getting-started/installation/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/getting-started/installation/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/getting-started/quick-start/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/getting-started/quick-start/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/getting-started/quick-start/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/getting-started/share-with-your-team/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/getting-started/share-with-your-team/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/getting-started/share-with-your-team/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/guides/claude-code/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/guides/claude-code/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/guides/claude-code/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/guides/privacy-and-models/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/guides/privacy-and-models/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/guides/privacy-and-models/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/guides/store-repository/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/guides/store-repository/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/guides/store-repository/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/guides/troubleshooting/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/guides/troubleshooting/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/guides/troubleshooting/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/guides/which-graph-is-used/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/guides/which-graph-is-used/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/guides/which-graph-is-used/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/measurements/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/measurements/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/measurements/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/measurements/method/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/measurements/method/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/measurements/method/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/project/changelog/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/project/changelog/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/project/changelog/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/project/contributing/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/project/contributing/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/project/contributing/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/project/roadmap/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/project/roadmap/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/project/roadmap/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/reference/commands/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/reference/commands/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/reference/commands/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/reference/configuration/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/reference/configuration/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/reference/configuration/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/reference/exit-codes/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/reference/exit-codes/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/reference/exit-codes/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/reference/graph-format/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/reference/graph-format/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xes/reference/graph-format/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/getting-started/installation/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/getting-started/installation/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xgetting-started/installation/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/getting-started/quick-start/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/getting-started/quick-start/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xgetting-started/quick-start/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/getting-started/share-with-your-team/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/getting-started/share-with-your-team/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xgetting-started/share-with-your-team/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/guides/claude-code/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/guides/claude-code/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xguides/claude-code/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/guides/privacy-and-models/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/guides/privacy-and-models/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xguides/privacy-and-models/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/guides/store-repository/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/guides/store-repository/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xguides/store-repository/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/guides/troubleshooting/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/guides/troubleshooting/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xguides/troubleshooting/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/guides/which-graph-is-used/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/guides/which-graph-is-used/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xguides/which-graph-is-used/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/measurements/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/measurements/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xmeasurements/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/measurements/method/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/measurements/method/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xmeasurements/method/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/project/changelog/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/project/changelog/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xproject/changelog/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/project/contributing/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/project/contributing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xproject/contributing/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/project/roadmap/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/project/roadmap/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xproject/roadmap/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/reference/commands/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/reference/commands/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xreference/commands/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/reference/configuration/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/reference/configuration/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xreference/configuration/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/reference/exit-codes/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/reference/exit-codes/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xreference/exit-codes/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/reference/graph-format/</loc>
+        <lastmod>2026-12-27</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.x/es/reference/graph-format/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/0.xreference/graph-format/"/>
+    </url>
+</urlset>
