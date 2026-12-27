@@ -1,18 +1,26 @@
 ---
 title: Roadmap
-description: What the first version of Sharedgraph has to meet before its release.
+description: What Sharedgraph does not do yet and what is being studied.
 ---
 
 # Roadmap
 
-## 0.1.0
+## What 0.1.0 does not do
 
-The first version is in development. It contains the
-[commands](../reference/commands.md) and the
-[Claude Code plugin](../guides/claude-code.md). It is done when:
+- It builds graphs only with graphify.
+- `setup` installs it only into Claude Code.
+- The only external model that a project can allow is Gemini.
+- It does not build or publish graphs by itself. Someone runs `build` and `publish`; the
+  session hook of the plugin only fetches what is published.
+- A store keeps one graph for each project, the latest one published, with no history of
+  earlier ones.
+- There is no command to remove a project from a store. Edit `sharedgraph.yml` by hand.
 
-- It works from zero on Windows and Linux, with GitHub and with a local bare
-  repository.
-- It is tested against no network, no permission, a corrupt graph, two publishers
-  at once and a wrong format version.
-- The [measurements](../measurements/index.md) are repeated with the real command.
+## Being studied
+
+No date and no commitment.
+
+- Limiting `callers` to a folder of the project. In the
+  [measurements](../measurements/index.md#where-it-does-not-help), a Hugo question asked for
+  the callers inside one package, the graph also listed callers outside it, and the model did
+  not always discard them.

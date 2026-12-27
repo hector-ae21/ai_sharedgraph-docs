@@ -1,18 +1,26 @@
 ---
 title: Hoja de ruta
-description: Lo que tiene que cumplir la primera versión de Sharedgraph antes de publicarse.
+description: Lo que Sharedgraph todavía no hace y lo que se está estudiando.
 ---
 
 # Hoja de ruta { #roadmap }
 
-## 0.1.0 { #010 }
+## Lo que la 0.1.0 no hace { #what-010-does-not-do }
 
-La primera versión está en desarrollo. Incluye los
-[comandos](../reference/commands.md) y el
-[plugin de Claude Code](../guides/claude-code.md). Estará terminada cuando:
+- Solo construye grafos con graphify.
+- `setup` solo lo instala en Claude Code.
+- El único modelo externo que un proyecto puede permitir es Gemini.
+- No construye ni publica grafos por sí solo. Alguien ejecuta `build` y `publish`; el hook de
+  sesión del plugin solo descarga lo publicado.
+- Un almacén guarda un grafo por proyecto, el último publicado, sin historial de los
+  anteriores.
+- No hay ningún comando para quitar un proyecto de un almacén. Edita `sharedgraph.yml` a mano.
 
-- Funcione desde cero en Windows y Linux, con GitHub y con un repositorio local
-  sin árbol de trabajo.
-- Esté probada sin red, sin permisos, con un grafo corrupto, con dos personas
-  publicando a la vez y con una versión de formato incorrecta.
-- Las [mediciones](../measurements/index.md) se repitan con el comando real.
+## En estudio { #being-studied }
+
+Sin fecha y sin compromiso.
+
+- Limitar `callers` a una carpeta del proyecto. En las
+  [mediciones](../measurements/index.md#where-it-does-not-help), una pregunta sobre Hugo pedía
+  quién llama dentro de un paquete, el grafo listaba también llamadas de fuera y el modelo no
+  siempre las descartó.
