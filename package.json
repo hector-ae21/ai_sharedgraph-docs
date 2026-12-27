@@ -16,6 +16,8 @@
     "test": "node --test test/*.test.mjs",
     "validate:examples": "node scripts/validate-examples.mjs",
     "validate:pins": "node scripts/validate-pins.mjs",
+    "measurements": "node scripts/measurements.mjs",
+    "validate:measurements": "node scripts/measurements.mjs --check",
     "validate:workflows": "node scripts/validate-workflows.mjs",
     "validate:secrets": "node scripts/scan-secrets.mjs",
     "validate:ux": "node scripts/validate-ux.mjs",
@@ -23,7 +25,7 @@
     "validate:links": "node scripts/validate-links.mjs",
     "validate:privacy": "node scripts/validate-privacy.mjs",
     "validate:a11y": "node scripts/validate-a11y.mjs",
-    "verify": "npm run lint:markdown && npm run lint:spelling && npm test && npm run validate:examples && npm run validate:pins && npm run validate:markers && npm run validate:workflows && npm run validate:secrets && npm run build && npm run validate:ux && npm run validate:html && npm run validate:links && npm run validate:privacy && npm run validate:a11y",
+    "verify": "npm run lint:markdown && npm run lint:spelling && npm test && npm run validate:examples && npm run validate:pins && npm run validate:markers && npm run validate:measurements && npm run validate:workflows && npm run validate:secrets && npm run build && npm run validate:ux && npm run validate:html && npm run validate:links && npm run validate:privacy && npm run validate:a11y",
     "validate:markers": "node scripts/validate-markers.mjs"
   },
   "devDependencies": {

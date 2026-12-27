@@ -46,6 +46,35 @@ hint: Build main and publish that, or use --force.
 
 Construye la rama indicada y publícala, o usa `--force`.
 
+## Se cambió el nombre de un repositorio { #a-repository-was-renamed }
+
+Un grafo se publica con la dirección de su proyecto. Después de cambiar el nombre del repositorio,
+y cuando el almacén lista la dirección nueva, `status` dice que el grafo del almacén es de la
+antigua, y `pull` no lo usa:
+
+```text
+store: https://github.com/acme/graphs.git has a graph of the old address github.com/acme/app; build and publish it again
+```
+
+```text
+graph.missing: The published graph belongs to the old address github.com/acme/app.
+hint: Run sharedgraph build and sharedgraph publish.
+```
+
+Construye y publica de nuevo. `publish` sustituye el grafo antiguo y lo dice:
+
+```text
+warning: The graph in the store belonged to github.com/acme/app and was replaced.
+Published app at 4c856a80e2
+```
+
+## `measure` no puede leer las preguntas { #measure-cannot-read-the-questions }
+
+```text
+config.invalid: Cannot read ~/code/app\nothing.yml.
+hint: Check that the file exists and can be read.
+```
+
 ## El fichero de configuración no es válido { #the-configuration-file-is-not-valid }
 
 `status` falla con el motivo, y `doctor` lo indica una sola vez:

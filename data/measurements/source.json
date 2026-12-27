@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-27",
+  "commit": "c242d47",
+  "graphify": "0.9.134",
+  "claudeCode": "2.1.296",
+  "models": {
+    "haiku": "claude-haiku-5-5",
+    "sonnet": "claude-sonnet-5-6"
+  },
+  "questions": {
+    "base": {
+      "total": 36
+    },
+    "wide": {
+      "total": 18
+    }
+  },
+  "projects": [
+    {
+      "name": "express",
+      "set": "base",
+      "url": "https://github.com/expressjs/express",
+      "commit": "43fca52d28a422c8be48fd489cbd4f2d6152bab6"
+    },
+    {
+      "name": "flask",
+      "set": "base",
+      "url": "https://github.com/pallets/flask",
+      "commit": "49943b5a94413a530761350f04e896f76e8d620e"
+    },
+    {
+      "name": "ripgrep",
+      "set": "base",
+      "url": "https://github.com/BurntSushi/ripgrep",
+      "commit": "496a9db8afade4e21334133af92fabff15f7cf4e"
+    },
+    {
+      "name": "gin",
+      "set": "base",
+      "url": "https://github.com/gin-gonic/gin",
+      "commit": "83c3daf63456e7c05774e27678c345cad2f11a8d"
+    },
+    {
+      "name": "guzzle",
+      "set": "base",
+      "url": "https://github.com/guzzle/guzzle",
+      "commit": "69dc6662a952afe802faaf64798b6c3da5697fda"
+    },
+    {
+      "name": "octoform",
+      "set": "base",
+      "url": "https://github.com/hector-ae21/octoform",
+      "commit": "a1de2620807528f7b8fb3b3de7f4e4568ccabf23"
+    },
+    {
+      "name": "django",
+      "set": "wide",
+      "url": "https://github.com/django/django",
+      "commit": "bb4be85f88aa6535bcebf2cf2f7ea5661d8b45b5"
+    },
+    {
+      "name": "laravel",
+      "set": "wide",
+      "url": "https://github.com/laravel/framework",
+      "commit": "c01873ecd74dbc98b7cdff1fbbd6ffde9b792292"
+    },
+    {
+      "name": "hugo",
+      "set": "wide",
+      "url": "https://github.com/gohugoio/hugo",
+      "commit": "a6bbad4293536ad2ce1d22e36deef122e5a8ae11"
+    }
+  ]
+}

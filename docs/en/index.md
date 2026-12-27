@@ -57,6 +57,16 @@ loadConfig src/config.js:6
 
 </div>
 
+## Measured
+
+<!-- measurements:home:start -->
+
+On three large public projects, Claude Code used fewer tokens with Sharedgraph than without
+a graph (26% fewer with Haiku and 36% fewer with Sonnet), and no difference in correct answers is shown.
+[See the measurements](measurements/index.md).
+
+<!-- measurements:home:end -->
+
 ## Three steps
 
 <div class="site-grid" markdown>
@@ -165,7 +175,7 @@ Commands, configuration, graph format and exit codes.
 
 ### Measurements
 
-How the effect of the graph on an agent is measured.
+What an agent spent with and without the graph, and where it does not help.
 
 [Open the measurements](measurements/index.md)
 

@@ -46,6 +46,35 @@ hint: Build main and publish that, or use --force.
 
 Build the listed branch and publish that, or use `--force`.
 
+## A repository was renamed
+
+A graph is published under the address of its project. After the repository is renamed, and
+the store lists its new address, `status` says that the graph in the store belongs to the old
+one, and `pull` does not use it:
+
+```text
+store: https://github.com/acme/graphs.git has a graph of the old address github.com/acme/app; build and publish it again
+```
+
+```text
+graph.missing: The published graph belongs to the old address github.com/acme/app.
+hint: Run sharedgraph build and sharedgraph publish.
+```
+
+Build and publish again. `publish` replaces the old graph and says so:
+
+```text
+warning: The graph in the store belonged to github.com/acme/app and was replaced.
+Published app at 4c856a80e2
+```
+
+## `measure` cannot read the questions
+
+```text
+config.invalid: Cannot read ~/code/app\nothing.yml.
+hint: Check that the file exists and can be read.
+```
+
 ## The configuration file is not valid
 
 `status` fails with the reason, and `doctor` reports it once:

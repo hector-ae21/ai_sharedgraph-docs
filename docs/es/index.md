@@ -57,6 +57,16 @@ loadConfig src/config.js:6
 
 </div>
 
+## Medido { #measured }
+
+<!-- measurements:home:start -->
+
+En tres proyectos públicos grandes, Claude Code gastó menos tokens con Sharedgraph que sin
+grafo (un 26 % menos con Haiku y un 36 % menos con Sonnet), y no se observa ninguna diferencia en las respuestas correctas.
+[Ver las mediciones](measurements/index.md).
+
+<!-- measurements:home:end -->
+
 ## Tres pasos { #three-steps }
 
 <div class="site-grid" markdown>
@@ -165,7 +175,7 @@ Comandos, configuración, formato del grafo y códigos de salida.
 
 ### Mediciones { #measurements }
 
-Cómo se mide el efecto del grafo en un agente.
+Qué gastó un agente con y sin el grafo, y dónde no ayuda.
 
 [Abrir las mediciones](measurements/index.md)
 
