@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="200" viewBox="0 0 360 200" role="img" aria-label="Respuestas totalmente correctas por proyecto, Sonnet" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">
+<text x="0" y="16" font-size="14" font-weight="600" fill="#1f2328">Respuestas totalmente</text>
+<text x="0" y="34" font-size="14" font-weight="600" fill="#1f2328">correctas por proyecto, Sonnet</text>
+<g transform="translate(0 18)">
+<rect x="0" y="31" width="10" height="10" rx="3" fill="#8b8d91"/>
+<text x="16" y="40" fill="#59636e">Sin grafo</text>
+<rect x="150" y="31" width="10" height="10" rx="3" fill="#2a78d6"/>
+<text x="166" y="40" fill="#59636e">Con Sharedgraph</text>
+<text x="120" y="77" text-anchor="end" fill="#1f2328">django</text>
+<path d="M130 62h181.9a5 5 0 0 1 0 10h-181.9z" fill="#8b8d91"/>
+<text x="322.9" y="71" font-size="11" fill="#59636e">30/30</text>
+<path d="M130 74h181.9a5 5 0 0 1 0 10h-181.9z" fill="#2a78d6"/>
+<text x="322.9" y="83" font-size="11" fill="#59636e">30/30</text>
+<text x="120" y="117" text-anchor="end" fill="#1f2328">hugo</text>
+<path d="M130 102h156.9a5 5 0 0 1 0 10h-156.9z" fill="#8b8d91"/>
+<text x="297.9" y="111" font-size="11" fill="#59636e">26/30</text>
+<path d="M130 114h169.4a5 5 0 0 1 0 10h-169.4z" fill="#2a78d6"/>
+<text x="310.4" y="123" font-size="11" fill="#59636e">28/30</text>
+<text x="120" y="157" text-anchor="end" fill="#1f2328">laravel</text>
+<path d="M130 142h169.4a5 5 0 0 1 0 10h-169.4z" fill="#8b8d91"/>
+<text x="310.4" y="151" font-size="11" fill="#59636e">28/30</text>
+<path d="M130 154h181.9a5 5 0 0 1 0 10h-181.9z" fill="#2a78d6"/>
+<text x="322.9" y="163" font-size="11" fill="#59636e">30/30</text>
+</g>
+</svg>

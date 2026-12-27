@@ -1,0 +1,15 @@
+[project]
+name = "ai_sharedgraph-docs"
+version = "0.1.0"
+description = "Professional, versioned documentation for Sharedgraph"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "mike==2.2.0",
+  "mkdocs-material==9.8.3",
+  "mkdocs-static-i18n==1.3.1",
+]
+
+[tool.pip-tools]
+generate-hashes = true
+strip-extras = true
+

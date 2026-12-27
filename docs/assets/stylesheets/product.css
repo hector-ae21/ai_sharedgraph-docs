@@ -1,0 +1,22 @@
+/* Each chart has a narrow variant, so that its text stays readable on a phone. Both rules only
+   hide, so the rules of the theme for #only-light and #only-dark still apply. */
+
+@media screen and (max-width: 37.4375em) {
+  .md-typeset img.site-chart {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 37.5em) {
+  .md-typeset img.site-chart-narrow {
+    display: none;
+  }
+}
+
+/* The name of this product is too long for the header of a 360px phone at full size. */
+
+@media screen and (min-width: 22.5em) and (max-width: 24em) {
+  .md-header .site-head .site-wordmark b {
+    font-size: 0.8rem;
+  }
+}

@@ -1,0 +1,3429 @@
+{
+  "bootstrap": {
+    "seed": 20261227,
+    "resamples": 10000,
+    "unit": "question",
+    "level": 0.95
+  },
+  "sets": [
+    {
+      "set": "base",
+      "model": "haiku",
+      "rounds": 5,
+      "questions": 36,
+      "runs": 540,
+      "modes": {
+        "none": {
+          "runs": 180,
+          "failed": 0,
+          "correct": 175,
+          "shellRuns": 8,
+          "meanTokens": 79601.644444,
+          "medianTokens": 51253,
+          "meanCostUsd": 0.00197,
+          "meanToolCalls": 2.7
+        },
+        "engine": {
+          "runs": 180,
+          "failed": 0,
+          "correct": 171,
+          "shellRuns": 56,
+          "meanTokens": 73188.666667,
+          "medianTokens": 73729,
+          "meanCostUsd": 0.002187,
+          "meanToolCalls": 2.327778
+        },
+        "sharedgraph": {
+          "runs": 180,
+          "failed": 0,
+          "correct": 177,
+          "shellRuns": 69,
+          "meanTokens": 66086.388889,
+          "medianTokens": 49326,
+          "meanCostUsd": 0.001568,
+          "meanToolCalls": 2.116667
+        }
+      },
+      "byType": {
+        "callees": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 27,
+            "shellRuns": 1,
+            "meanTokens": 85948.7,
+            "medianTokens": 73683,
+            "meanCostUsd": 0.002003,
+            "meanToolCalls": 2.466667
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 26,
+            "shellRuns": 4,
+            "meanTokens": 81337.066667,
+            "medianTokens": 74192,
+            "meanCostUsd": 0.002361,
+            "meanToolCalls": 2.233333
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 28,
+            "shellRuns": 7,
+            "meanTokens": 91019.833333,
+            "medianTokens": 74888,
+            "meanCostUsd": 0.002201,
+            "meanToolCalls": 2.766667
+          }
+        },
+        "callers": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 29,
+            "shellRuns": 4,
+            "meanTokens": 74292.9,
+            "medianTokens": 49265.5,
+            "meanCostUsd": 0.00196,
+            "meanToolCalls": 3.366667
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 27,
+            "shellRuns": 2,
+            "meanTokens": 74453.466667,
+            "medianTokens": 74101,
+            "meanCostUsd": 0.002354,
+            "meanToolCalls": 3.133333
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 29,
+            "shellRuns": 4,
+            "meanTokens": 74734.7,
+            "medianTokens": 49553,
+            "meanCostUsd": 0.002074,
+            "meanToolCalls": 3.433333
+          }
+        },
+        "impact": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 29,
+            "shellRuns": 3,
+            "meanTokens": 158105,
+            "medianTokens": 144625,
+            "meanCostUsd": 0.003918,
+            "meanToolCalls": 6.266667
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 28,
+            "shellRuns": 24,
+            "meanTokens": 105544.333333,
+            "medianTokens": 102082,
+            "meanCostUsd": 0.003314,
+            "meanToolCalls": 4.1
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 30,
+            "meanTokens": 74957.566667,
+            "medianTokens": 74392,
+            "meanCostUsd": 0.001909,
+            "meanToolCalls": 2.466667
+          }
+        },
+        "locate": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 0,
+            "meanTokens": 47748.2,
+            "medianTokens": 47653,
+            "meanCostUsd": 0.000847,
+            "meanToolCalls": 1.2
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 5,
+            "meanTokens": 49444.133333,
+            "medianTokens": 48466.5,
+            "meanCostUsd": 0.001117,
+            "meanToolCalls": 1.2
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 1,
+            "meanTokens": 52180.366667,
+            "medianTokens": 47970.5,
+            "meanCostUsd": 0.000979,
+            "meanToolCalls": 1.366667
+          }
+        },
+        "negative": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 0,
+            "meanTokens": 47912.5,
+            "medianTokens": 47821,
+            "meanCostUsd": 0.000851,
+            "meanToolCalls": 1.1
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 0,
+            "meanTokens": 48720.5,
+            "medianTokens": 48603.5,
+            "meanCostUsd": 0.001164,
+            "meanToolCalls": 1.1
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 0,
+            "meanTokens": 48144.733333,
+            "medianTokens": 48115,
+            "meanCostUsd": 0.00094,
+            "meanToolCalls": 1
+          }
+        },
+        "path": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 0,
+            "meanTokens": 63602.566667,
+            "medianTokens": 63101.5,
+            "meanCostUsd": 0.002241,
+            "meanToolCalls": 1.8
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 21,
+            "meanTokens": 79632.5,
+            "medianTokens": 76514.5,
+            "meanCostUsd": 0.002814,
+            "meanToolCalls": 2.2
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 27,
+            "meanTokens": 55481.133333,
+            "medianTokens": 48427,
+            "meanCostUsd": 0.001304,
+            "meanToolCalls": 1.666667
+          }
+        }
+      },
+      "byProject": {
+        "express": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 27,
+            "shellRuns": 0,
+            "meanTokens": 72230,
+            "medianTokens": 48570,
+            "meanCostUsd": 0.00147,
+            "meanToolCalls": 2.5
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 28,
+            "shellRuns": 11,
+            "meanTokens": 68355.366667,
+            "medianTokens": 73582.5,
+            "meanCostUsd": 0.001756,
+            "meanToolCalls": 1.866667
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 28,
+            "shellRuns": 10,
+            "meanTokens": 56869.3,
+            "medianTokens": 48518,
+            "meanCostUsd": 0.001381,
+            "meanToolCalls": 1.633333
+          }
+        },
+        "flask": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 0,
+            "meanTokens": 71067.6,
+            "medianTokens": 49010.5,
+            "meanCostUsd": 0.001466,
+            "meanToolCalls": 2.333333
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 10,
+            "meanTokens": 63607.6,
+            "medianTokens": 50069,
+            "meanCostUsd": 0.00158,
+            "meanToolCalls": 1.8
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 10,
+            "meanTokens": 59264.333333,
+            "medianTokens": 49175.5,
+            "meanCostUsd": 0.00123,
+            "meanToolCalls": 1.666667
+          }
+        },
+        "gin": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 1,
+            "meanTokens": 89138.033333,
+            "medianTokens": 77489,
+            "meanCostUsd": 0.002169,
+            "meanToolCalls": 3.2
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 28,
+            "shellRuns": 10,
+            "meanTokens": 85978.233333,
+            "medianTokens": 78854.5,
+            "meanCostUsd": 0.00235,
+            "meanToolCalls": 3.066667
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 10,
+            "meanTokens": 83473.333333,
+            "medianTokens": 72947.5,
+            "meanCostUsd": 0.001997,
+            "meanToolCalls": 3
+          }
+        },
+        "guzzle": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 0,
+            "meanTokens": 76825.266667,
+            "medianTokens": 61810.5,
+            "meanCostUsd": 0.002256,
+            "meanToolCalls": 2.2
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 5,
+            "meanTokens": 64514.033333,
+            "medianTokens": 65742,
+            "meanCostUsd": 0.002651,
+            "meanToolCalls": 1.8
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 7,
+            "meanTokens": 63292.266667,
+            "medianTokens": 49710.5,
+            "meanCostUsd": 0.001429,
+            "meanToolCalls": 1.9
+          }
+        },
+        "octoform": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 28,
+            "shellRuns": 7,
+            "meanTokens": 98671.066667,
+            "medianTokens": 54863,
+            "meanCostUsd": 0.002769,
+            "meanToolCalls": 4.1
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 25,
+            "shellRuns": 18,
+            "meanTokens": 85227.633333,
+            "medianTokens": 67927.5,
+            "meanCostUsd": 0.002784,
+            "meanToolCalls": 3.433333
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 29,
+            "shellRuns": 20,
+            "meanTokens": 71245.366667,
+            "medianTokens": 49883.5,
+            "meanCostUsd": 0.001805,
+            "meanToolCalls": 2.733333
+          }
+        },
+        "ripgrep": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 0,
+            "meanTokens": 69677.9,
+            "medianTokens": 49020.5,
+            "meanCostUsd": 0.001689,
+            "meanToolCalls": 1.866667
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 2,
+            "meanTokens": 71449.133333,
+            "medianTokens": 61706,
+            "meanCostUsd": 0.002003,
+            "meanToolCalls": 2
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 12,
+            "meanTokens": 62373.733333,
+            "medianTokens": 49168,
+            "meanCostUsd": 0.001565,
+            "meanToolCalls": 1.766667
+          }
+        }
+      },
+      "byQuestion": {
+        "express-01": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48497.6,
+            "medianTokens": 48516,
+            "meanCostUsd": 0.001041,
+            "meanToolCalls": 1.6
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 1,
+            "meanTokens": 63987.4,
+            "medianTokens": 61063,
+            "meanCostUsd": 0.002557,
+            "meanToolCalls": 1.4
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 51102,
+            "medianTokens": 48836,
+            "meanCostUsd": 0.001564,
+            "meanToolCalls": 1.6
+          }
+        },
+        "express-02": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 2,
+            "shellRuns": 0,
+            "meanTokens": 67718.6,
+            "medianTokens": 72417,
+            "meanCostUsd": 0.001293,
+            "meanToolCalls": 1.8
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 3,
+            "shellRuns": 0,
+            "meanTokens": 68950.4,
+            "medianTokens": 73681,
+            "meanCostUsd": 0.001534,
+            "meanToolCalls": 1.8
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 3,
+            "shellRuns": 0,
+            "meanTokens": 70646.4,
+            "medianTokens": 73050,
+            "meanCostUsd": 0.001895,
+            "meanToolCalls": 2
+          }
+        },
+        "express-03": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 146266.8,
+            "medianTokens": 151422,
+            "meanCostUsd": 0.002806,
+            "meanToolCalls": 5.4
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 91303.8,
+            "medianTokens": 101003,
+            "meanCostUsd": 0.002479,
+            "meanToolCalls": 3
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 75032.8,
+            "medianTokens": 74905,
+            "meanCostUsd": 0.001943,
+            "meanToolCalls": 2.2
+          }
+        },
+        "express-04": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 74882.8,
+            "medianTokens": 75595,
+            "meanCostUsd": 0.001835,
+            "meanToolCalls": 3
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 88770.6,
+            "medianTokens": 98521,
+            "meanCostUsd": 0.001792,
+            "meanToolCalls": 2.6
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 48061,
+            "medianTokens": 47987,
+            "meanCostUsd": 0.000927,
+            "meanToolCalls": 1.2
+          }
+        },
+        "express-05": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 47860.4,
+            "medianTokens": 48028,
+            "meanCostUsd": 0.000857,
+            "meanToolCalls": 1.6
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48432,
+            "medianTokens": 48432,
+            "meanCostUsd": 0.000999,
+            "meanToolCalls": 1
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48224.8,
+            "medianTokens": 48307,
+            "meanCostUsd": 0.000932,
+            "meanToolCalls": 1.8
+          }
+        },
+        "express-06": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48153.8,
+            "medianTokens": 48305,
+            "meanCostUsd": 0.000989,
+            "meanToolCalls": 1.6
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48688,
+            "medianTokens": 48630,
+            "meanCostUsd": 0.001175,
+            "meanToolCalls": 1.4
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48148.8,
+            "medianTokens": 48149,
+            "meanCostUsd": 0.001028,
+            "meanToolCalls": 1
+          }
+        },
+        "flask-01": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 58652.2,
+            "medianTokens": 49129,
+            "meanCostUsd": 0.001236,
+            "meanToolCalls": 2
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 69159.4,
+            "medianTokens": 74081,
+            "meanCostUsd": 0.001662,
+            "meanToolCalls": 2
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 49262,
+            "medianTokens": 49307,
+            "meanCostUsd": 0.001144,
+            "meanToolCalls": 1.8
+          }
+        },
+        "flask-02": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 72853.2,
+            "medianTokens": 72839,
+            "meanCostUsd": 0.001415,
+            "meanToolCalls": 2
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 64260.2,
+            "medianTokens": 74096,
+            "meanCostUsd": 0.001609,
+            "meanToolCalls": 1.6
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 73472,
+            "medianTokens": 73535,
+            "meanCostUsd": 0.00153,
+            "meanToolCalls": 2
+          }
+        },
+        "flask-03": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 150816.4,
+            "medianTokens": 155196,
+            "meanCostUsd": 0.00344,
+            "meanToolCalls": 6.8
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 90994,
+            "medianTokens": 101170,
+            "meanCostUsd": 0.002294,
+            "meanToolCalls": 2.8
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 83280,
+            "medianTokens": 73533,
+            "meanCostUsd": 0.001664,
+            "meanToolCalls": 2.4
+          }
+        },
+        "flask-04": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48596.6,
+            "medianTokens": 48603,
+            "meanCostUsd": 0.001128,
+            "meanToolCalls": 1.2
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 60153.6,
+            "medianTokens": 50080,
+            "meanCostUsd": 0.001641,
+            "meanToolCalls": 2.4
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 53459.2,
+            "medianTokens": 48692,
+            "meanCostUsd": 0.001265,
+            "meanToolCalls": 1.8
+          }
+        },
+        "flask-05": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 47637.2,
+            "medianTokens": 47653,
+            "meanCostUsd": 0.000785,
+            "meanToolCalls": 1
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48439.2,
+            "medianTokens": 48458,
+            "meanCostUsd": 0.001223,
+            "meanToolCalls": 1
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 47922.4,
+            "medianTokens": 47918,
+            "meanCostUsd": 0.00086,
+            "meanToolCalls": 1
+          }
+        },
+        "flask-06": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 47850,
+            "medianTokens": 47828,
+            "meanCostUsd": 0.000792,
+            "meanToolCalls": 1
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48639.2,
+            "medianTokens": 48640,
+            "meanCostUsd": 0.001048,
+            "meanToolCalls": 1
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48190.4,
+            "medianTokens": 48179,
+            "meanCostUsd": 0.00092,
+            "meanToolCalls": 1
+          }
+        },
+        "gin-01": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 1,
+            "meanTokens": 113631.8,
+            "medianTokens": 107579,
+            "meanCostUsd": 0.003375,
+            "meanToolCalls": 6.2
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 109400.6,
+            "medianTokens": 108948,
+            "meanCostUsd": 0.003663,
+            "meanToolCalls": 6
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 108556.6,
+            "medianTokens": 108660,
+            "meanCostUsd": 0.003362,
+            "meanToolCalls": 6
+          }
+        },
+        "gin-02": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 136190.8,
+            "medianTokens": 126115,
+            "meanCostUsd": 0.003135,
+            "meanToolCalls": 4.4
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 3,
+            "shellRuns": 0,
+            "meanTokens": 122316.2,
+            "medianTokens": 126803,
+            "meanCostUsd": 0.003048,
+            "meanToolCalls": 3.8
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 148600.4,
+            "medianTokens": 151947,
+            "meanCostUsd": 0.003484,
+            "meanToolCalls": 5
+          }
+        },
+        "gin-03": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 119363.4,
+            "medianTokens": 128976,
+            "meanCostUsd": 0.003131,
+            "meanToolCalls": 4.8
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 4,
+            "meanTokens": 107265.6,
+            "medianTokens": 106671,
+            "meanCostUsd": 0.003201,
+            "meanToolCalls": 4
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 74239.2,
+            "medianTokens": 74540,
+            "meanCostUsd": 0.001744,
+            "meanToolCalls": 2.6
+          }
+        },
+        "gin-04": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 70188.8,
+            "medianTokens": 75362,
+            "meanCostUsd": 0.001736,
+            "meanToolCalls": 1.8
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 79596.2,
+            "medianTokens": 74121,
+            "meanCostUsd": 0.001874,
+            "meanToolCalls": 2.2
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 53555,
+            "medianTokens": 49366,
+            "meanCostUsd": 0.00116,
+            "meanToolCalls": 1.6
+          }
+        },
+        "gin-05": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 47625,
+            "medianTokens": 47622,
+            "meanCostUsd": 0.000805,
+            "meanToolCalls": 1
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 1,
+            "meanTokens": 48609.8,
+            "medianTokens": 48409,
+            "meanCostUsd": 0.001039,
+            "meanToolCalls": 1.2
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 67886.2,
+            "medianTokens": 72812,
+            "meanCostUsd": 0.001373,
+            "meanToolCalls": 1.8
+          }
+        },
+        "gin-06": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 47828.4,
+            "medianTokens": 47822,
+            "meanCostUsd": 0.000833,
+            "meanToolCalls": 1
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48681,
+            "medianTokens": 48560,
+            "meanCostUsd": 0.001276,
+            "meanToolCalls": 1.2
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48002.6,
+            "medianTokens": 47993,
+            "meanCostUsd": 0.000858,
+            "meanToolCalls": 1
+          }
+        },
+        "guzzle-01": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 49221.6,
+            "medianTokens": 49261,
+            "meanCostUsd": 0.001039,
+            "meanToolCalls": 2
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 55420,
+            "medianTokens": 50085,
+            "meanCostUsd": 0.001533,
+            "meanToolCalls": 2.4
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 59008.4,
+            "medianTokens": 49578,
+            "meanCostUsd": 0.001348,
+            "meanToolCalls": 2
+          }
+        },
+        "guzzle-02": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 94813.2,
+            "medianTokens": 99415,
+            "meanCostUsd": 0.001882,
+            "meanToolCalls": 2.8
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 1,
+            "meanTokens": 71980.4,
+            "medianTokens": 75706,
+            "meanCostUsd": 0.001955,
+            "meanToolCalls": 2.2
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 79919.2,
+            "medianTokens": 74909,
+            "meanCostUsd": 0.001681,
+            "meanToolCalls": 2.2
+          }
+        },
+        "guzzle-03": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 143897.6,
+            "medianTokens": 152662,
+            "meanCostUsd": 0.003086,
+            "meanToolCalls": 5.2
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 4,
+            "meanTokens": 84419.4,
+            "medianTokens": 82122,
+            "meanCostUsd": 0.002914,
+            "meanToolCalls": 3.2
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 68541.2,
+            "medianTokens": 73128,
+            "meanCostUsd": 0.001482,
+            "meanToolCalls": 2.4
+          }
+        },
+        "guzzle-04": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 77636.2,
+            "medianTokens": 77386,
+            "meanCostUsd": 0.00588,
+            "meanToolCalls": 1.2
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 78180.8,
+            "medianTokens": 78124,
+            "meanCostUsd": 0.007227,
+            "meanToolCalls": 1
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 2,
+            "meanTokens": 76334.8,
+            "medianTokens": 53062,
+            "meanCostUsd": 0.002404,
+            "meanToolCalls": 2.8
+          }
+        },
+        "guzzle-05": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 47664.2,
+            "medianTokens": 47622,
+            "meanCostUsd": 0.0009,
+            "meanToolCalls": 1
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48497.4,
+            "medianTokens": 48496,
+            "meanCostUsd": 0.001151,
+            "meanToolCalls": 1
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 47910,
+            "medianTokens": 47910,
+            "meanCostUsd": 0.000802,
+            "meanToolCalls": 1
+          }
+        },
+        "guzzle-06": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 47718.8,
+            "medianTokens": 47743,
+            "meanCostUsd": 0.000751,
+            "meanToolCalls": 1
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48586.2,
+            "medianTokens": 48582,
+            "meanCostUsd": 0.001126,
+            "meanToolCalls": 1
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48040,
+            "medianTokens": 48023,
+            "meanCostUsd": 0.000854,
+            "meanToolCalls": 1
+          }
+        },
+        "octoform-01": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 4,
+            "shellRuns": 3,
+            "meanTokens": 121228.6,
+            "medianTokens": 104611,
+            "meanCostUsd": 0.003585,
+            "meanToolCalls": 7.2
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 2,
+            "shellRuns": 1,
+            "meanTokens": 93344.4,
+            "medianTokens": 77920,
+            "meanCostUsd": 0.00291,
+            "meanToolCalls": 5.6
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 4,
+            "shellRuns": 4,
+            "meanTokens": 125625,
+            "medianTokens": 130584,
+            "meanCostUsd": 0.003495,
+            "meanToolCalls": 7.8
+          }
+        },
+        "octoform-02": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 1,
+            "meanTokens": 57686.6,
+            "medianTokens": 57643,
+            "meanCostUsd": 0.001967,
+            "meanToolCalls": 1
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 3,
+            "meanTokens": 57711.8,
+            "medianTokens": 57387,
+            "meanCostUsd": 0.003284,
+            "meanToolCalls": 1
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 82550.2,
+            "medianTokens": 78562,
+            "meanCostUsd": 0.002378,
+            "meanToolCalls": 2.4
+          }
+        },
+        "octoform-03": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 4,
+            "shellRuns": 3,
+            "meanTokens": 265856.2,
+            "medianTokens": 253251,
+            "meanCostUsd": 0.007812,
+            "meanToolCalls": 11.6
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 3,
+            "shellRuns": 5,
+            "meanTokens": 156935.2,
+            "medianTokens": 167883,
+            "meanCostUsd": 0.005804,
+            "meanToolCalls": 8
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 69920.4,
+            "medianTokens": 73877,
+            "meanCostUsd": 0.002093,
+            "meanToolCalls": 2.6
+          }
+        },
+        "octoform-04": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 51580.2,
+            "medianTokens": 51253,
+            "meanCostUsd": 0.001564,
+            "meanToolCalls": 2.2
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 105590.2,
+            "medianTokens": 100288,
+            "meanCostUsd": 0.002378,
+            "meanToolCalls": 3.2
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 53161.8,
+            "medianTokens": 48124,
+            "meanCostUsd": 0.001077,
+            "meanToolCalls": 1.2
+          }
+        },
+        "octoform-05": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48055.4,
+            "medianTokens": 48144,
+            "meanCostUsd": 0.000938,
+            "meanToolCalls": 1.6
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 4,
+            "meanTokens": 49310.2,
+            "medianTokens": 49407,
+            "meanCostUsd": 0.001228,
+            "meanToolCalls": 1.8
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 1,
+            "meanTokens": 48319,
+            "medianTokens": 48212,
+            "meanCostUsd": 0.000973,
+            "meanToolCalls": 1.4
+          }
+        },
+        "octoform-06": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 47619.4,
+            "medianTokens": 47602,
+            "meanCostUsd": 0.000748,
+            "meanToolCalls": 1
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48474,
+            "medianTokens": 48474,
+            "meanCostUsd": 0.0011,
+            "meanToolCalls": 1
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 47895.8,
+            "medianTokens": 47875,
+            "meanCostUsd": 0.000817,
+            "meanToolCalls": 1
+          }
+        },
+        "ripgrep-01": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 54525.6,
+            "medianTokens": 49025,
+            "meanCostUsd": 0.001484,
+            "meanToolCalls": 1.2
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 55409,
+            "medianTokens": 50138,
+            "meanCostUsd": 0.001797,
+            "meanToolCalls": 1.4
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 54854.2,
+            "medianTokens": 49298,
+            "meanCostUsd": 0.001533,
+            "meanToolCalls": 1.4
+          }
+        },
+        "ripgrep-02": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 86429.8,
+            "medianTokens": 76567,
+            "meanCostUsd": 0.002326,
+            "meanToolCalls": 2.8
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 102803.4,
+            "medianTokens": 102912,
+            "meanCostUsd": 0.002736,
+            "meanToolCalls": 3
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 2,
+            "meanTokens": 90930.8,
+            "medianTokens": 100572,
+            "meanCostUsd": 0.002242,
+            "meanToolCalls": 3
+          }
+        },
+        "ripgrep-03": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 122429.6,
+            "medianTokens": 133166,
+            "meanCostUsd": 0.003232,
+            "meanToolCalls": 3.8
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 1,
+            "meanTokens": 102348,
+            "medianTokens": 108599,
+            "meanCostUsd": 0.003191,
+            "meanToolCalls": 3.6
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 78731.8,
+            "medianTokens": 78893,
+            "meanCostUsd": 0.002529,
+            "meanToolCalls": 2.6
+          }
+        },
+        "ripgrep-04": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 58730.8,
+            "medianTokens": 48303,
+            "meanCostUsd": 0.001303,
+            "meanToolCalls": 1.4
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 1,
+            "meanTokens": 65503.6,
+            "medianTokens": 75617,
+            "meanCostUsd": 0.001972,
+            "meanToolCalls": 1.8
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 48315,
+            "medianTokens": 48217,
+            "meanCostUsd": 0.000992,
+            "meanToolCalls": 1.4
+          }
+        },
+        "ripgrep-05": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 47647,
+            "medianTokens": 47643,
+            "meanCostUsd": 0.000797,
+            "meanToolCalls": 1
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 53376.2,
+            "medianTokens": 48394,
+            "meanCostUsd": 0.001062,
+            "meanToolCalls": 1.2
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 52819.8,
+            "medianTokens": 47898,
+            "meanCostUsd": 0.00093,
+            "meanToolCalls": 1.2
+          }
+        },
+        "ripgrep-06": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48304.6,
+            "medianTokens": 48303,
+            "meanCostUsd": 0.000994,
+            "meanToolCalls": 1
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 49254.6,
+            "medianTokens": 49274,
+            "meanCostUsd": 0.00126,
+            "meanToolCalls": 1
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48590.8,
+            "medianTokens": 48599,
+            "meanCostUsd": 0.001165,
+            "meanToolCalls": 1
+          }
+        }
+      },
+      "difference": {
+        "questions": 36,
+        "tokens": {
+          "value": -13515.255556,
+          "low": -27602.904167,
+          "high": -2600.77
+        },
+        "tokensRelative": {
+          "value": -0.169786,
+          "low": -0.293725,
+          "high": -0.037549
+        },
+        "costUsd": {
+          "value": -0.000402,
+          "low": -0.000835,
+          "high": -0.000063
+        },
+        "toolCalls": {
+          "value": -0.583333,
+          "low": -1.25,
+          "high": -0.05
+        },
+        "correct": {
+          "value": 0.011111,
+          "low": 0,
+          "high": 0.027778
+        }
+      }
+    },
+    {
+      "set": "wide",
+      "model": "haiku",
+      "rounds": 5,
+      "questions": 18,
+      "runs": 270,
+      "modes": {
+        "none": {
+          "runs": 90,
+          "failed": 0,
+          "correct": 88,
+          "shellRuns": 13,
+          "meanTokens": 92133.511111,
+          "medianTokens": 76973,
+          "meanCostUsd": 0.002578,
+          "meanToolCalls": 3.933333
+        },
+        "engine": {
+          "runs": 90,
+          "failed": 0,
+          "correct": 90,
+          "shellRuns": 60,
+          "meanTokens": 96464.833333,
+          "medianTokens": 79483.5,
+          "meanCostUsd": 0.002714,
+          "meanToolCalls": 3.644444
+        },
+        "sharedgraph": {
+          "runs": 90,
+          "failed": 0,
+          "correct": 87,
+          "shellRuns": 59,
+          "meanTokens": 68573.566667,
+          "medianTokens": 72700,
+          "meanCostUsd": 0.001831,
+          "meanToolCalls": 2.222222
+        }
+      },
+      "byType": {
+        "callers": {
+          "none": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 14,
+            "shellRuns": 4,
+            "meanTokens": 90672.866667,
+            "medianTokens": 77048,
+            "meanCostUsd": 0.002585,
+            "meanToolCalls": 5.933333
+          },
+          "engine": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 10,
+            "meanTokens": 96442.6,
+            "medianTokens": 78944,
+            "meanCostUsd": 0.002932,
+            "meanToolCalls": 5.666667
+          },
+          "sharedgraph": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 14,
+            "shellRuns": 14,
+            "meanTokens": 76651.2,
+            "medianTokens": 50482,
+            "meanCostUsd": 0.002131,
+            "meanToolCalls": 3.866667
+          }
+        },
+        "impact": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 29,
+            "shellRuns": 7,
+            "meanTokens": 123311.433333,
+            "medianTokens": 107347,
+            "meanCostUsd": 0.004002,
+            "meanToolCalls": 5
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 30,
+            "meanTokens": 118789.166667,
+            "medianTokens": 107447,
+            "meanCostUsd": 0.003671,
+            "meanToolCalls": 4.3
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 28,
+            "shellRuns": 30,
+            "meanTokens": 82035.733333,
+            "medianTokens": 77252,
+            "meanCostUsd": 0.002606,
+            "meanToolCalls": 2.433333
+          }
+        },
+        "locate": {
+          "none": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 0,
+            "meanTokens": 63845.533333,
+            "medianTokens": 72742,
+            "meanCostUsd": 0.001399,
+            "meanToolCalls": 1.8
+          },
+          "engine": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 5,
+            "meanTokens": 66505.733333,
+            "medianTokens": 74083,
+            "meanCostUsd": 0.00179,
+            "meanToolCalls": 2
+          },
+          "sharedgraph": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 0,
+            "meanTokens": 65757.733333,
+            "medianTokens": 73136,
+            "meanCostUsd": 0.001435,
+            "meanToolCalls": 1.733333
+          }
+        },
+        "negative": {
+          "none": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 0,
+            "meanTokens": 47908.933333,
+            "medianTokens": 47852,
+            "meanCostUsd": 0.000888,
+            "meanToolCalls": 1.066667
+          },
+          "engine": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 0,
+            "meanTokens": 50321.933333,
+            "medianTokens": 48640,
+            "meanCostUsd": 0.001155,
+            "meanToolCalls": 1.066667
+          },
+          "sharedgraph": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 0,
+            "meanTokens": 51413.6,
+            "medianTokens": 48203,
+            "meanCostUsd": 0.001006,
+            "meanToolCalls": 1.2
+          }
+        },
+        "path": {
+          "none": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 2,
+            "meanTokens": 103750.866667,
+            "medianTokens": 100780,
+            "meanCostUsd": 0.002595,
+            "meanToolCalls": 4.8
+          },
+          "engine": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 15,
+            "meanTokens": 127940.4,
+            "medianTokens": 125601,
+            "meanCostUsd": 0.003065,
+            "meanToolCalls": 4.533333
+          },
+          "sharedgraph": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 15,
+            "meanTokens": 53547.4,
+            "medianTokens": 48482,
+            "meanCostUsd": 0.001201,
+            "meanToolCalls": 1.666667
+          }
+        }
+      },
+      "byProject": {
+        "django": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 29,
+            "shellRuns": 3,
+            "meanTokens": 98547.6,
+            "medianTokens": 74855,
+            "meanCostUsd": 0.002823,
+            "meanToolCalls": 4.666667
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 17,
+            "meanTokens": 91613.933333,
+            "medianTokens": 75234,
+            "meanCostUsd": 0.002612,
+            "meanToolCalls": 3.566667
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 19,
+            "meanTokens": 69932.5,
+            "medianTokens": 72977.5,
+            "meanCostUsd": 0.001851,
+            "meanToolCalls": 2.266667
+          }
+        },
+        "hugo": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 29,
+            "shellRuns": 6,
+            "meanTokens": 98673.566667,
+            "medianTokens": 100125,
+            "meanCostUsd": 0.002696,
+            "meanToolCalls": 3.9
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 25,
+            "meanTokens": 98223.1,
+            "medianTokens": 99745.5,
+            "meanCostUsd": 0.002745,
+            "meanToolCalls": 3.566667
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 27,
+            "shellRuns": 20,
+            "meanTokens": 74328.4,
+            "medianTokens": 73480.5,
+            "meanCostUsd": 0.001984,
+            "meanToolCalls": 2.533333
+          }
+        },
+        "laravel": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 4,
+            "meanTokens": 79179.366667,
+            "medianTokens": 76677,
+            "meanCostUsd": 0.002217,
+            "meanToolCalls": 3.233333
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 18,
+            "meanTokens": 99557.466667,
+            "medianTokens": 78993.5,
+            "meanCostUsd": 0.002785,
+            "meanToolCalls": 3.8
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 20,
+            "meanTokens": 61459.8,
+            "medianTokens": 50649.5,
+            "meanCostUsd": 0.001657,
+            "meanToolCalls": 1.866667
+          }
+        }
+      },
+      "byQuestion": {
+        "django-01": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 4,
+            "shellRuns": 2,
+            "meanTokens": 101968.6,
+            "medianTokens": 104344,
+            "meanCostUsd": 0.002592,
+            "meanToolCalls": 6.4
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 2,
+            "meanTokens": 93307.6,
+            "medianTokens": 76465,
+            "meanCostUsd": 0.002834,
+            "meanToolCalls": 5.8
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 4,
+            "meanTokens": 76689.6,
+            "medianTokens": 48855,
+            "meanCostUsd": 0.002049,
+            "meanToolCalls": 4.2
+          }
+        },
+        "django-02": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 114268.2,
+            "medianTokens": 120708,
+            "meanCostUsd": 0.003311,
+            "meanToolCalls": 5
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 89024,
+            "medianTokens": 78494,
+            "meanCostUsd": 0.002942,
+            "meanToolCalls": 3.4
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 65096.6,
+            "medianTokens": 75405,
+            "meanCostUsd": 0.001844,
+            "meanToolCalls": 2
+          }
+        },
+        "django-03": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 1,
+            "meanTokens": 184286.6,
+            "medianTokens": 193947,
+            "meanCostUsd": 0.006987,
+            "meanToolCalls": 10.8
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 190596.4,
+            "medianTokens": 196056,
+            "meanCostUsd": 0.005784,
+            "meanToolCalls": 7.4
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 92942.2,
+            "medianTokens": 82593,
+            "meanCostUsd": 0.00347,
+            "meanToolCalls": 2.4
+          }
+        },
+        "django-04": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 74955.2,
+            "medianTokens": 74807,
+            "meanCostUsd": 0.00184,
+            "meanToolCalls": 2.8
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 69223.6,
+            "medianTokens": 74212,
+            "meanCostUsd": 0.001642,
+            "meanToolCalls": 2.4
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 58727.4,
+            "medianTokens": 48482,
+            "meanCostUsd": 0.001315,
+            "meanToolCalls": 1.6
+          }
+        },
+        "django-05": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 67904.2,
+            "medianTokens": 72742,
+            "meanCostUsd": 0.001309,
+            "meanToolCalls": 1.8
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 58915.8,
+            "medianTokens": 48883,
+            "meanCostUsd": 0.001404,
+            "meanToolCalls": 1.4
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 68219.6,
+            "medianTokens": 73091,
+            "meanCostUsd": 0.001336,
+            "meanToolCalls": 1.8
+          }
+        },
+        "django-06": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 47902.8,
+            "medianTokens": 47852,
+            "meanCostUsd": 0.0009,
+            "meanToolCalls": 1.2
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48616.2,
+            "medianTokens": 48625,
+            "meanCostUsd": 0.001068,
+            "meanToolCalls": 1
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 57919.6,
+            "medianTokens": 48596,
+            "meanCostUsd": 0.001095,
+            "meanToolCalls": 1.6
+          }
+        },
+        "hugo-01": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 1,
+            "meanTokens": 94409.8,
+            "medianTokens": 78368,
+            "meanCostUsd": 0.003044,
+            "meanToolCalls": 7
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 113505,
+            "medianTokens": 129166,
+            "meanCostUsd": 0.003301,
+            "meanToolCalls": 5.4
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 4,
+            "shellRuns": 5,
+            "meanTokens": 93059.4,
+            "medianTokens": 102918,
+            "meanCostUsd": 0.002679,
+            "meanToolCalls": 4.8
+          }
+        },
+        "hugo-02": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 102723.8,
+            "medianTokens": 106205,
+            "meanCostUsd": 0.003102,
+            "meanToolCalls": 3.8
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 108896.8,
+            "medianTokens": 108372,
+            "meanCostUsd": 0.00316,
+            "meanToolCalls": 3.2
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 76140.8,
+            "medianTokens": 76173,
+            "meanCostUsd": 0.001982,
+            "meanToolCalls": 2
+          }
+        },
+        "hugo-03": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 4,
+            "shellRuns": 4,
+            "meanTokens": 166854.4,
+            "medianTokens": 112727,
+            "meanCostUsd": 0.005107,
+            "meanToolCalls": 4.6
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 100945.4,
+            "medianTokens": 106418,
+            "meanCostUsd": 0.003386,
+            "meanToolCalls": 4
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 3,
+            "shellRuns": 5,
+            "meanTokens": 111727.2,
+            "medianTokens": 78805,
+            "meanCostUsd": 0.003684,
+            "meanToolCalls": 4
+          }
+        },
+        "hugo-04": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 1,
+            "meanTokens": 106651.8,
+            "medianTokens": 100940,
+            "meanCostUsd": 0.002451,
+            "meanToolCalls": 4.8
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 131051.4,
+            "medianTokens": 125601,
+            "meanCostUsd": 0.00282,
+            "meanToolCalls": 4.6
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 48275.8,
+            "medianTokens": 48150,
+            "meanCostUsd": 0.001095,
+            "meanToolCalls": 1.4
+          }
+        },
+        "hugo-05": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 73424.6,
+            "medianTokens": 73211,
+            "meanCostUsd": 0.001498,
+            "meanToolCalls": 2.2
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 81220.8,
+            "medianTokens": 81172,
+            "meanCostUsd": 0.002546,
+            "meanToolCalls": 3
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 68623.6,
+            "medianTokens": 73457,
+            "meanCostUsd": 0.001456,
+            "meanToolCalls": 2
+          }
+        },
+        "hugo-06": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 47977,
+            "medianTokens": 48028,
+            "meanCostUsd": 0.000971,
+            "meanToolCalls": 1
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 53719.2,
+            "medianTokens": 48840,
+            "meanCostUsd": 0.001257,
+            "meanToolCalls": 1.2
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48143.6,
+            "medianTokens": 48203,
+            "meanCostUsd": 0.001009,
+            "meanToolCalls": 1
+          }
+        },
+        "laravel-01": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 1,
+            "meanTokens": 75640.2,
+            "medianTokens": 75210,
+            "meanCostUsd": 0.002118,
+            "meanToolCalls": 4.4
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 3,
+            "meanTokens": 82515.2,
+            "medianTokens": 77343,
+            "meanCostUsd": 0.00266,
+            "meanToolCalls": 5.8
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 60204.6,
+            "medianTokens": 50482,
+            "meanCostUsd": 0.001664,
+            "meanToolCalls": 2.6
+          }
+        },
+        "laravel-02": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 77188.8,
+            "medianTokens": 77207,
+            "meanCostUsd": 0.002392,
+            "meanToolCalls": 2.4
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 90486.4,
+            "medianTokens": 79575,
+            "meanCostUsd": 0.003065,
+            "meanToolCalls": 3.2
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 68449.2,
+            "medianTokens": 78552,
+            "meanCostUsd": 0.002365,
+            "meanToolCalls": 2
+          }
+        },
+        "laravel-03": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 2,
+            "meanTokens": 94546.8,
+            "medianTokens": 81767,
+            "meanCostUsd": 0.003115,
+            "meanToolCalls": 3.4
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 132786,
+            "medianTokens": 131180,
+            "meanCostUsd": 0.003691,
+            "meanToolCalls": 4.6
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 77858.4,
+            "medianTokens": 77675,
+            "meanCostUsd": 0.002292,
+            "meanToolCalls": 2.2
+          }
+        },
+        "laravel-04": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 1,
+            "meanTokens": 129645.6,
+            "medianTokens": 133149,
+            "meanCostUsd": 0.003494,
+            "meanToolCalls": 6.8
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 183546.2,
+            "medianTokens": 185547,
+            "meanCostUsd": 0.004734,
+            "meanToolCalls": 6.6
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 53639,
+            "medianTokens": 48563,
+            "meanCostUsd": 0.001191,
+            "meanToolCalls": 2
+          }
+        },
+        "laravel-05": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 50207.8,
+            "medianTokens": 50474,
+            "meanCostUsd": 0.00139,
+            "meanToolCalls": 1.4
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 59380.6,
+            "medianTokens": 49922,
+            "meanCostUsd": 0.00142,
+            "meanToolCalls": 1.6
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 60430,
+            "medianTokens": 49003,
+            "meanCostUsd": 0.001513,
+            "meanToolCalls": 1.4
+          }
+        },
+        "laravel-06": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 47847,
+            "medianTokens": 47830,
+            "meanCostUsd": 0.000792,
+            "meanToolCalls": 1
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48630.4,
+            "medianTokens": 48628,
+            "meanCostUsd": 0.00114,
+            "meanToolCalls": 1
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 48177.6,
+            "medianTokens": 48186,
+            "meanCostUsd": 0.000914,
+            "meanToolCalls": 1
+          }
+        }
+      },
+      "difference": {
+        "questions": 18,
+        "tokens": {
+          "value": -23559.944444,
+          "low": -37605.727778,
+          "high": -11041.550833
+        },
+        "tokensRelative": {
+          "value": -0.255715,
+          "low": -0.351555,
+          "high": -0.142155
+        },
+        "costUsd": {
+          "value": -0.000748,
+          "low": -0.001224,
+          "high": -0.000352
+        },
+        "toolCalls": {
+          "value": -1.711111,
+          "low": -2.788889,
+          "high": -0.833333
+        },
+        "correct": {
+          "value": -0.011111,
+          "low": -0.044444,
+          "high": 0.022222
+        }
+      }
+    },
+    {
+      "set": "wide",
+      "model": "sonnet",
+      "rounds": 5,
+      "questions": 18,
+      "runs": 270,
+      "modes": {
+        "none": {
+          "runs": 90,
+          "failed": 0,
+          "correct": 84,
+          "shellRuns": 20,
+          "meanTokens": 77293.777778,
+          "medianTokens": 72272,
+          "meanCostUsd": 0.024318,
+          "meanToolCalls": 2.777778
+        },
+        "engine": {
+          "runs": 90,
+          "failed": 0,
+          "correct": 87,
+          "shellRuns": 29,
+          "meanTokens": 76802.144444,
+          "medianTokens": 72517,
+          "meanCostUsd": 0.027095,
+          "meanToolCalls": 2.577778
+        },
+        "sharedgraph": {
+          "runs": 90,
+          "failed": 0,
+          "correct": 88,
+          "shellRuns": 60,
+          "meanTokens": 49768.155556,
+          "medianTokens": 46744,
+          "meanCostUsd": 0.015428,
+          "meanToolCalls": 1.266667
+        }
+      },
+      "byType": {
+        "callers": {
+          "none": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 13,
+            "shellRuns": 14,
+            "meanTokens": 94186.8,
+            "medianTokens": 95677,
+            "meanCostUsd": 0.029999,
+            "meanToolCalls": 4.533333
+          },
+          "engine": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 14,
+            "shellRuns": 13,
+            "meanTokens": 87476,
+            "medianTokens": 95536,
+            "meanCostUsd": 0.031925,
+            "meanToolCalls": 4
+          },
+          "sharedgraph": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 13,
+            "shellRuns": 15,
+            "meanTokens": 53109.466667,
+            "medianTokens": 46880,
+            "meanCostUsd": 0.015207,
+            "meanToolCalls": 1.866667
+          }
+        },
+        "impact": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 26,
+            "shellRuns": 6,
+            "meanTokens": 91917.733333,
+            "medianTokens": 96090,
+            "meanCostUsd": 0.033501,
+            "meanToolCalls": 3.166667
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 28,
+            "shellRuns": 5,
+            "meanTokens": 96248.6,
+            "medianTokens": 98472.5,
+            "meanCostUsd": 0.035917,
+            "meanToolCalls": 3.266667
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 30,
+            "meanTokens": 50217.7,
+            "medianTokens": 47686,
+            "meanCostUsd": 0.018551,
+            "meanToolCalls": 1.233333
+          }
+        },
+        "locate": {
+          "none": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 0,
+            "meanTokens": 52244.066667,
+            "medianTokens": 46026,
+            "meanCostUsd": 0.011335,
+            "meanToolCalls": 1.266667
+          },
+          "engine": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 0,
+            "meanTokens": 50071.066667,
+            "medianTokens": 46920,
+            "meanCostUsd": 0.015515,
+            "meanToolCalls": 1.133333
+          },
+          "sharedgraph": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 0,
+            "meanTokens": 52574.4,
+            "medianTokens": 46241,
+            "meanCostUsd": 0.013026,
+            "meanToolCalls": 1.266667
+          }
+        },
+        "negative": {
+          "none": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 0,
+            "meanTokens": 45924.333333,
+            "medianTokens": 45864,
+            "meanCostUsd": 0.009102,
+            "meanToolCalls": 1
+          },
+          "engine": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 0,
+            "meanTokens": 46764.4,
+            "medianTokens": 46708,
+            "meanCostUsd": 0.0146,
+            "meanToolCalls": 1
+          },
+          "sharedgraph": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 0,
+            "meanTokens": 46172.8,
+            "medianTokens": 46124,
+            "meanCostUsd": 0.016301,
+            "meanToolCalls": 1
+          }
+        },
+        "path": {
+          "none": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 0,
+            "meanTokens": 87572,
+            "medianTokens": 95853,
+            "meanCostUsd": 0.02847,
+            "meanToolCalls": 3.533333
+          },
+          "engine": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 11,
+            "meanTokens": 84004.2,
+            "medianTokens": 73638,
+            "meanCostUsd": 0.028695,
+            "meanToolCalls": 2.8
+          },
+          "sharedgraph": {
+            "runs": 15,
+            "failed": 0,
+            "correct": 15,
+            "shellRuns": 15,
+            "meanTokens": 46316.866667,
+            "medianTokens": 46301,
+            "meanCostUsd": 0.010932,
+            "meanToolCalls": 1
+          }
+        }
+      },
+      "byProject": {
+        "django": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 11,
+            "meanTokens": 81075.1,
+            "medianTokens": 72249,
+            "meanCostUsd": 0.024809,
+            "meanToolCalls": 2.833333
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 29,
+            "shellRuns": 14,
+            "meanTokens": 82197.333333,
+            "medianTokens": 71026,
+            "meanCostUsd": 0.025783,
+            "meanToolCalls": 2.7
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 20,
+            "meanTokens": 50819.066667,
+            "medianTokens": 46503.5,
+            "meanCostUsd": 0.017667,
+            "meanToolCalls": 1.333333
+          }
+        },
+        "hugo": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 26,
+            "shellRuns": 5,
+            "meanTokens": 82967.733333,
+            "medianTokens": 96349.5,
+            "meanCostUsd": 0.026539,
+            "meanToolCalls": 3.133333
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 28,
+            "shellRuns": 6,
+            "meanTokens": 82945.166667,
+            "medianTokens": 98140.5,
+            "meanCostUsd": 0.031297,
+            "meanToolCalls": 3.2
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 28,
+            "shellRuns": 20,
+            "meanTokens": 49997.066667,
+            "medianTokens": 46938,
+            "meanCostUsd": 0.014234,
+            "meanToolCalls": 1.333333
+          }
+        },
+        "laravel": {
+          "none": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 28,
+            "shellRuns": 4,
+            "meanTokens": 67838.5,
+            "medianTokens": 71274,
+            "meanCostUsd": 0.021605,
+            "meanToolCalls": 2.366667
+          },
+          "engine": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 9,
+            "meanTokens": 65263.933333,
+            "medianTokens": 71419.5,
+            "meanCostUsd": 0.024204,
+            "meanToolCalls": 1.833333
+          },
+          "sharedgraph": {
+            "runs": 30,
+            "failed": 0,
+            "correct": 30,
+            "shellRuns": 20,
+            "meanTokens": 48488.333333,
+            "medianTokens": 46397,
+            "meanCostUsd": 0.014384,
+            "meanToolCalls": 1.133333
+          }
+        }
+      },
+      "byQuestion": {
+        "django-01": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 94570.6,
+            "medianTokens": 94033,
+            "meanCostUsd": 0.024158,
+            "meanToolCalls": 3.6
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 4,
+            "meanTokens": 86139.2,
+            "medianTokens": 95536,
+            "meanCostUsd": 0.025292,
+            "meanToolCalls": 3.2
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 65828.2,
+            "medianTokens": 46792,
+            "meanCostUsd": 0.017422,
+            "meanToolCalls": 2.4
+          }
+        },
+        "django-02": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 2,
+            "meanTokens": 86710.2,
+            "medianTokens": 95849,
+            "meanCostUsd": 0.026092,
+            "meanToolCalls": 3.4
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 4,
+            "shellRuns": 0,
+            "meanTokens": 68337.4,
+            "medianTokens": 73312,
+            "meanCostUsd": 0.029924,
+            "meanToolCalls": 2.8
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 51639.6,
+            "medianTokens": 46824,
+            "meanCostUsd": 0.015615,
+            "meanToolCalls": 1.2
+          }
+        },
+        "django-03": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 4,
+            "meanTokens": 146990.4,
+            "medianTokens": 147007,
+            "meanCostUsd": 0.059799,
+            "meanToolCalls": 6
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 173785.8,
+            "medianTokens": 173833,
+            "meanCostUsd": 0.049249,
+            "meanToolCalls": 6
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 48951,
+            "medianTokens": 48967,
+            "meanCostUsd": 0.02405,
+            "meanToolCalls": 1.4
+          }
+        },
+        "django-04": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 66550.6,
+            "medianTokens": 71140,
+            "meanCostUsd": 0.021656,
+            "meanToolCalls": 2
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 71436.8,
+            "medianTokens": 71024,
+            "meanCostUsd": 0.022723,
+            "meanToolCalls": 2.2
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 46287.8,
+            "medianTokens": 46291,
+            "meanCostUsd": 0.010925,
+            "meanToolCalls": 1
+          }
+        },
+        "django-05": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 45851.4,
+            "medianTokens": 45852,
+            "meanCostUsd": 0.008703,
+            "meanToolCalls": 1
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 46867.2,
+            "medianTokens": 46894,
+            "meanCostUsd": 0.015289,
+            "meanToolCalls": 1
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 46160,
+            "medianTokens": 46186,
+            "meanCostUsd": 0.010163,
+            "meanToolCalls": 1
+          }
+        },
+        "django-06": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 45777.4,
+            "medianTokens": 45776,
+            "meanCostUsd": 0.008444,
+            "meanToolCalls": 1
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 46617.6,
+            "medianTokens": 46611,
+            "meanCostUsd": 0.012222,
+            "meanToolCalls": 1
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 46047.8,
+            "medianTokens": 46049,
+            "meanCostUsd": 0.027828,
+            "meanToolCalls": 1
+          }
+        },
+        "hugo-01": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 3,
+            "shellRuns": 5,
+            "meanTokens": 106759,
+            "medianTokens": 97285,
+            "meanCostUsd": 0.039497,
+            "meanToolCalls": 6.4
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 4,
+            "shellRuns": 5,
+            "meanTokens": 103756.6,
+            "medianTokens": 98756,
+            "meanCostUsd": 0.042788,
+            "meanToolCalls": 6.2
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 3,
+            "shellRuns": 5,
+            "meanTokens": 46931.6,
+            "medianTokens": 46887,
+            "meanCostUsd": 0.015896,
+            "meanToolCalls": 1.8
+          }
+        },
+        "hugo-02": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 92087.8,
+            "medianTokens": 96368,
+            "meanCostUsd": 0.028935,
+            "meanToolCalls": 3.2
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 98753.8,
+            "medianTokens": 98871,
+            "meanCostUsd": 0.034128,
+            "meanToolCalls": 3.8
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 52727.2,
+            "medianTokens": 47340,
+            "meanCostUsd": 0.017248,
+            "meanToolCalls": 1.6
+          }
+        },
+        "hugo-03": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 3,
+            "shellRuns": 0,
+            "meanTokens": 100097.6,
+            "medianTokens": 100980,
+            "meanCostUsd": 0.03869,
+            "meanToolCalls": 3.2
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 4,
+            "shellRuns": 0,
+            "meanTokens": 109050.2,
+            "medianTokens": 103881,
+            "meanCostUsd": 0.047754,
+            "meanToolCalls": 3.8
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 47173.2,
+            "medianTokens": 47097,
+            "meanCostUsd": 0.014809,
+            "meanToolCalls": 1
+          }
+        },
+        "hugo-04": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 97469.4,
+            "medianTokens": 96795,
+            "meanCostUsd": 0.030846,
+            "meanToolCalls": 3.6
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 1,
+            "meanTokens": 92433.6,
+            "medianTokens": 97015,
+            "meanCostUsd": 0.03319,
+            "meanToolCalls": 3.4
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 46368.2,
+            "medianTokens": 46305,
+            "meanCostUsd": 0.011291,
+            "meanToolCalls": 1
+          }
+        },
+        "hugo-05": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 55526.8,
+            "medianTokens": 46133,
+            "meanCostUsd": 0.012384,
+            "meanToolCalls": 1.4
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 46966.8,
+            "medianTokens": 46932,
+            "meanCostUsd": 0.014065,
+            "meanToolCalls": 1
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 60657,
+            "medianTokens": 69721,
+            "meanCostUsd": 0.016151,
+            "meanToolCalls": 1.6
+          }
+        },
+        "hugo-06": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 45865.8,
+            "medianTokens": 45864,
+            "meanCostUsd": 0.008885,
+            "meanToolCalls": 1
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 46710,
+            "medianTokens": 46708,
+            "meanCostUsd": 0.015859,
+            "meanToolCalls": 1
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 46125.2,
+            "medianTokens": 46124,
+            "meanCostUsd": 0.010007,
+            "meanToolCalls": 1
+          }
+        },
+        "laravel-01": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 4,
+            "meanTokens": 81230.8,
+            "medianTokens": 71877,
+            "meanCostUsd": 0.026341,
+            "meanToolCalls": 3.6
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 4,
+            "meanTokens": 72532.2,
+            "medianTokens": 72491,
+            "meanCostUsd": 0.027695,
+            "meanToolCalls": 2.6
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 46568.6,
+            "medianTokens": 46419,
+            "meanCostUsd": 0.012303,
+            "meanToolCalls": 1.4
+          }
+        },
+        "laravel-02": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 73283.4,
+            "medianTokens": 73361,
+            "meanCostUsd": 0.02925,
+            "meanToolCalls": 2
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 74226.2,
+            "medianTokens": 74223,
+            "meanCostUsd": 0.032182,
+            "meanToolCalls": 2
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 53123.6,
+            "medianTokens": 48471,
+            "meanCostUsd": 0.021444,
+            "meanToolCalls": 1.2
+          }
+        },
+        "laravel-03": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 3,
+            "shellRuns": 0,
+            "meanTokens": 52337,
+            "medianTokens": 47361,
+            "meanCostUsd": 0.018239,
+            "meanToolCalls": 1.2
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 53338.2,
+            "medianTokens": 48361,
+            "meanCostUsd": 0.022266,
+            "meanToolCalls": 1.2
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 47691.6,
+            "medianTokens": 47677,
+            "meanCostUsd": 0.018142,
+            "meanToolCalls": 1
+          }
+        },
+        "laravel-04": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 98696,
+            "medianTokens": 98767,
+            "meanCostUsd": 0.032907,
+            "meanToolCalls": 5
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 88142.2,
+            "medianTokens": 73869,
+            "meanCostUsd": 0.030171,
+            "meanToolCalls": 2.8
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 5,
+            "meanTokens": 46294.6,
+            "medianTokens": 46315,
+            "meanCostUsd": 0.010581,
+            "meanToolCalls": 1
+          }
+        },
+        "laravel-05": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 55354,
+            "medianTokens": 46026,
+            "meanCostUsd": 0.012918,
+            "meanToolCalls": 1.4
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 56379.2,
+            "medianTokens": 46859,
+            "meanCostUsd": 0.017191,
+            "meanToolCalls": 1.4
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 50906.2,
+            "medianTokens": 46241,
+            "meanCostUsd": 0.012765,
+            "meanToolCalls": 1.2
+          }
+        },
+        "laravel-06": {
+          "none": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 46129.8,
+            "medianTokens": 46140,
+            "meanCostUsd": 0.009977,
+            "meanToolCalls": 1
+          },
+          "engine": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 46965.6,
+            "medianTokens": 46961,
+            "meanCostUsd": 0.01572,
+            "meanToolCalls": 1
+          },
+          "sharedgraph": {
+            "runs": 5,
+            "failed": 0,
+            "correct": 5,
+            "shellRuns": 0,
+            "meanTokens": 46345.4,
+            "medianTokens": 46368,
+            "meanCostUsd": 0.011068,
+            "meanToolCalls": 1
+          }
+        }
+      },
+      "difference": {
+        "questions": 18,
+        "tokens": {
+          "value": -27525.622222,
+          "low": -40617.845278,
+          "high": -15664.956944
+        },
+        "tokensRelative": {
+          "value": -0.356117,
+          "low": -0.452543,
+          "high": -0.239389
+        },
+        "costUsd": {
+          "value": -0.00889,
+          "low": -0.014754,
+          "high": -0.003057
+        },
+        "toolCalls": {
+          "value": -1.511111,
+          "low": -2.277778,
+          "high": -0.822222
+        },
+        "correct": {
+          "value": 0.044444,
+          "low": 0,
+          "high": 0.111111
+        }
+      }
+    }
+  ]
+}

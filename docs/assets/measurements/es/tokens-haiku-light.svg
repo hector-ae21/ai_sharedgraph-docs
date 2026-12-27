@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="262" viewBox="0 0 720 262" role="img" aria-label="Tokens medios por pregunta según el tipo, proyectos grandes, Haiku" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">
+<text x="0" y="16" font-size="14" font-weight="600" fill="#1f2328">Tokens medios por pregunta según el tipo, proyectos grandes, Haiku</text>
+<rect x="0" y="31" width="10" height="10" rx="3" fill="#8b8d91"/>
+<text x="16" y="40" fill="#59636e">Sin grafo</text>
+<rect x="150" y="31" width="10" height="10" rx="3" fill="#2a78d6"/>
+<text x="166" y="40" fill="#59636e">Con Sharedgraph</text>
+<text x="120" y="77" text-anchor="end" fill="#1f2328">Quién lo llama</text>
+<path d="M130 62h362.7a5 5 0 0 1 0 10h-362.7z" fill="#8b8d91"/>
+<text x="503.7" y="71" font-size="11" fill="#59636e">90,7k</text>
+<path d="M130 74h305.8a5 5 0 0 1 0 10h-305.8z" fill="#2a78d6"/>
+<text x="446.8" y="83" font-size="11" fill="#59636e">76,7k</text>
+<text x="120" y="117" text-anchor="end" fill="#1f2328">Impacto de un cambio</text>
+<path d="M130 102h495a5 5 0 0 1 0 10h-495z" fill="#8b8d91"/>
+<text x="636" y="111" font-size="11" fill="#59636e">123,3k</text>
+<path d="M130 114h327.6a5 5 0 0 1 0 10h-327.6z" fill="#2a78d6"/>
+<text x="468.6" y="123" font-size="11" fill="#59636e">82,0k</text>
+<text x="120" y="157" text-anchor="end" fill="#1f2328">Encontrar un fichero</text>
+<path d="M130 142h253.9a5 5 0 0 1 0 10h-253.9z" fill="#8b8d91"/>
+<text x="394.9" y="151" font-size="11" fill="#59636e">63,8k</text>
+<path d="M130 154h261.6a5 5 0 0 1 0 10h-261.6z" fill="#2a78d6"/>
+<text x="402.6" y="163" font-size="11" fill="#59636e">65,8k</text>
+<text x="120" y="197" text-anchor="end" fill="#1f2328">No existe</text>
+<path d="M130 182h189.3a5 5 0 0 1 0 10h-189.3z" fill="#8b8d91"/>
+<text x="330.3" y="191" font-size="11" fill="#59636e">47,9k</text>
+<path d="M130 194h203.5a5 5 0 0 1 0 10h-203.5z" fill="#2a78d6"/>
+<text x="344.5" y="203" font-size="11" fill="#59636e">51,4k</text>
+<text x="120" y="237" text-anchor="end" fill="#1f2328">Camino entre dos</text>
+<path d="M130 222h415.7a5 5 0 0 1 0 10h-415.7z" fill="#8b8d91"/>
+<text x="556.7" y="231" font-size="11" fill="#59636e">103,8k</text>
+<path d="M130 234h212.1a5 5 0 0 1 0 10h-212.1z" fill="#2a78d6"/>
+<text x="353.1" y="243" font-size="11" fill="#59636e">53,5k</text>
+</svg>
