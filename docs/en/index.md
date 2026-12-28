@@ -188,6 +188,16 @@ Commands, configuration, graph format, MCP tools and exit codes.
 
 <div class="site-card" markdown>
 
+### Architecture
+
+Requirements, structure, behavior, trust and delivery, with diagrams.
+
+[Open the architecture](architecture/index.md)
+
+</div>
+
+<div class="site-card" markdown>
+
 ### Measurements
 
 What an agent spent with and without the graph, and where it does not help.

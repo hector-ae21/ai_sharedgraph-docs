@@ -1,0 +1,31 @@
+@startuml trust-and-data-flow
+!include _theme.iuml
+
+top to bottom direction
+
+actor "Person, agent\nor job" as Person
+file "config.yml\nstores, signers, policy,\npaths of engines" as Config
+rectangle "Git login and\nsigning key" as Keys
+
+package "Trusted: this computer                                                                " {
+  component "Sharedgraph" as Sharedgraph
+  database "Home folder" as Home
+  component "Git and\nssh-keygen" as Tools
+  component "Engine" as Engine
+}
+package "Not trusted                                                  " {
+  file "Clone of a project" as Project
+  database "Store" as Store
+}
+cloud "Model outside\nthe computer" as Model
+
+Person --> Sharedgraph : command,\nagreement
+Config --> Sharedgraph : what the\nuser chose
+Keys --> Tools : read by them only
+Sharedgraph -left-> Home : private\nto the user
+Sharedgraph -right-> Tools : starts
+Sharedgraph --> Engine : files of one\ncommit, no tokens
+Project <-up- Sharedgraph : read, runs\nnothing of it
+Sharedgraph ---> Store : scanned when it\nleaves, checked\nwhen it arrives
+Engine ..> Model : only when the project names\none and a person agrees
+@enduml

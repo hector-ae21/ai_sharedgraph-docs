@@ -1,0 +1,51 @@
+@startuml uc-query-code
+!include _theme.iuml
+
+state queryCode as "UC-08 queryCode()" {
+
+  state " " as Opening
+  state " " as Measuring
+  state " " as Searching
+  state " " as Assigning
+
+  [*] --> Opening
+  note on link
+  <b>Developer</b> or coding agent names a function, or two
+  end note
+
+  Opening --> Measuring
+  note on link
+  <b>Sharedgraph</b> takes the copy of this computer, or fetches one
+  when there is none
+  end note
+
+  Measuring --> Searching
+  note on link
+  <b>Sharedgraph</b> counts the commits since the graph, and
+  finds the files that changed
+  end note
+
+  Searching --> Assigning
+  note on link
+  <b>Sharedgraph</b> joins the calls of the graph with the calls
+  written in the files of the checkout
+  end note
+
+  Assigning --> [*]
+  note on link
+  <b>Developer</b> or coding agent reads the answer, how far behind
+  the graph is and what stayed unresolved
+  end note
+}
+
+queryCode --> ANSWER_GIVEN
+note on link
+an answer, also when it is empty; exit 0
+end note
+
+queryCode -[#FF9A3D]-> GRAPH_PUBLISHED
+note on link
+no graph, exit 3 · a graph or signature that is
+refused, exit 1
+end note
+@enduml

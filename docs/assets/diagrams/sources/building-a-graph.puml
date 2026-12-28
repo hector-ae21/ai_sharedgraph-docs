@@ -1,0 +1,27 @@
+@startuml building-a-graph
+!include _theme.iuml
+
+start
+:Find the engine and check its version;
+if (Supported?) then (no)
+  :engine.missing or\nengine.unsupported;
+  stop
+endif
+if (Is every file of the\ncommit in the clone?) then (no)
+  :git.failed, with the\ncommand that fetches them;
+  stop
+endif
+:Lock the project and make\na new run folder;
+:Export the commit with git archive,\nwithout filters of the repository;
+:Extract regular files only;
+:Start the engine on that folder;
+if (Did it write a graph?) then (no)
+  :engine.failed;
+  :Remove the run folder;
+  stop
+endif
+:Compress the graph, read the package\nnames and write meta.json;
+:Check the bundle as a fetched one;
+:Make it the copy of this computer;
+stop
+@enduml

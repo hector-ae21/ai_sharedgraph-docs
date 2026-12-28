@@ -1,0 +1,26 @@
+@startuml asking-use-cases
+!include _theme.iuml
+left to right direction
+
+actor "Developer" as Developer
+actor "Coding agent" as Agent
+
+rectangle "Sharedgraph" {
+  usecase "UC-08\nqueryCode()" as UC08
+  usecase "UC-09\nanalyzeImpact()" as UC09
+  usecase "UC-12\nserveTools()" as UC12
+  usecase "UC-11\nstartSession()" as UC11
+  usecase "UC-07\npullGraph()" as UC07
+}
+
+Developer --> UC07
+Developer --> UC08
+Developer --> UC09
+Agent --> UC12
+Agent --> UC11
+UC08 <.. UC07 : <<extend>>\nno copy here
+UC09 <.. UC07 : <<extend>>\nno copy here
+UC12 .up.> UC08 : <<include>>
+UC12 .up.> UC09 : <<include>>
+UC11 <.. UC07 : <<extend>>\nold or no copy
+@enduml

@@ -5,7 +5,7 @@ description: Qué busca el escaneo de secretos de Sharedgraph, qué hace cuando 
 
 # Secretos { #secrets }
 
-`publish`, `sync` y `verify` leen un grafo y su informe y buscan claves privadas, claves y
+`publish`, `sync` y `verify` leen un grafo, sus metadatos y su informe y buscan claves privadas, claves y
 tokens de servicios habituales, contraseñas en URL y valores de aspecto aleatorio asignados a
 nombres como `password`, `token` o `secret`. Un grafo con un hallazgo no se publica, tampoco con
 `--force`. El mensaje nombra el fichero y el tipo, nunca el valor.

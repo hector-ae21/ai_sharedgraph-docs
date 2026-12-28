@@ -1,0 +1,27 @@
+@startuml realization-query
+!include _theme.iuml
+hide footbox
+
+actor "Developer or\nMCP client" as Actor
+participant "cli/commands/\nquery.ts" as Command
+participant "sync/\nlocal.ts" as Local
+participant "query/\ngraph.ts" as Graph
+participant "query/\nrepo.ts" as Repo
+participant "query/\ncalls.ts" as Calls
+participant "query/\nprint.ts" as Print
+
+Actor -> Command : callers name
+Command -> Local : copy, and its trust
+par
+  Command -> Graph : load and check
+else
+  Command -> Repo : commits behind,\nchanged files, search
+end
+Command -> Calls : callers
+Calls -> Graph : edges of the definition
+Calls -> Repo : text of the files
+Calls -> Calls : assign each call written
+Calls --> Command : results, unresolved, omitted
+Command -> Print : lines
+Print --> Actor : answer and age of the graph
+@enduml

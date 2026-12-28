@@ -1,0 +1,58 @@
+@startuml uc-pull-graph
+!include _theme.iuml
+
+state pullGraph as "UC-07 pullGraph()" {
+
+  state " " as Locating
+  state " " as Comparing
+  state " " as Fetching
+  state " " as Checking
+  state " " as Installing
+
+  [*] --> Locating
+  note on link
+  <b>Developer</b> runs pull, or asks a question without a copy
+  end note
+
+  Locating --> Comparing
+  note on link
+  <b>Sharedgraph</b> finds the store of the project, in config.yml
+  or by its name
+  end note
+
+  Comparing --> Fetching
+  note on link
+  <b>Sharedgraph</b> compares the published graph with the copy, and
+  keeps a graph built here that already includes it
+  end note
+
+  Fetching --> Checking
+  note on link
+  <b>Store</b> sends one commit, without history
+  end note
+
+  Checking --> Installing
+  note on link
+  <b>Sharedgraph</b> checks the metadata and the signature first, and
+  then sizes, checksums and counts
+  end note
+
+  Installing --> [*]
+  note on link
+  <b>Sharedgraph</b> puts the graph in a folder of its own and points
+  to it
+  end note
+}
+
+pullGraph --> GRAPH_HELD
+note on link
+a checked copy is ready, or was already there;
+exit 0
+end note
+
+pullGraph -[#FF9A3D]-> GRAPH_PUBLISHED
+note on link
+the old copy stays as it was: no graph, exit 3 · no
+access, a damaged graph or a refused signature, exit 1
+end note
+@enduml

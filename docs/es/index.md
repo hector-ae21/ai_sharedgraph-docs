@@ -188,6 +188,16 @@ Comandos, configuración, formato del grafo, herramientas MCP y códigos de sali
 
 <div class="site-card" markdown>
 
+### Arquitectura { #architecture }
+
+Requisitos, estructura, comportamiento, confianza y entrega, con diagramas.
+
+[Abrir la arquitectura](architecture/index.md)
+
+</div>
+
+<div class="site-card" markdown>
+
 ### Mediciones { #measurements }
 
 Qué gastó un agente con y sin el grafo, y dónde no ayuda.

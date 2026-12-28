@@ -1,0 +1,56 @@
+@startuml uc-sync-store
+!include _theme.iuml
+
+state syncStore as "UC-06 syncStore()" {
+
+  state " " as Reading
+  state " " as Comparing
+  state " " as Copying
+  state " " as Building
+  state " " as Publishing
+
+  [*] --> Reading
+  note on link
+  <b>Scheduled job</b> or a person names the store, and optionally
+  some of its projects
+  end note
+
+  Reading --> Comparing
+  note on link
+  <b>Sharedgraph</b> reads the list and the published graphs
+  end note
+
+  Comparing --> Copying
+  note on link
+  <b>Sharedgraph</b> asks each project for the commit of its branch
+  and sets aside the ones that did not move
+  end note
+
+  Copying --> Building
+  note on link
+  <b>Sharedgraph</b> makes a shallow copy of a project that moved
+  end note
+
+  Building --> Publishing
+  note on link
+  <b>Engine</b> builds the graph from the export of that commit
+  end note
+
+  Publishing --> [*]
+  note on link
+  <b>Sharedgraph</b> scans, signs and publishes it as in UC-05,
+  and lists what happened to each project
+  end note
+}
+
+syncStore --> GRAPH_PUBLISHED
+note on link
+every selected project is current; exit 0
+end note
+
+syncStore -[#FF9A3D]-> PROJECT_LISTED
+note on link
+a project failed, and the others were still
+published; exit 1
+end note
+@enduml

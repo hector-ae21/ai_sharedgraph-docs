@@ -1,0 +1,26 @@
+@startuml fetch-checks
+!include _theme.iuml
+
+start
+:Fetch the branch without history,\nwithin the size limits;
+:Accept only the known names,\nas regular files;
+:Read meta.json;
+if (Format and content valid?) then (no)
+  :graph.version\nor graph.corrupt;
+  stop
+endif
+if (Signature policy met?) then (no, under require)
+  :signature error;
+  stop
+endif
+:Check the size and SHA-256 of each file;
+:Expand the graph within its limits;
+:Compare the counts;
+if (All as meta.json says?) then (no)
+  :graph.corrupt;
+  stop
+endif
+:Rename the folder into place;
+:Point current.json to it;
+stop
+@enduml

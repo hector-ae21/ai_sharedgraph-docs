@@ -1,0 +1,50 @@
+@startuml uc-install-agents
+!include _theme.iuml
+
+state installAgents as "UC-01 installAgents()" {
+
+  state " " as Detecting
+  state " " as Planning
+  state " " as Recording
+  state " " as Writing
+
+  [*] --> Detecting
+  note on link
+  <b>Developer</b> runs setup, and may name the agents
+  end note
+
+  Detecting --> Planning
+  note on link
+  <b>Sharedgraph</b> looks for each agent by its command or its
+  configuration folder
+  end note
+
+  Planning --> Recording
+  note on link
+  <b>Sharedgraph</b> works out the one entry or plugin to add and
+  refuses a file that it cannot change safely
+  end note
+
+  Recording --> Writing
+  note on link
+  <b>Sharedgraph</b> notes what it is going to add
+  end note
+
+  Writing --> [*]
+  note on link
+  <b>Sharedgraph</b> keeps a copy of the file, replaces it and lists
+  each agent
+  end note
+}
+
+installAgents --> AGENTS_READY
+note on link
+every agent selected has the plugin or the server;
+exit 0
+end note
+
+installAgents -[#FF9A3D]-> COMMAND_INSTALLED
+note on link
+an agent failed; the others go on, exit 1
+end note
+@enduml

@@ -1,0 +1,59 @@
+@startuml uc-publish-graph
+!include _theme.iuml
+
+state publishGraph as "UC-05 publishGraph()" {
+
+  state " " as Checking
+  state " " as Scanning
+  state " " as Signing
+  state " " as Comparing
+  state " " as Pushing
+
+  [*] --> Checking
+  note on link
+  <b>Graph publisher</b> runs publish after build
+  end note
+
+  Checking --> Scanning
+  note on link
+  <b>Sharedgraph</b> compares the branch of the graph with the
+  branch the store lists
+  end note
+
+  Scanning --> Signing
+  note on link
+  <b>Sharedgraph</b> looks for secrets in the graph, the report and
+  the metadata
+  end note
+
+  Signing --> Comparing
+  note on link
+  <b>Sharedgraph</b> signs the metadata when a key is set, and
+  stops when the store requires one and there is none
+  end note
+
+  Comparing --> Pushing
+  note on link
+  <b>Sharedgraph</b> reads what the store holds now, and goes on
+  when its own graph is not older
+  end note
+
+  Pushing --> [*]
+  note on link
+  <b>Store</b> takes the commit only when its branch is still the one
+  that was read; otherwise the comparison starts again
+  end note
+}
+
+publishGraph --> GRAPH_PUBLISHED
+note on link
+the store has this graph, or already had it, or has a
+newer one; exit 0
+end note
+
+publishGraph -[#FF9A3D]-> GRAPH_BUILT
+note on link
+another branch · a secret · no signature · a graph of a
+newer format · no access; exit 1
+end note
+@enduml

@@ -1,0 +1,21 @@
+@startuml local-copy-lifecycle
+!include _theme.iuml
+
+hide empty description
+
+state "No copy" as None
+state "Built here" as Built
+state "Fetched" as Fetched
+state "Refused" as Refused
+
+[*] --> None
+None --> Built : build
+None --> Fetched : pull, or the first question
+Built --> Built : build again · pull, when this graph\nalready includes the published commit
+Built --> Fetched : pull, in any other case
+Fetched --> Built : build
+Fetched --> Fetched : pull, checked now
+Fetched --> Refused : the policy becomes require and\nno trusted signature was verified
+Refused --> Fetched : pull
+Refused --> Built : build
+@enduml

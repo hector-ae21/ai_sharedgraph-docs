@@ -1,0 +1,28 @@
+@startuml operator-context
+!include _theme.iuml
+hide empty description
+
+state "COMMAND_INSTALLED" as Installed
+state "AGENTS_READY" as Ready
+state "SESSION_INFORMED" as Informed
+state "STORE_READY" as Store
+state "PROJECT_LISTED" as Listed
+state "GRAPH_BUILT" as Built
+state "GRAPH_PUBLISHED" as Published
+state "STORE_VERIFIED" as Verified
+state "GRAPH_HELD" as Held
+state "ANSWER_GIVEN" as Answered
+
+[*] --> Installed
+Installed -right-> Ready : installAgents()
+Ready -right-> Informed : startSession()
+Installed --> Store : createStore()
+Store --> Listed : listProjects()
+Listed -right-> Built : buildGraph()
+Listed --> Published : syncStore()
+Built --> Published : publishGraph()
+Published -left-> Verified : verifyStore()
+Published --> Held : pullGraph()
+Built --> Answered : queryCode()\nanalyzeImpact()
+Held -right-> Answered : queryCode()\nanalyzeImpact()\nserveTools()
+@enduml

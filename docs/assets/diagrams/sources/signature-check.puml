@@ -1,0 +1,26 @@
+@startuml signature-check
+!include _theme.iuml
+
+start
+:Take the policy of the nearest owner,\nor the general one;
+if (Does the store ask\nfor a stricter one?) then (yes)
+  :Take that of the store;
+endif
+if (Policy?) then (off)
+  :Accept;
+  stop
+endif
+:Check meta.json.sig with ssh-keygen;
+if (Valid, of a trusted signer,\nof this project and not older\nthan the last accepted?) then (yes)
+  :Note the date of the build;
+  :Accept, with the signer;
+  stop
+endif
+if (Policy?) then (warn)
+  :Accept, with a warning;
+  stop
+else (require)
+  :Refuse; the copy\nhere stays;
+  stop
+endif
+@enduml

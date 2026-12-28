@@ -1,0 +1,42 @@
+@startuml uc-verify-store
+!include _theme.iuml
+
+state verifyStore as "UC-10 verifyStore()" {
+
+  state " " as Listing
+  state " " as Checking
+  state " " as Judging
+
+  [*] --> Listing
+  note on link
+  <b>Store owner</b> asks about one project, or about every graph
+  end note
+
+  Listing --> Checking
+  note on link
+  <b>Sharedgraph</b> reads the graph branches of the store
+  end note
+
+  Checking --> Judging
+  note on link
+  <b>Sharedgraph</b> fetches each graph into a temporary folder and
+  checks format, checksums and counts
+  end note
+
+  Judging --> [*]
+  note on link
+  <b>Sharedgraph</b> checks its signature, its place and its secrets,
+  and lists each problem with a code
+  end note
+}
+
+verifyStore --> STORE_VERIFIED
+note on link
+no graph has a problem; exit 0
+end note
+
+verifyStore -[#FF9A3D]-> GRAPH_PUBLISHED
+note on link
+at least one graph has a problem; exit 1
+end note
+@enduml

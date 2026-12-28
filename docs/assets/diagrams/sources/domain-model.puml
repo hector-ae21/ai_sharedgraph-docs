@@ -1,0 +1,60 @@
+@startuml domain-model
+!include _theme.iuml
+hide methods
+hide circle
+
+class StoreConfig {
+  version: 1
+  signatures: warn or require
+  allow: fingerprints
+}
+class ProjectEntry {
+  url
+  branch
+  engine, model, exclude
+}
+class Group {
+  name
+}
+class ProjectId {
+  host, owner, name
+  key
+}
+class StoredGraph {
+  revision
+  signed
+}
+class GraphMeta {
+  formatVersion: 1
+  branch, commit, committedAt
+  builtAt, engine, model
+  counts, packages
+}
+class GraphFile {
+  path
+  bytes
+  sha256
+}
+class LocalCopy {
+  revision
+  fetchedAt
+  builtIn
+  verified: signer and key
+  storePolicy
+}
+class UserConfig {
+  stores, engines
+  signing: key, policy, signers
+}
+
+StoreConfig *-- "*" ProjectEntry
+StoreConfig *-- "*" Group
+Group o-- "1..*" ProjectEntry
+ProjectEntry ..> ProjectId : url gives
+ProjectEntry -- "0..1" StoredGraph : graph/<name>
+StoredGraph *-- "1" GraphMeta
+GraphMeta --> "1" ProjectId
+GraphMeta *-- "1..2" GraphFile
+LocalCopy o-- "1" GraphMeta
+UserConfig ..> LocalCopy : decides whether\nit may be used
+@enduml
