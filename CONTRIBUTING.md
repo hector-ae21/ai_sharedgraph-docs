@@ -30,8 +30,8 @@ See the [README](README.md#local-development).
 npm run verify
 ```
 
-It checks Markdown and spelling, runs the tests, checks the YAML examples, version
-references, pinned actions, markers, the measurement blocks and credential
+It checks Markdown and spelling, runs the tests, checks the YAML examples, compares
+the diagrams with their sources, checks version references, pinned actions, markers, the measurement blocks and credential
 patterns, builds the site
 strictly, and checks layout, HTML, links, external resources and WCAG 2.2 AA
 accessibility. The browser checks need `npx playwright install chromium`.

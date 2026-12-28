@@ -16,7 +16,7 @@ independently of the package.
 
 ## Local development
 
-Prerequisites: Python 3.13 and Node.js 24.
+Prerequisites: Python 3.13, Node.js 24, and Docker to render the diagrams.
 
 ```console
 python -m venv .venv
@@ -33,6 +33,8 @@ Run every check with:
 ```console
 npm run verify
 ```
+
+After a change in `docs/assets/diagrams/sources`, run `npm run render:diagrams`.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the content rules.
 

@@ -1,0 +1,25 @@
+@startuml answer-join
+!include _theme.iuml
+
+top to bottom direction
+
+file "Graph of a commit" as Graph
+file "Checkout" as Checkout
+component "Edges\ncalls the engine found" as Edges
+component "Drift\ncommits behind,\nchanged files" as Drift
+component "Text search\ncalls written, without\ncomments and strings" as Text
+component "Assignment\nby receiver, import,\nfile and type" as Assign
+rectangle "Results" as Results
+rectangle "Unresolved" as Unresolved
+rectangle "Left out" as Omitted
+
+Graph --> Edges
+Checkout --> Drift
+Checkout --> Text
+Drift --> Edges : changed files\nare not taken\nfrom the graph
+Edges --> Results
+Text --> Assign
+Assign --> Results : one definition
+Assign --> Unresolved : cannot tell
+Assign --> Omitted : external code
+@enduml

@@ -1,0 +1,27 @@
+@startuml realization-pull
+!include _theme.iuml
+hide footbox
+
+actor "Developer" as Actor
+participant "cli/commands/\npull.ts" as Command
+participant "sync/\npull.ts" as Pull
+participant "storage/\nresolve.ts" as Resolve
+participant "storage/\ngit-store.ts" as Store
+participant "security/\nsignatures.ts" as Signatures
+participant "sync/\nlocal.ts" as Local
+
+Actor -> Command : sharedgraph pull
+Command -> Resolve : store of the project
+Resolve --> Command : store, or none
+Command -> Pull : pullGraph
+Pull -> Local : copy held here
+Pull -> Store : find
+Store --> Pull : revision and metadata
+Pull -> Store : fetch
+Store -> Signatures : metadata, before the rest
+Signatures --> Store : accepted
+Store -> Store : sizes, checksums, counts
+Store --> Pull : folder in place
+Pull -> Local : point to it
+Pull --> Actor : commit of the graph
+@enduml

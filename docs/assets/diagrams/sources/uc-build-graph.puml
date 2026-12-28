@@ -1,0 +1,57 @@
+@startuml uc-build-graph
+!include _theme.iuml
+
+state buildGraph as "UC-04 buildGraph()" {
+
+  state " " as Planning
+  state " " as Agreeing
+  state " " as Exporting
+  state " " as Extracting
+  state " " as Packing
+
+  [*] --> Planning
+  note on link
+  <b>Graph publisher</b> runs build in a clone of the project
+  end note
+
+  Planning --> Agreeing
+  note on link
+  <b>Sharedgraph</b> reads the engine, the model and the
+  exclusions from the store, or takes the defaults
+  end note
+
+  Agreeing --> Exporting
+  note on link
+  <b>Graph publisher</b> agrees, only when a model outside the
+  computer would read files
+  end note
+
+  Exporting --> Extracting
+  note on link
+  <b>Sharedgraph</b> writes the files of the commit to a folder
+  of its own
+  end note
+
+  Extracting --> Packing
+  note on link
+  <b>Engine</b> reads that folder and writes a graph
+  end note
+
+  Packing --> [*]
+  note on link
+  <b>Sharedgraph</b> writes and checks the metadata and makes the
+  graph the copy of this computer
+  end note
+}
+
+buildGraph --> GRAPH_BUILT
+note on link
+the graph of the commit can be queried here; exit 0
+end note
+
+buildGraph -[#FF9A3D]-> PROJECT_LISTED
+note on link
+no agreement · no supported engine · a commit whose
+files are missing · the engine failed; exit 1
+end note
+@enduml

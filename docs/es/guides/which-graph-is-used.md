@@ -27,7 +27,8 @@ día, y uno que negó el acceso, una hora.
 ## El grafo { #the-graph }
 
 Un grafo que construyes es al momento la copia de este equipo, y `status` la marca como
-`built here`. `pull` solo la sustituye por un grafo publicado más nuevo.
+`built here`. `pull` la conserva mientras el commit publicado esté en su historial. La sustituye si
+el grafo publicado es más nuevo, si los historiales son distintos o si el clon no puede saberlo.
 
 ## Lo actualizado que está { #how-current-it-is }
 

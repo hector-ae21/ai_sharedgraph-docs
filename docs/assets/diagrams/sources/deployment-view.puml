@@ -1,0 +1,30 @@
+@startuml deployment-view
+!include _theme.iuml
+top to bottom direction
+
+cloud "npm registry" as Registry {
+  component "sharedgraph" as Package
+}
+node "Computer of a developer                                        " as Workstation {
+  component "Node.js 24 or newer\nand Git 2.38 or newer" as Local
+  file "Home folder" as LocalHome
+  file "Clones" as Clones
+}
+node "Runner of the scheduled job" as Runner {
+  component "Node.js 24, Git\nand the engines" as Hosted
+  file "Temporary home folder" as HostedHome
+}
+node "                                                           Git server" as Server {
+  database "Store" as Store
+  database "Projects" as Projects
+}
+
+Package --> Local : npm install
+Package --> Hosted : npm install,\none exact version
+Local -right-> LocalHome
+Local -left-> Clones
+Hosted -right-> HostedHome
+Local ---> Store : HTTPS or SSH,\nthe Git login of the user
+Hosted ---> Store : HTTPS,\na token
+Hosted ---> Projects : HTTPS,\na read token
+@enduml

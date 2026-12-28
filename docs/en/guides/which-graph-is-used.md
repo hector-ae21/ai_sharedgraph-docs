@@ -27,7 +27,8 @@ remembered for one day, and one that denied access for one hour.
 ## The graph
 
 A graph that you build is the copy of this computer at once, and `status` marks it
-`built here`. `pull` replaces it only with a published graph that is newer.
+`built here`. `pull` keeps it while the published commit is in its history. It replaces it when
+the published graph is newer, when the two histories differ or when the clone cannot tell.
 
 ## How current it is
 

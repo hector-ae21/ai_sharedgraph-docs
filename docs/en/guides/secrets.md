@@ -5,7 +5,7 @@ description: What the secret scan of Sharedgraph looks for, what it does when it
 
 # Secrets
 
-`publish`, `sync` and `verify` read a graph and its report and look for private keys, the keys
+`publish`, `sync` and `verify` read a graph, its metadata and its report and look for private keys, the keys
 and tokens of common services, passwords in URLs, and random-looking values given to names such
 as `password`, `token` or `secret`. A graph with a finding is not published, also with
 `--force`. The message names the file and the kind, never the value.

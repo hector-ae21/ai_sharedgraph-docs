@@ -34,7 +34,13 @@
         "instálala",
         "alójala",
         "alice",
-        "graphjson"
+        "graphjson",
+        "Poscondición",
+        "desplegarlas",
+        "configurarlas",
+        "configurarla",
+        "Mantenlos",
+        "Mantenibilidad"
       ]
     }
   ],
@@ -106,6 +112,18 @@
     "docstrings",
     "AAAAC",
     "gitea",
-    "ollama"
+    "ollama",
+    "enduml",
+    "footbox",
+    "iuml",
+    "keygen",
+    "publishgraph",
+    "pullgraph",
+    "puml",
+    "querycode",
+    "skinparam",
+    "startuml",
+    "tsvg",
+    "usecase"
   ]
 }

@@ -1,0 +1,30 @@
+@startuml runtime-components
+!include _theme.iuml
+top to bottom direction
+
+component "cli/\narguments, commands, output" as CLI
+component "mcp/\nserver, tools, folder" as MCP
+component "agents/\nsetup, session, refresh" as Agents
+component "query/\ngraph, calls, impact, print" as Query
+component "sync/\nbuild, publish, pull, verify" as Sync
+component "ci/\nthe scheduled job" as CI
+component "engines/\ngraphify,\ncodebase-memory" as Engines
+component "security/\nsecrets, signatures" as Security
+component "storage/\nGit store, checks, search" as Storage
+component "core/\nprocesses, paths, locks, configuration, identity, text" as Core
+
+MCP --> CLI
+CLI --> Agents
+CLI --> Query
+CLI --> Sync
+CLI --> CI
+Agents --> Sync
+Sync --> Engines
+Sync --> Security
+Sync --> Storage
+Security --> Storage
+Query --> Core
+Engines --> Core
+Security --> Core
+Storage --> Core
+@enduml

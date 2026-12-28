@@ -1,0 +1,26 @@
+@startuml scheduled-job
+!include _theme.iuml
+
+top to bottom direction
+
+rectangle "Schedule, or\nstarted by hand" as Trigger
+package "Job in the store repository                                      " {
+  component "Install Node.js, the engines\nand one version of Sharedgraph" as Install
+  component "Set the credential helper\nand the key file" as Credentials
+  component "sharedgraph sync" as Sync
+}
+rectangle "Read token" as Read
+rectangle "Store token" as StoreToken
+rectangle "Signing key,\noptional" as Key
+database "Projects on the\nserver of the store" as Projects
+database "Store" as Store
+
+Trigger --> Install
+Install --> Credentials
+Credentials --> Sync
+Read --> Credentials
+StoreToken --> Credentials
+Key --> Credentials
+Sync --> Projects : shallow copy of\nthose that moved
+Sync --> Store : one push a graph
+@enduml

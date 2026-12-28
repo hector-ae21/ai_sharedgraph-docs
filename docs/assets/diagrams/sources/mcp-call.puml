@@ -1,0 +1,24 @@
+@startuml mcp-call
+!include _theme.iuml
+
+start
+:Read one JSON-RPC message;
+if (Readable and within 1 MiB?) then (no)
+  :Protocol error;
+  stop
+endif
+if (Is cwd given?) then (yes)
+  :Take that folder;
+elseif (Does the client\nhave roots?) then (one project)
+  :Take that root;
+elseif () then (several projects)
+  :Error of the tool:\npass cwd;
+  stop
+else (none)
+  :Take the folder of\nthe server;
+endif
+:Run the command of the tool;
+:Cut the text at 40,000 characters;
+:Answer;
+stop
+@enduml

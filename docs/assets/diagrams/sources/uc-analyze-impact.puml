@@ -1,0 +1,44 @@
+@startuml uc-analyze-impact
+!include _theme.iuml
+
+state analyzeImpact as "UC-09 analyzeImpact()" {
+
+  state " " as Walking
+  state " " as Gathering
+  state " " as Linking
+
+  [*] --> Walking
+  note on link
+  <b>Developer</b> names a function or a type and, optionally, a group
+  end note
+
+  Walking --> Gathering
+  note on link
+  <b>Sharedgraph</b> follows its callers step by step, and sets
+  those in tests apart
+  end note
+
+  Gathering --> Linking
+  note on link
+  <b>Sharedgraph</b> opens the graph of each other project of the
+  group, and names those it cannot use
+  end note
+
+  Linking --> [*]
+  note on link
+  <b>Sharedgraph</b> lists the proven links, the names that only
+  match and the files that import a package
+  end note
+}
+
+analyzeImpact --> ANSWER_GIVEN
+note on link
+the callers and what the group says; exit 0
+end note
+
+analyzeImpact -[#FF9A3D]-> GRAPH_HELD
+note on link
+the store has no such group, exit 2 · no graph of the
+project, exit 3
+end note
+@enduml

@@ -1,0 +1,22 @@
+@startuml release-pipeline
+!include _theme.iuml
+
+top to bottom direction
+
+rectangle "Pull request" as PR
+component "ci.yml\nsystems and versions of Node.js,\ncoverage, oldest Git" as CI
+component "ci.yml on push\nchecks metadata, creates the tag" as Tag
+component "release.yml: validate\ntag, branch, version" as Validate
+component "release.yml: build\ndist without publish rights" as Build
+component "release.yml: publish\nOIDC, no stored token" as Publish
+cloud "npm\nwith provenance" as Npm
+cloud "GitHub Release\nnotes, schemas, checksums" as Release
+
+PR --> CI
+CI --> Tag : merged
+Tag -right-> Validate : dispatches
+Validate --> Build
+Build --> Publish
+Publish --> Npm
+Publish --> Release
+@enduml

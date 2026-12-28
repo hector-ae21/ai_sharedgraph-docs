@@ -92,6 +92,45 @@ plugins:
             "Configuration": "Configuración"
             "Graph format": "Formato del grafo"
             "Exit codes": "Códigos de salida"
+            "Architecture": "Arquitectura"
+            "Architecture overview": "Introducción a la arquitectura"
+            "Requirements": "Requisitos"
+            "Requirements overview": "Introducción a los requisitos"
+            "Vision and context": "Visión y contexto"
+            "Vision": "Visión"
+            "Stakeholders": "Partes interesadas"
+            "Glossary": "Glosario"
+            "Operator context": "Contexto del operador"
+            "System context": "Contexto del sistema"
+            "Actors and use cases": "Actores y casos de uso"
+            "Use-case specifications": "Especificaciones de casos de uso"
+            "Use-case catalog": "Catálogo de casos de uso"
+            "Supplementary specification": "Especificación complementaria"
+            "Software structure": "Estructura del software"
+            "Container view": "Vista de contenedores"
+            "Runtime components": "Componentes en ejecución"
+            "Domain model": "Modelo de dominio"
+            "Deployment view": "Vista de despliegue"
+            "Use-case realizations": "Realizaciones de casos de uso"
+            "Behavior": "Comportamiento"
+            "Building a graph": "Construir un grafo"
+            "Publishing and fetching": "Publicar y descargar"
+            "The copy that answers": "La copia que responde"
+            "Answering a question": "Responder a una pregunta"
+            "The secret scan": "El escaneo de secretos"
+            "Signature checks": "Comprobación de firmas"
+            "Links between projects": "Enlaces entre proyectos"
+            "Sessions and MCP": "Sesiones y MCP"
+            "Installing into agents": "Instalación en los agentes"
+            "Trust and delivery": "Confianza y entrega"
+            "Trust and data flow": "Confianza y flujo de datos"
+            "Running in CI": "Ejecución en CI"
+            "Release pipeline": "Pipeline de publicación"
+            "Decisions and verification": "Decisiones y verificación"
+            "Decision records": "Registro de decisiones"
+            "Decisions overview": "Introducción a las decisiones"
+            "Traceability matrix": "Matriz de trazabilidad"
+            "Risks and limits": "Riesgos y límites"
             "Measurements": "Mediciones"
             "Results": "Resultados"
             "Method": "Método"
@@ -151,6 +190,7 @@ extra:
       - { text: mcp_tools, url: reference/mcp-tools/ }
       - { text: exit_codes, url: reference/exit-codes/ }
       - { text: compatibility, url: reference/compatibility/ }
+      - { text: architecture, url: architecture/ }
     sisters:
       - name: Octoform
         platform: GitHub
@@ -163,6 +203,7 @@ extra:
     guides: material/compass-outline
     concepts: material/lightbulb-outline
     reference: material/book-open-variant-outline
+    architecture: material/sitemap-outline
     measurements: material/chart-bar
     project: material/flag-outline
   version:
@@ -200,6 +241,73 @@ nav:
       - MCP tools: reference/mcp-tools.md
       - Exit codes: reference/exit-codes.md
       - Compatibility: reference/compatibility.md
+  - Architecture:
+      - Architecture overview: architecture/index.md
+      - Requirements:
+          - Requirements overview: architecture/requirements/index.md
+          - Vision and context:
+              - Vision: architecture/requirements/vision.md
+              - Stakeholders: architecture/requirements/stakeholders.md
+              - Glossary: architecture/requirements/glossary.md
+              - Operator context: architecture/requirements/operator-context.md
+              - System context: architecture/requirements/system-context.md
+          - Actors and use cases: architecture/requirements/actors-and-use-cases.md
+          - Use-case specifications:
+              - Use-case catalog: architecture/requirements/use-cases/index.md
+              - UC-01 installAgents(): architecture/requirements/use-cases/install-agents.md
+              - UC-02 createStore(): architecture/requirements/use-cases/create-store.md
+              - UC-03 listProjects(): architecture/requirements/use-cases/list-projects.md
+              - UC-04 buildGraph(): architecture/requirements/use-cases/build-graph.md
+              - UC-05 publishGraph(): architecture/requirements/use-cases/publish-graph.md
+              - UC-06 syncStore(): architecture/requirements/use-cases/sync-store.md
+              - UC-07 pullGraph(): architecture/requirements/use-cases/pull-graph.md
+              - UC-08 queryCode(): architecture/requirements/use-cases/query-code.md
+              - UC-09 analyzeImpact(): architecture/requirements/use-cases/analyze-impact.md
+              - UC-10 verifyStore(): architecture/requirements/use-cases/verify-store.md
+              - UC-11 startSession(): architecture/requirements/use-cases/start-session.md
+              - UC-12 serveTools(): architecture/requirements/use-cases/serve-tools.md
+          - Supplementary specification: architecture/requirements/supplementary-specification.md
+      - Software structure:
+          - Container view: architecture/software/container-view.md
+          - Runtime components: architecture/software/runtime-components.md
+          - Domain model: architecture/software/domain-model.md
+          - Deployment view: architecture/software/deployment-view.md
+          - Use-case realizations: architecture/software/use-case-realizations.md
+      - Behavior:
+          - Building a graph: architecture/behavior/building-a-graph.md
+          - Publishing and fetching: architecture/behavior/publishing-and-fetching.md
+          - The copy that answers: architecture/behavior/the-copy-that-answers.md
+          - Answering a question: architecture/behavior/answering-a-question.md
+          - The secret scan: architecture/behavior/the-secret-scan.md
+          - Signature checks: architecture/behavior/signature-checks.md
+          - Links between projects: architecture/behavior/links-between-projects.md
+          - Sessions and MCP: architecture/behavior/sessions-and-mcp.md
+          - Installing into agents: architecture/behavior/installing-into-agents.md
+      - Trust and delivery:
+          - Trust and data flow: architecture/trust/trust-and-data-flow.md
+          - Running in CI: architecture/delivery/running-in-ci.md
+          - Release pipeline: architecture/delivery/release-pipeline.md
+      - Decisions and verification:
+          - Decision records:
+              - Decisions overview: architecture/decisions/index.md
+              - "ADR-001: Nothing is written in a project": architecture/decisions/adr-001-nothing-written-in-a-project.md
+              - "ADR-002: Build from an export of a commit": architecture/decisions/adr-002-build-from-an-export-of-a-commit.md
+              - "ADR-003: A Git repository is the store": architecture/decisions/adr-003-a-git-repository-is-the-store.md
+              - "ADR-004: One commit without history for each graph": architecture/decisions/adr-004-one-commit-without-history-per-graph.md
+              - "ADR-005: Always a full build": architecture/decisions/adr-005-always-a-full-build.md
+              - "ADR-006: Join the graph with the text of the checkout": architecture/decisions/adr-006-join-the-graph-with-the-text.md
+              - "ADR-007: No model outside the computer without agreement": architecture/decisions/adr-007-no-model-without-agreement.md
+              - "ADR-008: Scan for secrets before publishing": architecture/decisions/adr-008-scan-before-publishing.md
+              - "ADR-009: Sign the metadata with SSH keys": architecture/decisions/adr-009-sign-the-metadata-with-ssh.md
+              - "ADR-010: The reader chooses whom to trust": architecture/decisions/adr-010-trust-is-chosen-by-the-reader.md
+              - "ADR-011: Projects and stores are untrusted": architecture/decisions/adr-011-projects-and-stores-are-untrusted.md
+              - "ADR-012: Refresh in the background and never stop a session": architecture/decisions/adr-012-refresh-in-the-background.md
+              - "ADR-013: A contract for engines and pinned versions": architecture/decisions/adr-013-a-contract-for-engines.md
+              - "ADR-014: Change agent files so that it can be undone": architecture/decisions/adr-014-change-agent-files-reversibly.md
+              - "ADR-015: Only proven links between projects are followed": architecture/decisions/adr-015-only-proven-links-are-followed.md
+              - "ADR-016: A recorded public contract": architecture/decisions/adr-016-a-recorded-public-contract.md
+          - Traceability matrix: architecture/verification/traceability-matrix.md
+          - Risks and limits: architecture/verification/risks-and-limits.md
   - Measurements:
       - Results: measurements/index.md
       - Method: measurements/method.md
