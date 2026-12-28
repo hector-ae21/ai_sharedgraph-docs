@@ -1,0 +1,29 @@
+@startuml realization-publish
+!include _theme.iuml
+hide footbox
+
+actor "Graph publisher" as Actor
+participant "cli/commands/\npublish.ts" as Command
+participant "sync/\npublish.ts" as Publish
+participant "security/\nsecrets.ts" as Secrets
+participant "security/\nsignatures.ts" as Signatures
+participant "storage/\ngit-store.ts" as Store
+participant "Git server" as Git
+
+Actor -> Command : sharedgraph publish
+Command -> Command : last build, listed branch
+Command -> Publish : publishGraph
+Publish -> Secrets : assertNoSecrets
+Publish -> Signatures : sign meta.json
+loop at most 4 times
+  Publish -> Store : find
+  Store -> Git : fetch the branch
+  Publish -> Publish : compare the two graphs
+  Publish -> Store : publish, revision expected
+  Store -> Git : push with lease
+  Git --> Store : taken or refused
+end
+Store -> Git : README of main
+Publish --> Command : published, same or newer
+Command --> Actor : one line
+@enduml

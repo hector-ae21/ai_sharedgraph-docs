@@ -1,0 +1,21 @@
+@startuml publish-race
+!include _theme.iuml
+
+hide footbox
+
+participant "Computer A\nolder commit" as A
+participant "Store" as Store
+participant "Computer B\nnewer commit" as B
+
+A -> Store : read graph/app
+Store --> A : revision 1
+B -> Store : read graph/app
+Store --> B : revision 1
+B -> Store : push, if still at revision 1
+Store --> B : taken, now revision 2
+A -> Store : push, if still at revision 1
+Store --> A : refused
+A -> Store : read graph/app again
+Store --> A : revision 2, of a newer commit
+A -> A : leave it, and say that\nthe store has a newer graph
+@enduml

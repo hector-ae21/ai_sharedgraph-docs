@@ -1,0 +1,29 @@
+@startuml store-use-cases
+!include _theme.iuml
+left to right direction
+
+actor "Developer" as Developer
+actor "Store owner" as Owner
+actor "Graph publisher" as Publisher
+actor "Scheduled job" as Job
+
+rectangle "Sharedgraph" {
+  usecase "UC-01\ninstallAgents()" as UC01
+  usecase "UC-02\ncreateStore()" as UC02
+  usecase "UC-03\nlistProjects()" as UC03
+  usecase "UC-10\nverifyStore()" as UC10
+  usecase "UC-04\nbuildGraph()" as UC04
+  usecase "UC-05\npublishGraph()" as UC05
+  usecase "UC-06\nsyncStore()" as UC06
+}
+
+Developer --> UC01
+Owner --> UC02
+Owner --> UC03
+Owner --> UC10
+Publisher --> UC04
+Publisher --> UC05
+Job --> UC06
+UC06 .up.> UC05 : <<include>>
+UC06 .up.> UC04 : <<include>>
+@enduml

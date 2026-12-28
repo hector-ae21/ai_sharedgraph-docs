@@ -1,0 +1,50 @@
+@startuml uc-serve-tools
+!include _theme.iuml
+
+state serveTools as "UC-12 serveTools()" {
+
+  state " " as Agreeing
+  state " " as Waiting
+  state " " as Locating
+  state " " as Answering
+
+  [*] --> Agreeing
+  note on link
+  <b>Coding agent</b> starts the server and sends its first message
+  end note
+
+  Agreeing --> Waiting
+  note on link
+  <b>Sharedgraph</b> answers with a protocol revision that both speak
+  end note
+
+  Waiting --> Locating
+  note on link
+  <b>Coding agent</b> calls a tool
+  end note
+
+  Locating --> Answering
+  note on link
+  <b>Sharedgraph</b> takes the folder from the call, from the roots
+  of the client or from where it was started
+  end note
+
+  Answering --> [*]
+  note on link
+  <b>Sharedgraph</b> runs the same command as a terminal would, and
+  sends a bounded text
+  end note
+}
+
+serveTools --> ANSWER_GIVEN
+note on link
+a result for each call; the server goes on until its
+input closes
+end note
+
+serveTools -[#FF9A3D]-> AGENTS_READY
+note on link
+a call that fails is an error of the tool, and the
+server goes on
+end note
+@enduml

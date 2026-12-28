@@ -1,0 +1,25 @@
+@startuml session-refresh
+!include _theme.iuml
+
+hide footbox
+
+participant "Coding agent" as Agent
+participant "Hook of\nthe plugin" as Hook
+participant "sharedgraph\nhook session-start" as Command
+participant "Home folder" as Home
+participant "sharedgraph pull\ndetached" as Pull
+participant "Store" as Store
+
+Agent -> Hook : session starts
+Hook -> Command : start, without a shell
+Command -> Home : copy and its last check
+Home --> Command : graph of a commit
+opt no copy, or checked over an hour ago,\nand no wait after a failure
+  Command -> Pull : start and forget
+end
+Command --> Hook : at most six lines
+Hook --> Agent : same lines
+Pull -> Store : fetch what is new
+Store --> Pull : graph
+Pull -> Home : new copy, or a wait\nafter a failure
+@enduml

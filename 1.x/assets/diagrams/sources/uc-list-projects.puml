@@ -1,0 +1,50 @@
+@startuml uc-list-projects
+!include _theme.iuml
+
+state listProjects as "UC-03 listProjects()" {
+
+  state " " as Reading
+  state " " as Checking
+  state " " as Editing
+  state " " as Pushing
+
+  [*] --> Reading
+  note on link
+  <b>Store owner</b> names a project to add or remove, or a group
+  end note
+
+  Reading --> Checking
+  note on link
+  <b>Sharedgraph</b> reads sharedgraph.yml and the revision it has
+  end note
+
+  Checking --> Editing
+  note on link
+  <b>Sharedgraph</b> asks the remote for its default branch when
+  none was given, and refuses a name already taken
+  end note
+
+  Editing --> Pushing
+  note on link
+  <b>Sharedgraph</b> edits the document in place, so that
+  comments and order stay
+  end note
+
+  Pushing --> [*]
+  note on link
+  <b>Sharedgraph</b> pushes a commit to main, unless the file
+  changed meanwhile
+  end note
+}
+
+listProjects --> PROJECT_LISTED
+note on link
+the list says what was asked; exit 0
+end note
+
+listProjects -[#FF9A3D]-> STORE_READY
+note on link
+the name is taken · the file changed meanwhile ·
+the push is refused; exit 1
+end note
+@enduml

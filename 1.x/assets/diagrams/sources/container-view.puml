@@ -1,0 +1,30 @@
+@startuml container-view
+!include _theme.iuml
+
+top to bottom direction
+
+component "Coding agent" as Agent
+actor "Person or\nscheduled job" as Person
+
+package "Computer of the user                                                                                " {
+  component "Session hook\nof the plugin" as Hook
+  component "MCP server\nsharedgraph mcp" as MCP
+  component "sharedgraph\none process a command" as CLI
+  file "Clone of the project" as Project
+  database "Home folder\nconfiguration, copies\nof graphs, records" as Home
+  component "Engine\nseparate program" as Engine
+}
+package "Git server" {
+  database "Store" as Store
+}
+
+Agent --> Hook : session\nstarts
+Agent --> MCP : tool call
+Person ---> CLI : command
+Hook --> CLI : starts
+MCP --> CLI : same commands,\nin its own process
+CLI --> Project : Git,\nread only
+CLI --> Home : reads and\nwrites
+CLI --> Engine : folder of sources,\nonly to build
+CLI -right-> Store : git fetch\nand push
+@enduml

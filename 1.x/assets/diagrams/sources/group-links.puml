@@ -1,0 +1,20 @@
+@startuml group-links
+!include _theme.iuml
+
+top to bottom direction
+
+package "Another project of the group" {
+  component "Its callers there" as Callers
+  component "Code that writes the\nfull name" as Proven
+  component "Code that writes only\nthe same name" as NameOnly
+  component "File that imports\na package" as Import
+}
+package "                                                              Project of the question" {
+  component "Function or type\nand its callers" as Symbol
+}
+
+Callers -right-> Proven : followed, up to\nthe depth
+Proven --> Symbol : proven link
+NameOnly ..> Symbol : name only,\nnot followed
+Import ..> Symbol : listed,\nwithout names
+@enduml

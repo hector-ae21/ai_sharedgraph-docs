@@ -1,0 +1,29 @@
+@startuml publish-decision
+!include _theme.iuml
+
+start
+if (Secret found?) then (yes)
+  :secrets.found;
+  stop
+endif
+:Sign meta.json when there is a key;
+repeat
+  :Read what the store holds now;
+  if (Graph in the store?) then (none, damaged,\nor of an old address)
+  elseif () then (of a newer format)
+    :graph.version;
+    stop
+  elseif () then (same commit)
+    :skipped: same;
+    stop
+  elseif () then (newer commit)
+    :skipped: remote-newer;
+    stop
+  else (older commit)
+  endif
+  :Push with the revision\nthat was read as a lease;
+  backward :Someone else published;
+repeat while (Refused by the lease?) is (yes, up to\n4 attempts) not (no)
+:published;
+stop
+@enduml

@@ -1,0 +1,20 @@
+@startuml store-lookup
+!include _theme.iuml
+
+start
+if (config.yml names a store for\nthe owner or a parent group?) then (yes)
+  :Use that one;
+  stop
+endif
+repeat
+  :Take the owner, then its parent groups;
+  :Try its repository graphs, over SSH first\nwhen the project uses SSH, then HTTPS;
+  if (Is it a store?) then (yes)
+    :Use it;
+    stop
+  endif
+  :Remember the answer: a day when\nnot found, an hour when denied;
+repeat while (Another parent group?) is (yes) not (no)
+:No store;
+stop
+@enduml

@@ -1,0 +1,44 @@
+@startuml uc-start-session
+!include _theme.iuml
+
+state startSession as "UC-11 startSession()" {
+
+  state " " as Finding
+  state " " as Looking
+  state " " as Telling
+
+  [*] --> Finding
+  note on link
+  <b>Coding agent</b> starts, resumes or clears a session in a folder
+  end note
+
+  Finding --> Looking
+  note on link
+  <b>Plugin</b> finds the installed command and starts it without
+  a shell
+  end note
+
+  Looking --> Telling
+  note on link
+  <b>Sharedgraph</b> looks for a copy of the graph on this computer,
+  and asks nothing of the network
+  end note
+
+  Telling --> [*]
+  note on link
+  <b>Sharedgraph</b> prints at most six lines, and starts a pull that
+  runs on its own when the copy is missing or old
+  end note
+}
+
+startSession --> SESSION_INFORMED
+note on link
+the agent knows which graph there is; exit 0
+end note
+
+startSession -[#FF9A3D]-> AGENTS_READY
+note on link
+no graph, or something failed: nothing is printed and
+the session goes on; exit 0
+end note
+@enduml

@@ -1,0 +1,19 @@
+@startuml agent-entry-lifecycle
+!include _theme.iuml
+
+hide empty description
+
+state "No entry" as None
+state "Entry of setup" as Ours
+state "Changed by hand" as Edited
+state "Entry of someone else" as Foreign
+
+[*] --> None
+[*] --> Foreign
+None --> Ours : setup: note, copy the file,\nadd the entry
+Ours --> Ours : setup from another\ninstallation: update it
+Ours --> None : uninstall: the file\nas it would be without it
+Ours --> Edited : the user edits it
+Edited --> Edited : setup and uninstall\nleave it, and uninstall says so
+Foreign --> Foreign : setup stops with\nagent.failed
+@enduml

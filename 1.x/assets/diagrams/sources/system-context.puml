@@ -1,0 +1,28 @@
+@startuml system-context
+!include _theme.iuml
+top to bottom direction
+
+actor "Developer" as Developer
+actor "Coding agent" as Agent
+actor "Graph publisher" as Publisher
+actor "Store owner" as Owner
+actor "Scheduled job" as Job
+
+rectangle "Sharedgraph\ncommand line, session hook\nand MCP server" as Sharedgraph
+component "Engine\ngraphify or\ncodebase-memory-mcp" as Engine
+rectangle "Clone of the project\nread, never written" as Project
+package "Git server" {
+  database "Store\nsharedgraph.yml and\none branch a graph" as Store
+  database "Repositories of\nthe projects" as Repositories
+}
+
+Developer --> Sharedgraph : asks
+Agent --> Sharedgraph : asks
+Publisher --> Sharedgraph : builds and\npublishes
+Owner --> Sharedgraph : sets up
+Job --> Sharedgraph : sync
+Sharedgraph -left-> Project : reads
+Sharedgraph -right-> Engine : starts,\nonly to build
+Sharedgraph --> Store : fetches and pushes
+Sharedgraph --> Repositories : clones,\nonly in sync
+@enduml

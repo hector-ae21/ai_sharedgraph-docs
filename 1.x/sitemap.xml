@@ -8,6 +8,412 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/"/>
     </url>
     <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/answering-a-question/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/answering-a-question/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/behavior/answering-a-question/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/building-a-graph/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/building-a-graph/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/behavior/building-a-graph/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/installing-into-agents/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/installing-into-agents/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/behavior/installing-into-agents/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/links-between-projects/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/links-between-projects/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/behavior/links-between-projects/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/publishing-and-fetching/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/publishing-and-fetching/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/behavior/publishing-and-fetching/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/sessions-and-mcp/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/sessions-and-mcp/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/behavior/sessions-and-mcp/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/signature-checks/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/signature-checks/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/behavior/signature-checks/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/the-copy-that-answers/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/the-copy-that-answers/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/behavior/the-copy-that-answers/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/the-secret-scan/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/behavior/the-secret-scan/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/behavior/the-secret-scan/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-001-nothing-written-in-a-project/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-001-nothing-written-in-a-project/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-001-nothing-written-in-a-project/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-002-build-from-an-export-of-a-commit/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-002-build-from-an-export-of-a-commit/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-002-build-from-an-export-of-a-commit/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-003-a-git-repository-is-the-store/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-003-a-git-repository-is-the-store/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-003-a-git-repository-is-the-store/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-004-one-commit-without-history-per-graph/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-004-one-commit-without-history-per-graph/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-004-one-commit-without-history-per-graph/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-005-always-a-full-build/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-005-always-a-full-build/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-005-always-a-full-build/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-006-join-the-graph-with-the-text/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-006-join-the-graph-with-the-text/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-006-join-the-graph-with-the-text/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-007-no-model-without-agreement/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-007-no-model-without-agreement/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-007-no-model-without-agreement/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-008-scan-before-publishing/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-008-scan-before-publishing/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-008-scan-before-publishing/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-009-sign-the-metadata-with-ssh/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-009-sign-the-metadata-with-ssh/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-009-sign-the-metadata-with-ssh/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-010-trust-is-chosen-by-the-reader/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-010-trust-is-chosen-by-the-reader/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-010-trust-is-chosen-by-the-reader/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-011-projects-and-stores-are-untrusted/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-011-projects-and-stores-are-untrusted/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-011-projects-and-stores-are-untrusted/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-012-refresh-in-the-background/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-012-refresh-in-the-background/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-012-refresh-in-the-background/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-013-a-contract-for-engines/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-013-a-contract-for-engines/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-013-a-contract-for-engines/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-014-change-agent-files-reversibly/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-014-change-agent-files-reversibly/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-014-change-agent-files-reversibly/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-015-only-proven-links-are-followed/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-015-only-proven-links-are-followed/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-015-only-proven-links-are-followed/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-016-a-recorded-public-contract/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-016-a-recorded-public-contract/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-016-a-recorded-public-contract/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/delivery/release-pipeline/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/delivery/release-pipeline/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/delivery/release-pipeline/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/delivery/running-in-ci/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/delivery/running-in-ci/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/delivery/running-in-ci/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/actors-and-use-cases/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/actors-and-use-cases/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/actors-and-use-cases/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/glossary/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/glossary/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/glossary/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/operator-context/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/operator-context/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/operator-context/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/stakeholders/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/stakeholders/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/stakeholders/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/supplementary-specification/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/supplementary-specification/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/supplementary-specification/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/system-context/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/system-context/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/system-context/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/vision/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/vision/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/vision/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/use-cases/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/analyze-impact/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/analyze-impact/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/use-cases/analyze-impact/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/build-graph/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/build-graph/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/use-cases/build-graph/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/create-store/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/create-store/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/use-cases/create-store/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/install-agents/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/install-agents/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/use-cases/install-agents/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/list-projects/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/list-projects/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/use-cases/list-projects/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/publish-graph/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/publish-graph/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/use-cases/publish-graph/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/pull-graph/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/pull-graph/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/use-cases/pull-graph/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/query-code/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/query-code/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/use-cases/query-code/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/serve-tools/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/serve-tools/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/use-cases/serve-tools/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/start-session/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/start-session/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/use-cases/start-session/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/sync-store/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/sync-store/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/use-cases/sync-store/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/verify-store/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/requirements/use-cases/verify-store/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/requirements/use-cases/verify-store/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/software/container-view/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/software/container-view/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/software/container-view/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/software/deployment-view/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/software/deployment-view/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/software/deployment-view/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/software/domain-model/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/software/domain-model/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/software/domain-model/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/software/runtime-components/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/software/runtime-components/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/software/runtime-components/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/software/use-case-realizations/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/software/use-case-realizations/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/software/use-case-realizations/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/trust/trust-and-data-flow/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/trust/trust-and-data-flow/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/trust/trust-and-data-flow/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/verification/risks-and-limits/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/verification/risks-and-limits/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/verification/risks-and-limits/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/verification/traceability-matrix/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/verification/traceability-matrix/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/verification/traceability-matrix/"/>
+    </url>
+    <url>
         <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/concepts/how-it-works/</loc>
         <lastmod>2026-12-28</lastmod>
         <changefreq>daily</changefreq>
@@ -223,6 +629,412 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/answering-a-question/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/answering-a-question/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/behavior/answering-a-question/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/building-a-graph/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/building-a-graph/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/behavior/building-a-graph/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/installing-into-agents/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/installing-into-agents/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/behavior/installing-into-agents/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/links-between-projects/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/links-between-projects/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/behavior/links-between-projects/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/publishing-and-fetching/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/publishing-and-fetching/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/behavior/publishing-and-fetching/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/sessions-and-mcp/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/sessions-and-mcp/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/behavior/sessions-and-mcp/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/signature-checks/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/signature-checks/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/behavior/signature-checks/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/the-copy-that-answers/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/the-copy-that-answers/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/behavior/the-copy-that-answers/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/the-secret-scan/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/behavior/the-secret-scan/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/behavior/the-secret-scan/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-001-nothing-written-in-a-project/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-001-nothing-written-in-a-project/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-001-nothing-written-in-a-project/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-002-build-from-an-export-of-a-commit/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-002-build-from-an-export-of-a-commit/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-002-build-from-an-export-of-a-commit/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-003-a-git-repository-is-the-store/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-003-a-git-repository-is-the-store/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-003-a-git-repository-is-the-store/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-004-one-commit-without-history-per-graph/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-004-one-commit-without-history-per-graph/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-004-one-commit-without-history-per-graph/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-005-always-a-full-build/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-005-always-a-full-build/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-005-always-a-full-build/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-006-join-the-graph-with-the-text/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-006-join-the-graph-with-the-text/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-006-join-the-graph-with-the-text/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-007-no-model-without-agreement/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-007-no-model-without-agreement/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-007-no-model-without-agreement/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-008-scan-before-publishing/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-008-scan-before-publishing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-008-scan-before-publishing/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-009-sign-the-metadata-with-ssh/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-009-sign-the-metadata-with-ssh/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-009-sign-the-metadata-with-ssh/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-010-trust-is-chosen-by-the-reader/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-010-trust-is-chosen-by-the-reader/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-010-trust-is-chosen-by-the-reader/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-011-projects-and-stores-are-untrusted/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-011-projects-and-stores-are-untrusted/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-011-projects-and-stores-are-untrusted/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-012-refresh-in-the-background/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-012-refresh-in-the-background/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-012-refresh-in-the-background/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-013-a-contract-for-engines/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-013-a-contract-for-engines/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-013-a-contract-for-engines/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-014-change-agent-files-reversibly/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-014-change-agent-files-reversibly/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-014-change-agent-files-reversibly/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-015-only-proven-links-are-followed/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-015-only-proven-links-are-followed/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-015-only-proven-links-are-followed/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-016-a-recorded-public-contract/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-016-a-recorded-public-contract/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-016-a-recorded-public-contract/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/delivery/release-pipeline/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/delivery/release-pipeline/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/delivery/release-pipeline/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/delivery/running-in-ci/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/delivery/running-in-ci/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/delivery/running-in-ci/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/actors-and-use-cases/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/actors-and-use-cases/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/actors-and-use-cases/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/glossary/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/glossary/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/glossary/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/operator-context/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/operator-context/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/operator-context/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/stakeholders/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/stakeholders/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/stakeholders/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/supplementary-specification/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/supplementary-specification/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/supplementary-specification/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/system-context/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/system-context/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/system-context/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/vision/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/vision/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/vision/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/use-cases/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/analyze-impact/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/analyze-impact/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/use-cases/analyze-impact/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/build-graph/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/build-graph/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/use-cases/build-graph/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/create-store/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/create-store/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/use-cases/create-store/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/install-agents/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/install-agents/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/use-cases/install-agents/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/list-projects/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/list-projects/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/use-cases/list-projects/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/publish-graph/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/publish-graph/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/use-cases/publish-graph/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/pull-graph/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/pull-graph/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/use-cases/pull-graph/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/query-code/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/query-code/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/use-cases/query-code/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/serve-tools/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/serve-tools/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/use-cases/serve-tools/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/start-session/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/start-session/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/use-cases/start-session/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/sync-store/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/sync-store/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/use-cases/sync-store/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/verify-store/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/requirements/use-cases/verify-store/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/requirements/use-cases/verify-store/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/software/container-view/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/software/container-view/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/software/container-view/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/software/deployment-view/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/software/deployment-view/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/software/deployment-view/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/software/domain-model/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/software/domain-model/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/software/domain-model/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/software/runtime-components/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/software/runtime-components/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/software/runtime-components/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/software/use-case-realizations/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/software/use-case-realizations/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/software/use-case-realizations/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/trust/trust-and-data-flow/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/trust/trust-and-data-flow/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/trust/trust-and-data-flow/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/verification/risks-and-limits/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/verification/risks-and-limits/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/verification/risks-and-limits/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/verification/traceability-matrix/</loc>
+        <lastmod>2026-12-28</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/verification/traceability-matrix/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/verification/traceability-matrix/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/concepts/how-it-works/</loc>
