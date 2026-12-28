@@ -13,6 +13,9 @@ function tree(context) {
     'published/0.x/index.html': 'home',
     'published/latest/index.html': '../0.x/',
     'published/index.html': 'latest/',
+    'published/0.x/404.html': 'error page',
+    'published/404.html': 'error page',
+    'site/404.html': 'error page',
     'published/versions.json': versions({}),
   });
   return {
