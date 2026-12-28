@@ -30,7 +30,7 @@ consulten. Nunca escribe dentro de tu proyecto.</p>
 
 <div class="site-logo-row" markdown>
 
-![Logo de Sharedgraph, tres nodos unidos a un centro común](assets/brand/sharedgraph-logo.svg){ loading=eager width="64" height="64" }
+![Logo de Sharedgraph, una S dibujada como un grafo de tres nodos conectados](assets/brand/sharedgraph-logo.svg){ loading=eager width="64" height="64" }
 
 <p>sharedgraph callers parseConfig --deep</p>
 
