@@ -51,9 +51,9 @@ Una respuesta es totalmente correcta cuando contiene exactamente los nombres o f
 
 <!-- measurements:versions:start -->
 
-- Fecha de las ejecuciones: 2026-12-27.
-- Sharedgraph en el commit `c242d47`, anterior a la primera versión.
-- graphify 0.9.134.
+- Fecha de las ejecuciones: 2026-12-28.
+- Sharedgraph 1.0.0.
+- graphify 0.9.137.
 - Claude Code 2.1.296.
 - Modelos, pedidos por su alias: `haiku` (`claude-haiku-5-5`) y `sonnet` (`claude-sonnet-5-6`), como se resolvieron los alias en el equipo que los ejecutó.
 - Intervalos: bootstrap pareado sobre las preguntas con semilla fija y 10000 remuestreos.
@@ -86,6 +86,7 @@ la raíz de un clon de [la herramienta](https://github.com/hector-ae21/ai_shared
 ```bash
 sharedgraph measure benchmark/questions.yml --out out/base-haiku-1 --model haiku --max-usd 11 --yes
 sharedgraph measure benchmark/questions-wide.yml --out out/wide-sonnet-1 --model sonnet --max-usd 16 --yes
+node benchmark/summary.mjs out
 ```
 
 El comando [measure](../reference/commands.md#sharedgraph-measure) también admite tus propias preguntas.

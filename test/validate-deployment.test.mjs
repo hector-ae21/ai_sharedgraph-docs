@@ -5,15 +5,15 @@ import test from 'node:test';
 import { validateDeployment } from '../scripts/validate-deployment.mjs';
 import { fixture } from './support/fixture.mjs';
 
-const versions = (entry) => JSON.stringify([{ version: '0.x', title: '0.x (0.1.0)', aliases: ['latest'], ...entry }]);
+const versions = (entry) => JSON.stringify([{ version: '1.x', title: '1.x (1.0.0)', aliases: ['latest'], ...entry }]);
 
 function tree(context) {
   const root = fixture(context, {
     'site/index.html': 'home',
-    'published/0.x/index.html': 'home',
-    'published/latest/index.html': '../0.x/',
+    'published/1.x/index.html': 'home',
+    'published/latest/index.html': '../1.x/',
     'published/index.html': 'latest/',
-    'published/0.x/404.html': 'error page',
+    'published/1.x/404.html': 'error page',
     'published/404.html': 'error page',
     'site/404.html': 'error page',
     'published/versions.json': versions({}),
@@ -21,8 +21,8 @@ function tree(context) {
   return {
     builtDirectory: resolve(root, 'site'),
     publishedDirectory: resolve(root, 'published'),
-    version: '0.x',
-    title: '0.x (0.1.0)',
+    version: '1.x',
+    title: '1.x (1.0.0)',
   };
 }
 
@@ -41,7 +41,7 @@ test('rejects stale content, a wrong title, a lost record and a lost alias', asy
   write('versions.json', versions({ aliases: [] }));
   await assert.rejects(() => validateDeployment(input), /latest does not point/u);
   write('versions.json', versions({}));
-  write('0.x/index.html', 'stale');
+  write('1.x/index.html', 'stale');
   await assert.rejects(() => validateDeployment(input), /differs from the generated site/u);
 });
 
@@ -51,7 +51,7 @@ test('requires every other edition to link to the documentation root', async (co
   const old = (href) => `<div class="md-banner__inner"><a href="${href}">current</a></div>`;
   mkdirSync(resolve(input.publishedDirectory, 'preview'));
   write('versions.json', JSON.stringify([
-    { version: '0.x', title: '0.x (0.1.0)', aliases: ['latest'] },
+    { version: '1.x', title: '1.x (1.0.0)', aliases: ['latest'] },
     { version: 'preview', title: 'preview (0.0.0)', aliases: [] },
   ]));
   write('preview/index.html', 'no banner');

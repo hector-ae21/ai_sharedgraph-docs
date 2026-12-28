@@ -5,8 +5,9 @@ import test from 'node:test';
 
 const LANGUAGES = ['en', 'es'];
 const COMMANDS = [
-  'setup', 'init', 'add', 'build', 'publish', 'pull', 'status', 'doctor', 'callers', 'calls', 'path', 'measure',
-  'hook session-start', 'uninstall',
+  'setup', 'uninstall', 'init', 'add', 'remove', 'group list', 'group add', 'group remove', 'build', 'publish',
+  'sync', 'pull', 'status', 'verify', 'doctor', 'site', 'mcp', 'callers', 'calls', 'path', 'impact', 'stats',
+  'measure', 'hook session-start',
 ];
 const EXIT_CODES = [0, 1, 2, 3];
 const read = (language, page) => readFileSync(resolve('docs', language, 'reference', page), 'utf8');

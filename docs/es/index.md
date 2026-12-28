@@ -9,7 +9,7 @@ hide:
 
 <div class="site-hero__copy" markdown>
 
-<p class="site-eyebrow">Grafos de conocimiento sobre Git · Sharedgraph 0.x</p>
+<p class="site-eyebrow">Grafos de conocimiento sobre Git · Sharedgraph 1.x</p>
 
 # Un grafo del código <span>para todo el equipo</span>
 
@@ -30,14 +30,14 @@ consulten. Nunca escribe dentro de tu proyecto.</p>
 
 <div class="site-logo-row" markdown>
 
-![Logo de Sharedgraph, tres nodos unidos a un centro común](assets/brand/sharedgraph-logo.svg){ loading=eager }
+![Logo de Sharedgraph, tres nodos unidos a un centro común](assets/brand/sharedgraph-logo.svg){ loading=eager width="64" height="64" }
 
 <p>sharedgraph callers parseConfig --deep</p>
 
 </div>
 
 ```text
-callers of parseConfig (graph da755e16cd, 0 behind)
+callers of parseConfig (graph 728eb864a9, 0 behind)
 loadConfig src/config.js:6
 2 startServer src/server.js:4 via loadConfig
 3 main src/app.js:4 via startServer
@@ -53,7 +53,7 @@ loadConfig src/config.js:6
 <div markdown>**Apache-2.0**<span markdown>Licencia de la herramienta</span></div>
 <div markdown>**Node.js 24+**<span markdown>Entorno de ejecución</span></div>
 <div markdown>**Solo Git**<span markdown>Los grafos se guardan en un repositorio</span></div>
-<div markdown>**0.x**<span markdown>Línea documentada</span></div>
+<div markdown>**1.x**<span markdown>Línea documentada</span></div>
 
 </div>
 
@@ -62,7 +62,7 @@ loadConfig src/config.js:6
 <!-- measurements:home:start -->
 
 En tres proyectos públicos grandes, Claude Code gastó menos tokens con Sharedgraph que sin
-grafo (un 26 % menos con Haiku y un 36 % menos con Sonnet), y no se observa ninguna diferencia en las respuestas correctas.
+grafo (un 32 % menos con Haiku y un 38 % menos con Sonnet), y no se observa ninguna diferencia en las respuestas correctas.
 [Ver las mediciones](measurements/index.md).
 
 <!-- measurements:home:end -->
@@ -99,12 +99,26 @@ más para compartirlo.
 
 ### Pregunta quién llama a qué { #ask-who-calls-what }
 
-`callers`, `calls` y `path` responden con el grafo y con una búsqueda de texto
-exacta en el proyecto.
+`callers`, `calls`, `path` e `impact` responden con el grafo, con cada resultado
+en su fichero y línea.
 
 </div>
 
 </div>
+
+## Con tu agente de programación { #with-your-coding-agent }
+
+Claude Code, Codex, Cursor, Gemini CLI y GitHub Copilot CLI pueden preguntar al grafo por
+sí mismos, y así dejan de recorrer el proyecto fichero a fichero. Pueden listar quién llama a
+una función, a qué llama, el camino entre dos funciones y a qué afecta un cambio. Basta con
+pedirlo con tus palabras, por ejemplo *¿Quién llama a parseConfig, directa o
+indirectamente?*
+
+```bash
+sharedgraph setup
+```
+
+[Conectar tu agente](guides/coding-agents.md)
 
 ## Seguridad { #safety }
 
@@ -155,9 +169,10 @@ Instala, construye un primer grafo y compártelo.
 
 ### Guías { #guides }
 
-Claude Code, el repositorio de datos, privacidad y resolución de problemas.
+Actualizaciones, grupos de proyectos, agentes de programación, secretos, firmas y
+resolución de problemas.
 
-[Abrir la guía de Claude Code](guides/claude-code.md)
+[Abrir las guías](guides/keep-graphs-up-to-date.md)
 
 </div>
 
@@ -165,7 +180,7 @@ Claude Code, el repositorio de datos, privacidad y resolución de problemas.
 
 ### Referencia { #reference }
 
-Comandos, configuración, formato del grafo y códigos de salida.
+Comandos, configuración, formato del grafo, herramientas MCP y códigos de salida.
 
 [Abrir la referencia](reference/commands.md)
 

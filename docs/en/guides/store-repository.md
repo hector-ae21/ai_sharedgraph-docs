@@ -12,8 +12,8 @@ of several projects.
 
 | Branch | Content |
 | --- | --- |
-| `main` | `sharedgraph.yml` and a generated `README.md` |
-| `graph/<name>` | One commit without parent with `graph.json.gz`, `meta.json` and `report.md` |
+| `main` | `sharedgraph.yml`, a generated `README.md` and, with `init --ci`, the scheduled job |
+| `graph/<name>` | One commit without parent with `graph.json.gz`, `meta.json` and, when there are any, `report.md` and `meta.json.sig` |
 
 Each publication replaces the branch of the project with a new commit without
 parent. See [Configuration](../reference/configuration.md) for `sharedgraph.yml`
@@ -36,9 +36,11 @@ publication that it has not seen.
 | `graph.json.gz` | 50 MiB, and 256 MiB once expanded |
 | `report.md` | 5 MiB |
 
-- Only these file names, as ordinary files. No symbolic links.
+- Only the known file names, as ordinary files. No symbolic links.
 - The SHA-256 of every file.
 - The number of nodes and edges that `meta.json` states.
+- A store may hold 2000 graph branches, and a fetch may bring 64 MB for each branch it asks for
+  and 2 GB in all.
 
 It writes to a temporary directory and renames it at the end, so a half-downloaded
 graph is never used.
@@ -79,7 +81,7 @@ Already a store: using it for the projects of github.com/acme
 ```
 
 A URL that names no owner, such as a local path, is not registered. Add it to
-[`config.yml`](../reference/configuration.md#files-on-each-computer) yourself.
+[`config.yml`](../reference/configuration.md#config-yml) yourself.
 
 Anyone who can read the store can read the graphs in it. Give the store the same
 access rules as the code it describes.

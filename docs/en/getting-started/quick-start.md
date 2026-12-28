@@ -5,23 +5,23 @@ description: Create a store, build the graph of a project and ask it which funct
 
 # Quick start
 
-## Set up Claude Code
+## Set up your coding agent
 
-`setup` installs the [plugin](../guides/claude-code.md) into Claude Code. Look first
-at what it would change:
+`setup` installs Sharedgraph into the [coding agents](../guides/coding-agents.md) it finds.
+Look first at what it would change. With only Claude Code:
 
 ```console
-sharedgraph setup --dry-run
+sharedgraph setup --agent claude --dry-run
 ```
 
 ```text
-claude-code:
+claude:
   Add the plugin marketplace hector-ae21/ai_sharedgraph
   Install the plugin sharedgraph@sharedgraph
 Dry run: nothing was changed.
 ```
 
-Run `sharedgraph setup` to do it. Skip this step if you do not use Claude Code.
+Run `sharedgraph setup` to do it. Skip this step if you do not use a coding agent.
 
 ## Create a store
 
@@ -51,7 +51,7 @@ sharedgraph build
 ```
 
 ```text
-Built the graph of da755e16cd: 10 nodes, 17 edges
+Built the graph of 728eb864a9: 10 nodes, 17 edges
 ```
 
 The graph is built from a clean export of a commit. Files that you have not
@@ -64,7 +64,7 @@ sharedgraph callers parseConfig --deep
 ```
 
 ```text
-callers of parseConfig (graph da755e16cd, 0 behind)
+callers of parseConfig (graph 728eb864a9, 0 behind)
 loadConfig src/config.js:6
 2 startServer src/server.js:4 via loadConfig
 3 main src/app.js:4 via startServer
@@ -76,7 +76,7 @@ sharedgraph path main parseConfig
 ```
 
 ```text
-path from main to parseConfig (graph da755e16cd, 0 behind)
+path from main to parseConfig (graph 728eb864a9, 0 behind)
 main src/app.js:3
 -> startServer src/server.js:3 (called at src/app.js:4)
 -> loadConfig src/config.js:5 (called at src/server.js:4)

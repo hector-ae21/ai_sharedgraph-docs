@@ -19,8 +19,8 @@ sharedgraph publish
 ```
 
 ```text
-Built the graph of da755e16cd: 10 nodes, 17 edges
-Published app at da755e16cd
+Built the graph of 728eb864a9: 10 nodes, 17 edges
+Published app at 728eb864a9
 ```
 
 `publish` takes a graph of the branch that the store lists. A graph of another branch
@@ -34,6 +34,9 @@ hint: Build main and publish that, or use --force.
 `--force` publishes it anyway. It also publishes over a graph that is the same or
 newer, which `publish` otherwise leaves in place.
 
+To publish without building by hand, see
+[Keep graphs up to date](../guides/keep-graphs-up-to-date.md).
+
 ## Everyone else
 
 ```console
@@ -42,13 +45,13 @@ sharedgraph status
 ```
 
 ```text
-Fetched the graph of da755e16cd
-project: github.com/acme/app at da755e16cd
-graph: da755e16cd (up to date), built 2026-12-27T16:58:09.173Z
-engine: graphify 0.9.134, model none
+Fetched the graph of 728eb864a9
+project: github.com/acme/app at 728eb864a9
+graph: 728eb864a9 (up to date), built 2026-12-28T09:08:08.520Z
+engine: graphify 0.9.137, model none
 size: 10 nodes, 17 edges
-fetched: 2026-12-27T16:58:16.068Z
-store: https://github.com/acme/graphs.git has da755e16cd
+fetched: 2026-12-28T09:08:48.625Z
+store: https://github.com/acme/graphs.git has 728eb864a9
 ```
 
 `pull` checks what it downloads before it uses it: the size, the file names and
@@ -56,16 +59,17 @@ the SHA-256 of every file.
 
 ## Many projects in one folder
 
-`--under` fetches the graph of every project checked out below a folder, up to six
-levels down:
+`--under` fetches the graph of every project checked out below a folder:
 
 ```console
 sharedgraph pull --under ~/code
 ```
 
 ```text
-current github.com/acme/app da755e16cd
-3 projects: 0 updated, 1 up to date, 2 without a graph, 0 failed
+updated github.com/acme/app 728eb864a9
+updated github.com/acme/core 5caa9d3f3a
+updated github.com/acme/shop 80e1229e01
+4 projects: 3 updated, 0 up to date, 1 without a graph, 0 failed
 ```
 
 ## A graph you built yourself
@@ -73,7 +77,7 @@ current github.com/acme/app da755e16cd
 `pull` keeps a graph built on this computer when the published one is not newer:
 
 ```text
-Already current: the graph built here of da755e16cd is not older than the published one
+Already current: the graph built here of d52eb9b774 is not older than the published one
 ```
 
 ## When two people publish at once

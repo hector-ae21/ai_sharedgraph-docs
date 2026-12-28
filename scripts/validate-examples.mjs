@@ -5,7 +5,7 @@ import { parse } from 'yaml';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const forbiddenIdentities = ['didactika', 'hector-ae21', 'resilientmq'];
-const STORE_KEYS = ['version', 'defaults', 'projects'];
+const STORE_KEYS = ['version', 'defaults', 'projects', 'signatures', 'allow', 'groups'];
 const DEFAULT_KEYS = ['engine', 'model', 'exclude'];
 const PROJECT_KEYS = ['url', 'branch', 'engine', 'model', 'exclude'];
 const PINNED_KEYS = ['url', 'commit'];

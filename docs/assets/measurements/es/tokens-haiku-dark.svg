@@ -5,28 +5,28 @@
 <rect x="150" y="31" width="10" height="10" rx="3" fill="#3987e5"/>
 <text x="166" y="40" fill="#9198a1">Con Sharedgraph</text>
 <text x="120" y="77" text-anchor="end" fill="#e6edf3">Quién lo llama</text>
-<path d="M130 62h362.7a5 5 0 0 1 0 10h-362.7z" fill="#6e7681"/>
-<text x="503.7" y="71" font-size="11" fill="#9198a1">90,7k</text>
-<path d="M130 74h305.8a5 5 0 0 1 0 10h-305.8z" fill="#3987e5"/>
-<text x="446.8" y="83" font-size="11" fill="#9198a1">76,7k</text>
+<path d="M130 62h372.2a5 5 0 0 1 0 10h-372.2z" fill="#6e7681"/>
+<text x="513.2" y="71" font-size="11" fill="#9198a1">63,1k</text>
+<path d="M130 74h197.6a5 5 0 0 1 0 10h-197.6z" fill="#3987e5"/>
+<text x="338.6" y="83" font-size="11" fill="#9198a1">33,9k</text>
 <text x="120" y="117" text-anchor="end" fill="#e6edf3">Impacto de un cambio</text>
 <path d="M130 102h495a5 5 0 0 1 0 10h-495z" fill="#6e7681"/>
-<text x="636" y="111" font-size="11" fill="#9198a1">123,3k</text>
-<path d="M130 114h327.6a5 5 0 0 1 0 10h-327.6z" fill="#3987e5"/>
-<text x="468.6" y="123" font-size="11" fill="#9198a1">82,0k</text>
+<text x="636" y="111" font-size="11" fill="#9198a1">83,6k</text>
+<path d="M130 114h318.4a5 5 0 0 1 0 10h-318.4z" fill="#3987e5"/>
+<text x="459.4" y="123" font-size="11" fill="#9198a1">54,1k</text>
 <text x="120" y="157" text-anchor="end" fill="#e6edf3">Encontrar un fichero</text>
-<path d="M130 142h253.9a5 5 0 0 1 0 10h-253.9z" fill="#6e7681"/>
-<text x="394.9" y="151" font-size="11" fill="#9198a1">63,8k</text>
-<path d="M130 154h261.6a5 5 0 0 1 0 10h-261.6z" fill="#3987e5"/>
-<text x="402.6" y="163" font-size="11" fill="#9198a1">65,8k</text>
+<path d="M130 142h242.2a5 5 0 0 1 0 10h-242.2z" fill="#6e7681"/>
+<text x="383.2" y="151" font-size="11" fill="#9198a1">41,3k</text>
+<path d="M130 154h254.6a5 5 0 0 1 0 10h-254.6z" fill="#3987e5"/>
+<text x="395.6" y="163" font-size="11" fill="#9198a1">43,4k</text>
 <text x="120" y="197" text-anchor="end" fill="#e6edf3">No existe</text>
-<path d="M130 182h189.3a5 5 0 0 1 0 10h-189.3z" fill="#6e7681"/>
-<text x="330.3" y="191" font-size="11" fill="#9198a1">47,9k</text>
-<path d="M130 194h203.5a5 5 0 0 1 0 10h-203.5z" fill="#3987e5"/>
-<text x="344.5" y="203" font-size="11" fill="#9198a1">51,4k</text>
+<path d="M130 182h196.1a5 5 0 0 1 0 10h-196.1z" fill="#6e7681"/>
+<text x="337.1" y="191" font-size="11" fill="#9198a1">33,6k</text>
+<path d="M130 194h184.8a5 5 0 0 1 0 10h-184.8z" fill="#3987e5"/>
+<text x="325.8" y="203" font-size="11" fill="#9198a1">31,7k</text>
 <text x="120" y="237" text-anchor="end" fill="#e6edf3">Camino entre dos</text>
-<path d="M130 222h415.7a5 5 0 0 1 0 10h-415.7z" fill="#6e7681"/>
-<text x="556.7" y="231" font-size="11" fill="#9198a1">103,8k</text>
-<path d="M130 234h212.1a5 5 0 0 1 0 10h-212.1z" fill="#3987e5"/>
-<text x="353.1" y="243" font-size="11" fill="#9198a1">53,5k</text>
+<path d="M130 222h422.3a5 5 0 0 1 0 10h-422.3z" fill="#6e7681"/>
+<text x="563.3" y="231" font-size="11" fill="#9198a1">71,4k</text>
+<path d="M130 234h231a5 5 0 0 1 0 10h-231z" fill="#3987e5"/>
+<text x="372" y="243" font-size="11" fill="#9198a1">39,5k</text>
 </svg>

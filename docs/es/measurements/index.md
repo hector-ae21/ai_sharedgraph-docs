@@ -25,9 +25,9 @@ menos, o que acertó menos preguntas. Entre paréntesis, el intervalo del 95 % s
 
 | Preguntas y modelo | Tokens | Coste por pregunta (USD) | Llamadas | Totalmente correctas (puntos) |
 | --- | --- | --- | --- | --- |
-| Proyectos pequeños, Haiku | -17 % (de -29 % a -4 %) | -0,0004 (de -0,0008 a -0,0001) | -0,6 (de -1,3 a -0,1) | +1 (de 0 a +3) |
-| Proyectos grandes, Haiku | -26 % (de -35 % a -14 %) | -0,0007 (de -0,0012 a -0,0004) | -1,7 (de -2,8 a -0,8) | -1 (de -4 a +2) |
-| Proyectos grandes, Sonnet | -36 % (de -45 % a -24 %) | -0,0089 (de -0,0148 a -0,0031) | -1,5 (de -2,3 a -0,8) | +4 (de 0 a +11) |
+| Proyectos pequeños, Haiku | -17 % (de -28 % a -4 %) | -0,0003 (de -0,0006 a -0,0000) | -0,3 (de -0,9 a +0,2) | +2 (de -1 a +4) |
+| Proyectos grandes, Haiku | -32 % (de -42 % a -19 %) | -0,0008 (de -0,0012 a -0,0004) | -2,0 (de -3,1 a -1,0) | 0 (de -7 a +7) |
+| Proyectos grandes, Sonnet | -38 % (de -48 % a -24 %) | -0,0096 (de -0,0137 a -0,0055) | -1,5 (de -2,2 a -0,9) | +1 (de -2 a +4) |
 
 **No se observa ninguna diferencia en las respuestas correctas:** todos los intervalos de la
 última columna incluyen el cero.
@@ -38,25 +38,25 @@ menos, o que acertó menos preguntas. Entre paréntesis, el intervalo del 95 % s
 
 <!-- measurements:charts:start -->
 
-![Tokens medios por pregunta según el tipo, proyectos grandes, Haiku](../assets/measurements/es/tokens-haiku-light.svg#only-light){ .site-chart }
-![Tokens medios por pregunta según el tipo, proyectos grandes, Haiku](../assets/measurements/es/tokens-haiku-dark.svg#only-dark){ .site-chart }
-![Tokens medios por pregunta según el tipo, proyectos grandes, Haiku](../assets/measurements/es/narrow-tokens-haiku-light.svg#only-light){ .site-chart-narrow }
-![Tokens medios por pregunta según el tipo, proyectos grandes, Haiku](../assets/measurements/es/narrow-tokens-haiku-dark.svg#only-dark){ .site-chart-narrow }
+![Tokens medios por pregunta según el tipo, proyectos grandes, Haiku](../assets/measurements/es/tokens-haiku-light.svg#only-light){ .site-chart width="720" height="262" }
+![Tokens medios por pregunta según el tipo, proyectos grandes, Haiku](../assets/measurements/es/tokens-haiku-dark.svg#only-dark){ .site-chart width="720" height="262" }
+![Tokens medios por pregunta según el tipo, proyectos grandes, Haiku](../assets/measurements/es/narrow-tokens-haiku-light.svg#only-light){ .site-chart-narrow width="360" height="280" }
+![Tokens medios por pregunta según el tipo, proyectos grandes, Haiku](../assets/measurements/es/narrow-tokens-haiku-dark.svg#only-dark){ .site-chart-narrow width="360" height="280" }
 
-![Tokens medios por pregunta según el tipo, proyectos grandes, Sonnet](../assets/measurements/es/tokens-sonnet-light.svg#only-light){ .site-chart }
-![Tokens medios por pregunta según el tipo, proyectos grandes, Sonnet](../assets/measurements/es/tokens-sonnet-dark.svg#only-dark){ .site-chart }
-![Tokens medios por pregunta según el tipo, proyectos grandes, Sonnet](../assets/measurements/es/narrow-tokens-sonnet-light.svg#only-light){ .site-chart-narrow }
-![Tokens medios por pregunta según el tipo, proyectos grandes, Sonnet](../assets/measurements/es/narrow-tokens-sonnet-dark.svg#only-dark){ .site-chart-narrow }
+![Tokens medios por pregunta según el tipo, proyectos grandes, Sonnet](../assets/measurements/es/tokens-sonnet-light.svg#only-light){ .site-chart width="720" height="262" }
+![Tokens medios por pregunta según el tipo, proyectos grandes, Sonnet](../assets/measurements/es/tokens-sonnet-dark.svg#only-dark){ .site-chart width="720" height="262" }
+![Tokens medios por pregunta según el tipo, proyectos grandes, Sonnet](../assets/measurements/es/narrow-tokens-sonnet-light.svg#only-light){ .site-chart-narrow width="360" height="280" }
+![Tokens medios por pregunta según el tipo, proyectos grandes, Sonnet](../assets/measurements/es/narrow-tokens-sonnet-dark.svg#only-dark){ .site-chart-narrow width="360" height="280" }
 
-![Respuestas totalmente correctas por proyecto, Haiku](../assets/measurements/es/correct-haiku-light.svg#only-light){ .site-chart }
-![Respuestas totalmente correctas por proyecto, Haiku](../assets/measurements/es/correct-haiku-dark.svg#only-dark){ .site-chart }
-![Respuestas totalmente correctas por proyecto, Haiku](../assets/measurements/es/narrow-correct-haiku-light.svg#only-light){ .site-chart-narrow }
-![Respuestas totalmente correctas por proyecto, Haiku](../assets/measurements/es/narrow-correct-haiku-dark.svg#only-dark){ .site-chart-narrow }
+![Respuestas totalmente correctas por proyecto, Haiku](../assets/measurements/es/correct-haiku-light.svg#only-light){ .site-chart width="720" height="422" }
+![Respuestas totalmente correctas por proyecto, Haiku](../assets/measurements/es/correct-haiku-dark.svg#only-dark){ .site-chart width="720" height="422" }
+![Respuestas totalmente correctas por proyecto, Haiku](../assets/measurements/es/narrow-correct-haiku-light.svg#only-light){ .site-chart-narrow width="360" height="440" }
+![Respuestas totalmente correctas por proyecto, Haiku](../assets/measurements/es/narrow-correct-haiku-dark.svg#only-dark){ .site-chart-narrow width="360" height="440" }
 
-![Respuestas totalmente correctas por proyecto, Sonnet](../assets/measurements/es/correct-sonnet-light.svg#only-light){ .site-chart }
-![Respuestas totalmente correctas por proyecto, Sonnet](../assets/measurements/es/correct-sonnet-dark.svg#only-dark){ .site-chart }
-![Respuestas totalmente correctas por proyecto, Sonnet](../assets/measurements/es/narrow-correct-sonnet-light.svg#only-light){ .site-chart-narrow }
-![Respuestas totalmente correctas por proyecto, Sonnet](../assets/measurements/es/narrow-correct-sonnet-dark.svg#only-dark){ .site-chart-narrow }
+![Respuestas totalmente correctas por proyecto, Sonnet](../assets/measurements/es/correct-sonnet-light.svg#only-light){ .site-chart width="720" height="182" }
+![Respuestas totalmente correctas por proyecto, Sonnet](../assets/measurements/es/correct-sonnet-dark.svg#only-dark){ .site-chart width="720" height="182" }
+![Respuestas totalmente correctas por proyecto, Sonnet](../assets/measurements/es/narrow-correct-sonnet-light.svg#only-light){ .site-chart-narrow width="360" height="200" }
+![Respuestas totalmente correctas por proyecto, Sonnet](../assets/measurements/es/narrow-correct-sonnet-dark.svg#only-dark){ .site-chart-narrow width="360" height="200" }
 
 <!-- measurements:charts:end -->
 
@@ -64,16 +64,16 @@ menos, o que acertó menos preguntas. Entre paréntesis, el intervalo del 95 % s
 
 <!-- measurements:weak:start -->
 
-- **Encontrar un fichero, o preguntar por algo que no existe.** Cambio en los tokens medios: +5 % (Proyectos pequeños, Haiku), +5 % (Proyectos grandes, Haiku), +1 % (Proyectos grandes, Sonnet).
-- **Los proyectos pequeños ganan menos.** Los tokens totales cambian -17 % con Haiku en los pequeños y -26 % con Haiku y -36 % con Sonnet en los grandes.
-- **Otros tipos de pregunta sin ahorro en tokens medios:** "Quién lo llama" +1 % (Proyectos pequeños, Haiku), "A qué llama" +6 % (Proyectos pequeños, Haiku).
-- **Respuestas totalmente correctas:** hugo con Haiku tuvo 27/30 con Sharedgraph y 29/30 sin grafo.
-- **Hugo con Haiku**, respuestas leídas a mano. `hugo-03` pide quién llama dentro de un paquete;
-  el grafo lista también llamadas de fuera, y en 2 de 5 rondas el modelo no las descartó.
-  `hugo-01` omitió una llamada en 1 de 5 rondas.
+- **Encontrar un fichero, o preguntar por algo que no existe.** Cambio en los tokens medios: +2 % (Proyectos pequeños, Haiku), 0 % (Proyectos grandes, Haiku), -1 % (Proyectos grandes, Sonnet).
+- **Los proyectos pequeños ganan menos.** Los tokens totales cambian -17 % con Haiku en los pequeños y -32 % con Haiku y -38 % con Sonnet en los grandes.
+- **Respuestas totalmente correctas:** express con Haiku tuvo 27/30 con Sharedgraph y 28/30 sin grafo.
+- **Respuestas totalmente correctas:** hugo con Haiku tuvo 26/30 con Sharedgraph y 29/30 sin grafo.
+- **Hugo con Haiku**, respuestas leídas a mano. `hugo-01` omitió la misma llamada,
+  `OpenFilesForWriting`, en 3 de 5 rondas, y `hugo-03` terminó con una respuesta vacía
+  en 1 de 5.
 - **Ejecuciones en las que el agente no llamó al comando.** El agente decide si llama a
   `sharedgraph`; en el modo Sharedgraph, estas ejecuciones no intentaron ningún comando de consola,
-  que es la única forma de llamarlo, y solo buscaron y leyeron ficheros: 111 de 180 (Proyectos pequeños, Haiku), 31 de 90 (Proyectos grandes, Haiku), 30 de 90 (Proyectos grandes, Sonnet).
+  que es la única forma de llamarlo, y solo buscaron y leyeron ficheros: 89 de 180 (Proyectos pequeños, Haiku), 30 de 90 (Proyectos grandes, Haiku), 30 de 90 (Proyectos grandes, Sonnet).
 
 <!-- measurements:weak:end -->
 
@@ -87,22 +87,20 @@ real.
 
 | Preguntas y modelo | Modo | Totalmente correctas | Tokens medios | Coste medio (USD) | Llamadas |
 | --- | --- | --- | --- | --- | --- |
-| Proyectos pequeños, Haiku | Sin grafo | 175/180 | 79,6k | 0,0020 | 2,7 |
-| Proyectos pequeños, Haiku | graphify | 171/180 | 73,2k | 0,0022 | 2,3 |
-| Proyectos pequeños, Haiku | Sharedgraph | 177/180 | 66,1k | 0,0016 | 2,1 |
-| Proyectos grandes, Haiku | Sin grafo | 88/90 | 92,1k | 0,0026 | 3,9 |
-| Proyectos grandes, Haiku | graphify | 90/90 | 96,5k | 0,0027 | 3,6 |
-| Proyectos grandes, Haiku | Sharedgraph | 87/90 | 68,6k | 0,0018 | 2,2 |
-| Proyectos grandes, Sonnet | Sin grafo | 84/90 | 77,3k | 0,0243 | 2,8 |
-| Proyectos grandes, Sonnet | graphify | 87/90 | 76,8k | 0,0271 | 2,6 |
-| Proyectos grandes, Sonnet | Sharedgraph | 88/90 | 49,8k | 0,0154 | 1,3 |
+| Proyectos pequeños, Haiku | Sin grafo | 174/180 | 51,7k | 0,0017 | 2,5 |
+| Proyectos pequeños, Haiku | graphify | 174/180 | 49,8k | 0,0019 | 2,4 |
+| Proyectos pequeños, Haiku | Sharedgraph | 177/180 | 43,1k | 0,0013 | 2,2 |
+| Proyectos grandes, Haiku | Sin grafo | 86/90 | 62,8k | 0,0023 | 4,0 |
+| Proyectos grandes, Haiku | graphify | 87/90 | 75,4k | 0,0029 | 4,2 |
+| Proyectos grandes, Haiku | Sharedgraph | 86/90 | 42,8k | 0,0015 | 2,0 |
+| Proyectos grandes, Sonnet | Sin grafo | 88/90 | 49,9k | 0,0197 | 2,7 |
+| Proyectos grandes, Sonnet | graphify | 87/90 | 50,3k | 0,0240 | 2,4 |
+| Proyectos grandes, Sonnet | Sharedgraph | 89/90 | 31,2k | 0,0101 | 1,2 |
 
 Donde graphify usado directamente lo hizo mejor que Sharedgraph:
 
-- Proyectos pequeños, Haiku, menos tokens medios: "Quién lo llama" 74,5k frente a 74,7k; "A qué llama" 81,3k frente a 91,0k; "Encontrar un fichero" 49,4k frente a 52,2k.
-- Proyectos grandes, Haiku, más respuestas totalmente correctas: todos los proyectos 90/90 frente a 87/90; hugo 30/30 frente a 27/30.
-- Proyectos grandes, Haiku, menos tokens medios: "No existe" 50,3k frente a 51,4k.
-- Proyectos grandes, Sonnet, menos tokens medios: "Encontrar un fichero" 50,1k frente a 52,6k.
+- Proyectos pequeños, Haiku, menos tokens medios: "A qué llama" 56,3k frente a 58,5k; "Encontrar un fichero" 32,7k frente a 33,3k.
+- Proyectos grandes, Haiku, más respuestas totalmente correctas: todos los proyectos 87/90 frente a 86/90; hugo 28/30 frente a 26/30.
 
 <!-- measurements:graphify:end -->
 
@@ -125,5 +123,5 @@ Donde graphify usado directamente lo hizo mejor que Sharedgraph:
 
 Las ejecuciones, las preguntas, las estadísticas y los programas que las calculan están en la carpeta
 `benchmark` de
-[hector-ae21/ai_sharedgraph](https://github.com/hector-ae21/ai_sharedgraph/tree/v0.1.0/benchmark). El
+[hector-ae21/ai_sharedgraph](https://github.com/hector-ae21/ai_sharedgraph/tree/v1.0.1/benchmark). El
 [método](method.md) explica cómo se ejecutaron y cómo repetirlas.

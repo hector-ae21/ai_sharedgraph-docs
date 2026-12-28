@@ -38,11 +38,11 @@ accessibility. The browser checks need `npx playwright install chromium`.
 
 ## Versioning
 
-Every merge to the default `v0.x` branch creates an immutable publication tag and
-GitHub Release, and updates the `0.x` edition in place.
+Every merge to the default `v1.x` branch creates an immutable publication tag and
+GitHub Release, and updates the `1.x` edition in place.
 
 ## Pull requests
 
-Use a focused branch from `v0.x` and
+Use a focused branch from `v1.x` and
 [Conventional Commits](https://www.conventionalcommits.org). The pull-request
 workflow builds a preview artifact; it cannot deploy the public site.

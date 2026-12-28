@@ -49,9 +49,9 @@ An answer is fully correct when it holds exactly the expected names or files.
 
 <!-- measurements:versions:start -->
 
-- Date of the runs: 2026-12-27.
-- Sharedgraph at commit `c242d47`, before the first release.
-- graphify 0.9.134.
+- Date of the runs: 2026-12-28.
+- Sharedgraph 1.0.0.
+- graphify 0.9.137.
 - Claude Code 2.1.296.
 - Models, asked by alias: `haiku` (`claude-haiku-5-5`) and `sonnet` (`claude-sonnet-5-6`), as the aliases resolved on the computer that ran them.
 - Intervals: paired bootstrap over the questions with a fixed seed and 10000 resamples.
@@ -84,6 +84,7 @@ a clone of [the tool](https://github.com/hector-ae21/ai_sharedgraph):
 ```bash
 sharedgraph measure benchmark/questions.yml --out out/base-haiku-1 --model haiku --max-usd 11 --yes
 sharedgraph measure benchmark/questions-wide.yml --out out/wide-sonnet-1 --model sonnet --max-usd 16 --yes
+node benchmark/summary.mjs out
 ```
 
 The [measure](../reference/commands.md#sharedgraph-measure) command also takes your own questions.

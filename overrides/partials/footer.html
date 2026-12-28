@@ -22,12 +22,12 @@
     <div class="md-grid site-foot__in">
       <div class="site-foot__about">
         <a class="site-brand" href="{{ nav.homepage.url | url }}">
-          <span class="site-tile"><img src="{{ config.theme.logo | url }}" alt=""></span>
+          <span class="site-tile"><img src="{{ config.theme.logo | url }}" alt="" width="160" height="160"></span>
           <span class="site-wordmark"><b>{{ config.site_name }}</b></span>
         </a>
         <p>{{ config.site_description }}</p>
         <a class="site-author" href="{{ author.url }}">
-          <img src="{{ author.avatar | url }}" alt="" width="32" height="32" loading="lazy">
+          <img src="{{ author.avatar | url }}" alt="" width="32" height="32" loading="{{ 'eager' if page.meta and page.meta.moved_to else 'lazy' }}">
           <span>{{ author.name }}</span>
         </a>
       </div>
@@ -56,7 +56,6 @@
       <div class="site-foot__column">
         <p>{{ t.project }}</p>
         <ul>
-          <li><a href="{{ 'project/roadmap/' | url }}">{{ t.roadmap }}</a></li>
           <li><a href="{{ 'project/changelog/' | url }}">{{ t.changelog }}</a></li>
           {% for sister in product.sisters %}
             <li><a href="{{ sister.url }}">{{ sister.name }} ({{ sister.platform }})</a></li>
