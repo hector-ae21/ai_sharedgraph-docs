@@ -30,7 +30,7 @@ writes inside your project.</p>
 
 <div class="site-logo-row" markdown>
 
-![Sharedgraph logo, three nodes connected to a shared center](assets/brand/sharedgraph-logo.svg){ loading=eager width="64" height="64" }
+![Sharedgraph logo, an S drawn as a graph of three connected nodes](assets/brand/sharedgraph-logo.svg){ loading=eager width="64" height="64" }
 
 <p>sharedgraph callers parseConfig --deep</p>
 
