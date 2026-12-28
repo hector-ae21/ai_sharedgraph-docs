@@ -1,9 +1,16 @@
 ---
 title: Registro de cambios
-description: Cambios de cada versión de Sharedgraph, de la 0.1.0 a la 1.0.0.
+description: Cambios de cada versión de Sharedgraph, de la 0.1.0 a la 1.0.1.
 ---
 
 # Registro de cambios { #changelog }
+
+## 1.0.1 - 2026-12-28 { #101 }
+
+### Corregido { #fixed-101 }
+
+- `signing.key` en `config.yml` admite una ruta que empiece por `~/`, como
+  `SHAREDGRAPH_SIGNING_KEY`.
 
 ## 1.0.0 - 2026-12-28 { #100 }
 

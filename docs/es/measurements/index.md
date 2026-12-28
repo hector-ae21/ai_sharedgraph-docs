@@ -123,5 +123,5 @@ Donde graphify usado directamente lo hizo mejor que Sharedgraph:
 
 Las ejecuciones, las preguntas, las estadísticas y los programas que las calculan están en la carpeta
 `benchmark` de
-[hector-ae21/ai_sharedgraph](https://github.com/hector-ae21/ai_sharedgraph/tree/v1.0.0/benchmark). El
+[hector-ae21/ai_sharedgraph](https://github.com/hector-ae21/ai_sharedgraph/tree/v1.0.1/benchmark). El
 [método](method.md) explica cómo se ejecutaron y cómo repetirlas.

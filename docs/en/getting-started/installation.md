@@ -21,7 +21,7 @@ Sharedgraph finds the engine on `PATH`, or at the absolute path that you set in
 ## Install the command
 
 ```console
-npm install --global sharedgraph@1.0.0
+npm install --global sharedgraph@1.0.1
 ```
 
 ## Check the installation

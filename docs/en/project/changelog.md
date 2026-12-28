@@ -1,9 +1,16 @@
 ---
 title: Changelog
-description: Changes of each version of Sharedgraph, from 0.1.0 to 1.0.0.
+description: Changes of each version of Sharedgraph, from 0.1.0 to 1.0.1.
 ---
 
 # Changelog
+
+## 1.0.1 - 2026-12-28
+
+### Fixed
+
+- `signing.key` in `config.yml` takes a path that starts with `~/`, as `SHAREDGRAPH_SIGNING_KEY`
+  does.
 
 ## 1.0.0 - 2026-12-28
 

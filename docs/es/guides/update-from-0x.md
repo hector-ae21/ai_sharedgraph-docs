@@ -17,10 +17,10 @@ escribió `init --ci`, de cualquier versión desde 0.1.0, siguen funcionando.
     git --version
     ```
 
-2. Instala la 1.0.0.
+2. Instala la 1.0.1.
 
     ```console
-    npm install --global sharedgraph@1.0.0
+    npm install --global sharedgraph@1.0.1
     ```
 
 3. Ejecuta `sharedgraph doctor`.
@@ -32,8 +32,8 @@ escribió `init --ci`, de cualquier versión desde 0.1.0, siguen funcionando.
 - **Firmas obligatorias.** Con la política `require`, las copias descargadas por versiones
   anteriores cuentan como no verificadas: las consultas fallan con `signature.missing` hasta que
   ejecutes `sharedgraph pull` (o `pull --under <folder>`).
-- **Clave de firma.** `SHAREDGRAPH_SIGNING_KEY` admite una ruta absoluta o que empiece por `~/`,
-  y `signing.key` una ruta absoluta; lo demás se rechaza.
+- **Clave de firma.** `SHAREDGRAPH_SIGNING_KEY` y `signing.key` admiten una ruta absoluta o que
+  empiece por `~/`; lo demás se rechaza.
 - **Agentes.** Si la 1.0 queda instalada en otra carpeta o usa otro Node.js que antes, ejecuta
   `sharedgraph setup` otra vez. Actualiza el plugin de Claude Code desde `/plugin`.
 - **Scripts que ejecutan `sync` o `site`.** Un proyecto que el almacén no lista ahora falla con
@@ -59,6 +59,6 @@ escribió `init --ci`, de cualquier versión desde 0.1.0, siguen funcionando.
     | `home`, `graphDir` | Ejecuta `sharedgraph status --json` para el grafo de un proyecto; la carpeta es `SHAREDGRAPH_HOME` o `~/.sharedgraph` |
     | `currentProject` | Ejecuta `git remote get-url origin` y pasa la dirección a `parseRemote` |
     | `knownRoots`, `rememberRoot` | Nada: servían al propio Sharedgraph |
-    | Tipos distintos de los de la [entrada principal](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.0.0/src/index.ts) | Declara los tuyos; las formas de las respuestas `--json` son [estables](../reference/compatibility.md) |
+    | Tipos distintos de los de la [entrada principal](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.0.1/src/index.ts) | Declara los tuyos; las formas de las respuestas `--json` son [estables](../reference/compatibility.md) |
 
 Consulta el [registro de cambios](../project/changelog.md) para ver todo lo que ha cambiado.

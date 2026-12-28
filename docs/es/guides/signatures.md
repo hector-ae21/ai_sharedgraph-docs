@@ -24,8 +24,8 @@ posterior.
 
 3. Publica: `sharedgraph publish` o `sharedgraph sync --full`.
 
-`signing.key` admite una ruta absoluta. `SHAREDGRAPH_SIGNING_KEY` admite una ruta absoluta o una
-que empiece por `~/`.
+Las dos admiten una ruta absoluta o una que empiece por `~/`. La versión 1.0.0 solo admite `~/` en
+`SHAREDGRAPH_SIGNING_KEY`.
 
 ## Elige en quién confías { #choose-whom-you-trust }
 

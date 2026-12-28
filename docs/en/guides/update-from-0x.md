@@ -17,10 +17,10 @@ version from 0.1.0, keep working.
     git --version
     ```
 
-2. Install 1.0.0.
+2. Install 1.0.1.
 
     ```console
-    npm install --global sharedgraph@1.0.0
+    npm install --global sharedgraph@1.0.1
     ```
 
 3. Run `sharedgraph doctor`.
@@ -32,8 +32,8 @@ version from 0.1.0, keep working.
 - **Signatures required.** With the policy `require`, copies fetched by earlier versions count
   as unverified: queries fail with `signature.missing` until you run `sharedgraph pull` (or
   `pull --under <folder>`).
-- **Signing key.** `SHAREDGRAPH_SIGNING_KEY` takes an absolute path or one that starts with
-  `~/`, and `signing.key` an absolute path; anything else is refused.
+- **Signing key.** `SHAREDGRAPH_SIGNING_KEY` and `signing.key` take an absolute path or one
+  that starts with `~/`; anything else is refused.
 - **Coding agents.** If 1.0 is installed in another folder or runs on another Node.js than
   before, run `sharedgraph setup` again. Update the Claude Code plugin from `/plugin`.
 - **Scripts that run `sync` or `site`.** A project the store does not list now fails with
@@ -59,6 +59,6 @@ version from 0.1.0, keep working.
     | `home`, `graphDir` | Run `sharedgraph status --json` for the graph of a project; the home folder is `SHAREDGRAPH_HOME` or `~/.sharedgraph` |
     | `currentProject` | Run `git remote get-url origin` and give the address to `parseRemote` |
     | `knownRoots`, `rememberRoot` | Nothing: they served Sharedgraph itself |
-    | Types other than those of the [main entry](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.0.0/src/index.ts) | Declare your own; the shapes of `--json` answers are [stable](../reference/compatibility.md) |
+    | Types other than those of the [main entry](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.0.1/src/index.ts) | Declare your own; the shapes of `--json` answers are [stable](../reference/compatibility.md) |
 
 See the [changelog](../project/changelog.md) for everything that changed.

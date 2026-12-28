@@ -22,8 +22,8 @@ holds the project, the commit and the checksum of every file. It needs OpenSSH 8
 
 3. Publish: `sharedgraph publish` or `sharedgraph sync --full`.
 
-`signing.key` takes an absolute path. `SHAREDGRAPH_SIGNING_KEY` takes an absolute path or one
-that starts with `~/`.
+Both take an absolute path or one that starts with `~/`. Version 1.0.0 accepts `~/` only in
+`SHAREDGRAPH_SIGNING_KEY`.
 
 ## Choose whom you trust
 
