@@ -1,7 +1,7 @@
 const COMPLETE_VERSION = /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/u;
 
-/** The documentation edition of every Sharedgraph `0.x`. */
-export const EDITION = '0.x';
+/** The documentation edition of every Sharedgraph `1.x`. */
+export const EDITION = '1.x';
 
 /**
  * Parses a complete stable semantic version.
@@ -42,7 +42,7 @@ export function parseTagReferences(output) {
  */
 export function resolveDocumentationRelease({ applicationVersion, allTags, commitTags }) {
   const application = parseCompleteVersion(applicationVersion, 'Sharedgraph version');
-  if (application.major !== 0) throw new Error(`The edition ${EDITION} only documents Sharedgraph 0.x`);
+  if (application.major !== 1) throw new Error(`The edition ${EDITION} only documents Sharedgraph 1.x`);
   const tagged = (tags) => tags
     .filter((tag) => tag.startsWith('v') && COMPLETE_VERSION.test(tag.slice(1)))
     .map((tag) => parseCompleteVersion(tag.slice(1)));

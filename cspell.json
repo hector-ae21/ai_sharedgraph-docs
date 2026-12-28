@@ -27,7 +27,14 @@
         "Quítalo",
         "minificado",
         "publícala",
-        "gemini"
+        "gemini",
+        "Protégelo",
+        "nómbralo",
+        "Instálalo",
+        "instálala",
+        "alójala",
+        "alice",
+        "graphjson"
       ]
     }
   ],
@@ -92,6 +99,13 @@
     "hugo",
     "laravel",
     "octoform",
-    "remuestreos"
+    "remuestreos",
+    "cbmignore",
+    "pyproject",
+    "graphifyy",
+    "docstrings",
+    "AAAAC",
+    "gitea",
+    "ollama"
   ]
 }

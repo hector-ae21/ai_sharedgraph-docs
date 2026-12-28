@@ -1,6 +1,6 @@
 # Sharedgraph documentation
 
-[![Documentation CI](https://img.shields.io/github/actions/workflow/status/hector-ae21/ai_sharedgraph-docs/pull-request.yml?branch=v0.x&logo=github&label=docs)](https://github.com/hector-ae21/ai_sharedgraph-docs/actions/workflows/pull-request.yml)
+[![Documentation CI](https://img.shields.io/github/actions/workflow/status/hector-ae21/ai_sharedgraph-docs/pull-request.yml?branch=v1.x&logo=github&label=docs)](https://github.com/hector-ae21/ai_sharedgraph-docs/actions/workflows/pull-request.yml)
 [![Material for MkDocs](https://img.shields.io/badge/Material_for_MkDocs-9.8.3-526cfe?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -9,7 +9,8 @@ Source for the documentation of
 knowledge graph of every project with a team and its AI agents, using only Git.
 
 The published site is at <https://hector-ae21.github.io/ai_sharedgraph-docs/>. The
-current edition is `0.x`, with the alias `latest`. Publication tags share the
+current edition is `1.x`, with the alias `latest`; `0.x` stays in the version
+selector. Publication tags share the
 `MAJOR.MINOR` of the version they describe, while their patch number advances
 independently of the package.
 

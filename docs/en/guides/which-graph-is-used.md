@@ -35,21 +35,31 @@ Every query says which commit the graph comes from and how many commits behind i
 is. The files that changed since that commit are read from text only.
 
 ```console
+sharedgraph callers parseConfig
+```
+
+```text
+callers of parseConfig (graph 728eb864a9, 1 behind, changed files read as text: 1)
+loadConfig src/config.js:6
+= 1 result, tests left out
+```
+
+```console
 sharedgraph status
 ```
 
 ```text
-project: github.com/acme/app at 9aed31cfd5
-graph: da755e16cd (1 commit behind), built 2026-12-27T16:58:09.173Z
-engine: graphify 0.9.134, model none
+project: github.com/acme/app at d52eb9b774
+graph: 728eb864a9 (1 commit behind), built 2026-12-28T09:08:08.520Z
+engine: graphify 0.9.137, model none
 size: 10 nodes, 17 edges
-fetched: 2026-12-27T16:58:17.566Z
-store: https://github.com/acme/graphs.git has da755e16cd
+built here
+store: https://github.com/acme/graphs.git has 728eb864a9
 ```
 
 `status` exits 3 when the graph is outdated or missing. Without a graph, it suggests
 one next step: `init`, `add`, `build`, `pull` or `doctor`. With an invalid
-`config.yml` it fails and exits 1.
+`config.yml` it says that the store cannot be read, and `doctor` gives the reason.
 
 ## Calls on values
 

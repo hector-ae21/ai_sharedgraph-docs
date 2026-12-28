@@ -7,8 +7,8 @@ description: What the Claude Code plugin of Sharedgraph does at the start of a s
 
 The plugin lives in the same repository as the tool,
 [hector-ae21/ai_sharedgraph](https://github.com/hector-ae21/ai_sharedgraph). It has a
-hook that runs when a session starts and a skill that tells the agent how to query
-the graph.
+hook that runs when a session starts and a skill named `sharedgraph` that tells the agent how
+to query the graph.
 
 ## Install the plugin
 
@@ -16,11 +16,11 @@ Install the [command](../getting-started/installation.md) first. Then either run
 `setup`, which shows its changes with `--dry-run`:
 
 ```console
-sharedgraph setup --dry-run
+sharedgraph setup --agent claude --dry-run
 ```
 
 ```text
-claude-code:
+claude:
   Add the plugin marketplace hector-ae21/ai_sharedgraph
   Install the plugin sharedgraph@sharedgraph
 Dry run: nothing was changed.
@@ -35,6 +35,8 @@ Or type this in Claude Code:
 `setup` stops with `agent.failed` if Claude Code already has a plugin marketplace
 named `sharedgraph` that points somewhere else. The message says how to remove it.
 
+Update the plugin from `/plugin` when you update Sharedgraph.
+
 ## Remove it
 
 ```console
@@ -42,14 +44,7 @@ sharedgraph uninstall --dry-run
 ```
 
 `uninstall` removes only what `setup` installed. It says what it left and how to
-remove it. For example, with a marketplace that `setup` did not add:
-
-```text
-claude-code: Left the plugin marketplace sharedgraph: setup did not add it. To remove it: claude plugin marketplace remove sharedgraph
-Nothing to remove.
-Settings and local copies stay in ~/.sharedgraph; delete it to remove them.
-Dry run: nothing was changed.
-```
+remove it.
 
 ## What happens when a session starts
 
@@ -57,11 +52,12 @@ The hook runs `sharedgraph hook session-start`. It:
 
 1. Finds the project.
 2. Fetches the graph in the background when there is no local copy or the copy was
-   checked more than one hour ago.
+   checked more than one hour ago. After a failure or a missing graph it waits an hour before
+   it tries that project again, and then a day between attempts.
 3. Prints which graph the local copy has and the three query commands.
 
 ```text
-Sharedgraph has a code graph of this project (commit da755e16cd, built less than an hour ago).
+Sharedgraph has a code graph of this project (commit d52eb9b774, built less than an hour ago).
 Who calls a function: sharedgraph callers <name[@file]> [--deep]
 What a function calls: sharedgraph calls <name[@file]> [--deep]
 How one function reaches another: sharedgraph path <from> <to>
@@ -87,6 +83,13 @@ For anything else, search the files.
 | The hook fails | Nothing |
 
 The hook always exits 0, so a session starts as usual even without network access.
+
+## The skill
+
+The skill tells the agent when to ask the graph: who calls a function, what it calls, how one
+reaches another and who a change affects, before it reads many files. It tells the agent to
+check `unresolved:` lines and links by name in the files, and not to publish, allow a secret
+finding or send files to a model unless you ask.
 
 ## Graph text is data
 

@@ -9,7 +9,7 @@ hide:
 
 <div class="site-hero__copy" markdown>
 
-<p class="site-eyebrow">Knowledge graphs over Git · Sharedgraph 0.x</p>
+<p class="site-eyebrow">Knowledge graphs over Git · Sharedgraph 1.x</p>
 
 # One graph of the code <span>for the whole team</span>
 
@@ -30,14 +30,14 @@ writes inside your project.</p>
 
 <div class="site-logo-row" markdown>
 
-![Sharedgraph logo, three nodes connected to a shared center](assets/brand/sharedgraph-logo.svg){ loading=eager }
+![Sharedgraph logo, three nodes connected to a shared center](assets/brand/sharedgraph-logo.svg){ loading=eager width="64" height="64" }
 
 <p>sharedgraph callers parseConfig --deep</p>
 
 </div>
 
 ```text
-callers of parseConfig (graph da755e16cd, 0 behind)
+callers of parseConfig (graph 728eb864a9, 0 behind)
 loadConfig src/config.js:6
 2 startServer src/server.js:4 via loadConfig
 3 main src/app.js:4 via startServer
@@ -53,7 +53,7 @@ loadConfig src/config.js:6
 <div markdown>**Apache-2.0**<span markdown>License of the tool</span></div>
 <div markdown>**Node.js 24+**<span markdown>Runtime</span></div>
 <div markdown>**Git only**<span markdown>Graphs are stored in a repository</span></div>
-<div markdown>**0.x**<span markdown>Documented line</span></div>
+<div markdown>**1.x**<span markdown>Documented line</span></div>
 
 </div>
 
@@ -62,7 +62,7 @@ loadConfig src/config.js:6
 <!-- measurements:home:start -->
 
 On three large public projects, Claude Code used fewer tokens with Sharedgraph than without
-a graph (26% fewer with Haiku and 36% fewer with Sonnet), and no difference in correct answers is shown.
+a graph (32% fewer with Haiku and 38% fewer with Sonnet), and no difference in correct answers is shown.
 [See the measurements](measurements/index.md).
 
 <!-- measurements:home:end -->
@@ -99,12 +99,26 @@ share it.
 
 ### Ask who calls what
 
-`callers`, `calls` and `path` answer from the graph and from an exact text search
-of the project.
+`callers`, `calls`, `path` and `impact` answer from the graph, with each result
+at its file and line.
 
 </div>
 
 </div>
+
+## With your coding agent
+
+Claude Code, Codex, Cursor, Gemini CLI and GitHub Copilot CLI can ask the graph
+themselves, so that they stop searching the project file by file. They can list the
+callers of a function, what it calls, the path between two functions and what a change
+affects. A request in your own words is enough, such as *Who calls parseConfig, directly
+or not?*
+
+```bash
+sharedgraph setup
+```
+
+[Connect your agent](guides/coding-agents.md)
 
 ## Safety
 
@@ -155,9 +169,10 @@ Install, build a first graph and share it.
 
 ### Guides
 
-Claude Code, the data repository, privacy and troubleshooting.
+Updates, groups of projects, coding agents, secrets, signatures and
+troubleshooting.
 
-[Open the Claude Code guide](guides/claude-code.md)
+[Open the guides](guides/keep-graphs-up-to-date.md)
 
 </div>
 
@@ -165,7 +180,7 @@ Claude Code, the data repository, privacy and troubleshooting.
 
 ### Reference
 
-Commands, configuration, graph format and exit codes.
+Commands, configuration, graph format, MCP tools and exit codes.
 
 [Open the reference](reference/commands.md)
 

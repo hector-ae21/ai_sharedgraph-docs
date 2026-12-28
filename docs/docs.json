@@ -1,0 +1,14 @@
+{
+  "kind": ["cli", "skill"],
+  "standard": {
+    "paths": {
+      "getting-started/first-use": "getting-started/quick-start",
+      "reference/errors": "reference/exit-codes",
+      "studies": "measurements"
+    },
+    "extraSections": ["measurements", "project"],
+    "skip": {
+      "technical": "The architecture section is not written yet."
+    }
+  }
+}

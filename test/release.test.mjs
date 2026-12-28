@@ -6,26 +6,26 @@ import { resolveRelease } from '../scripts/resolve-release.mjs';
 import { fixture } from './support/fixture.mjs';
 
 const resolveFor = (input) =>
-  resolveDocumentationRelease({ applicationVersion: '0.1.0', allTags: [], commitTags: [], ...input });
+  resolveDocumentationRelease({ applicationVersion: '1.0.0', allTags: [], commitTags: [], ...input });
 
 test('starts a release line at patch zero and increments within it', () => {
-  assert.equal(resolveFor({}).publicationTag, 'v0.1.0');
-  assert.equal(resolveFor({}).title, '0.x (0.1.0)');
-  assert.equal(resolveFor({ allTags: ['v0.0.5', 'v0.0.9'] }).publicationTag, 'v0.1.0');
-  assert.equal(resolveFor({ allTags: ['v0.0.5', 'v0.1.0', 'v0.1.2', 'other'] }).publicationTag, 'v0.1.3');
+  assert.equal(resolveFor({}).publicationTag, 'v1.0.0');
+  assert.equal(resolveFor({}).title, '1.x (1.0.0)');
+  assert.equal(resolveFor({ allTags: ['v0.1.0', 'v0.1.9'] }).publicationTag, 'v1.0.0');
+  assert.equal(resolveFor({ allTags: ['v0.1.0', 'v1.0.0', 'v1.0.2', 'other'] }).publicationTag, 'v1.0.3');
 });
 
 test('reuses the tag of the commit and never moves the edition backwards', () => {
-  const release = resolveFor({ allTags: ['v0.1.0', 'v0.1.1'], commitTags: ['v0.1.0'] });
-  assert.equal(release.publicationTag, 'v0.1.0');
+  const release = resolveFor({ allTags: ['v1.0.0', 'v1.0.1'], commitTags: ['v1.0.0'] });
+  assert.equal(release.publicationTag, 'v1.0.0');
   assert.equal(release.reused, true);
   assert.equal(release.publish, false);
 });
 
 test('rejects what the edition cannot hold', () => {
-  assert.throws(() => resolveFor({ applicationVersion: '1.0.0' }), /only documents Sharedgraph 0\.x/u);
-  assert.throws(() => resolveFor({ commitTags: ['v0.0.5'], allTags: ['v0.0.5'] }), /does not match/u);
-  assert.throws(() => resolveFor({ commitTags: ['v0.1.0', 'v0.1.1'] }), /multiple release tags/u);
+  assert.throws(() => resolveFor({ applicationVersion: '0.7.0' }), /only documents Sharedgraph 1\.x/u);
+  assert.throws(() => resolveFor({ commitTags: ['v0.1.0'], allTags: ['v0.1.0'] }), /does not match/u);
+  assert.throws(() => resolveFor({ commitTags: ['v1.0.0', 'v1.0.1'] }), /multiple release tags/u);
   assert.throws(() => parseCompleteVersion('1.0'), /complete stable/u);
 });
 
@@ -38,11 +38,11 @@ test('resolves lightweight and annotated tags to their commits', () => {
 
 test('resolves the publication of a commit from a repository', async (context) => {
   const directory = fixture(context, {
-    'package.json': JSON.stringify({ documentedVersion: '0.1.0' }),
+    'package.json': JSON.stringify({ documentedVersion: '1.0.0' }),
   });
   execFileSync('git', ['init', '--quiet'], { cwd: directory });
   const output = await resolveRelease(directory, '0'.repeat(40));
-  assert.equal(output.publication_tag, 'v0.1.0');
+  assert.equal(output.publication_tag, 'v1.0.0');
   assert.equal(output.publish, 'true');
   await assert.rejects(() => resolveRelease(directory, 'HEAD'), /complete Git object ID/u);
 });

@@ -4,9 +4,11 @@ site_author: Hector Arrechea
 site_url: https://hector-ae21.github.io/ai_sharedgraph-docs/
 repo_name: hector-ae21/ai_sharedgraph-docs
 repo_url: https://github.com/hector-ae21/ai_sharedgraph-docs
-edit_uri: edit/v0.x/docs/
+edit_uri: edit/v1.x/docs/
 copyright: Copyright &copy; 2026 Hector Arrechea
 strict: true
+exclude_docs: |
+  /docs.json
 
 theme:
   name: material
@@ -66,7 +68,21 @@ plugins:
             "Quick start": "Inicio rápido"
             "Share with your team": "Compartir con tu equipo"
             "Guides": "Guías"
+            "Keep graphs up to date": "Mantener los grafos al día"
+            "Groups and impact": "Grupos e impacto"
+            "Static page of a store": "Página estática de un almacén"
+            "Coding agents": "Agentes de programación"
             "Claude Code": "Claude Code"
+            "Choose an engine": "Elegir un motor"
+            "Secrets": "Secretos"
+            "Signatures": "Firmas"
+            "Update from 0.x": "Actualizar desde 0.x"
+            "Remove a project or a graph": "Quitar un proyecto o un grafo"
+            "Concepts": "Conceptos"
+            "How it works": "Cómo funciona"
+            "Security": "Seguridad"
+            "MCP tools": "Herramientas MCP"
+            "Compatibility": "Compatibilidad"
             "Store repository": "Repositorio de grafos"
             "Which graph is used": "Qué grafo se usa"
             "Privacy and models": "Privacidad y modelos"
@@ -80,7 +96,6 @@ plugins:
             "Results": "Resultados"
             "Method": "Método"
             "Project": "Proyecto"
-            "Roadmap": "Hoja de ruta"
             "Changelog": "Registro de cambios"
             "Contributing": "Contribuir"
 
@@ -133,7 +148,9 @@ extra:
       - { text: commands, url: reference/commands/ }
       - { text: configuration, url: reference/configuration/ }
       - { text: graph_format, url: reference/graph-format/ }
+      - { text: mcp_tools, url: reference/mcp-tools/ }
       - { text: exit_codes, url: reference/exit-codes/ }
+      - { text: compatibility, url: reference/compatibility/ }
     sisters:
       - name: Octoform
         platform: GitHub
@@ -144,6 +161,7 @@ extra:
   section_icons:
     getting-started: material/rocket-launch-outline
     guides: material/compass-outline
+    concepts: material/lightbulb-outline
     reference: material/book-open-variant-outline
     measurements: material/chart-bar
     project: material/flag-outline
@@ -158,20 +176,33 @@ nav:
       - Quick start: getting-started/quick-start.md
       - Share with your team: getting-started/share-with-your-team.md
   - Guides:
+      - Keep graphs up to date: guides/keep-graphs-up-to-date.md
+      - Groups and impact: guides/groups-and-impact.md
+      - Static page of a store: guides/static-site.md
+      - Coding agents: guides/coding-agents.md
       - Claude Code: guides/claude-code.md
+      - Choose an engine: guides/choose-an-engine.md
+      - Privacy and models: guides/privacy-and-models.md
+      - Secrets: guides/secrets.md
+      - Signatures: guides/signatures.md
       - Store repository: guides/store-repository.md
       - Which graph is used: guides/which-graph-is-used.md
-      - Privacy and models: guides/privacy-and-models.md
+      - Update from 0.x: guides/update-from-0x.md
+      - Remove a project or a graph: guides/remove-a-project.md
       - Troubleshooting: guides/troubleshooting.md
+  - Concepts:
+      - How it works: concepts/how-it-works.md
+      - Security: concepts/security.md
   - Reference:
       - Commands: reference/commands.md
       - Configuration: reference/configuration.md
       - Graph format: reference/graph-format.md
+      - MCP tools: reference/mcp-tools.md
       - Exit codes: reference/exit-codes.md
+      - Compatibility: reference/compatibility.md
   - Measurements:
       - Results: measurements/index.md
       - Method: measurements/method.md
   - Project:
-      - Roadmap: project/roadmap.md
       - Changelog: project/changelog.md
       - Contributing: project/contributing.md

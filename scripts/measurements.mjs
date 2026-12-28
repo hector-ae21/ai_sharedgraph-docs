@@ -269,7 +269,7 @@ menos, o que acertó menos preguntas. Entre paréntesis, el intervalo del 95 % s
   return `${text}\n\n${table(header, rows)}\n\n${verdict}`;
 }
 
-function charts(language, files) {
+function charts(language, files, sizes) {
   const variants = files.filter((file) => file.endsWith('-light.svg')).sort();
   const order = ['tokens', 'correct'];
   variants.sort((one, other) => order.indexOf(one.split('-')[0]) - order.indexOf(other.split('-')[0]));
@@ -290,10 +290,10 @@ function charts(language, files) {
       if (!alt) throw new Error(`The chart ${file} has no description.`);
       const base = `../assets/measurements/${language}/${kind}-${model}`;
       const narrow = `../assets/measurements/${language}/narrow-${kind}-${model}`;
-      return `![${alt}](${base}-light.svg#only-light){ .site-chart }
-![${alt}](${base}-dark.svg#only-dark){ .site-chart }
-![${alt}](${narrow}-light.svg#only-light){ .site-chart-narrow }
-![${alt}](${narrow}-dark.svg#only-dark){ .site-chart-narrow }`;
+      return `![${alt}](${base}-light.svg#only-light){ .site-chart ${sizes[file]} }
+![${alt}](${base}-dark.svg#only-dark){ .site-chart ${sizes[file]} }
+![${alt}](${narrow}-light.svg#only-light){ .site-chart-narrow ${sizes[`narrow-${file}`]} }
+![${alt}](${narrow}-dark.svg#only-dark){ .site-chart-narrow ${sizes[`narrow-${file}`]} }`;
     })
     .join('\n\n');
 }
@@ -369,12 +369,12 @@ function hugo(language, summary) {
   };
   return [
     language === 'en'
-      ? `**Hugo with Haiku**, answers read by hand. \`hugo-03\` asks for the callers inside one package;
-  the graph also lists callers outside it, and in ${missed('hugo-03')} rounds the model did not discard
-  them. \`hugo-01\` missed one caller in ${missed('hugo-01')} rounds.`
-      : `**Hugo con Haiku**, respuestas leídas a mano. \`hugo-03\` pide quién llama dentro de un paquete;
-  el grafo lista también llamadas de fuera, y en ${missed('hugo-03')} rondas el modelo no las descartó.
-  \`hugo-01\` omitió una llamada en ${missed('hugo-01')} rondas.`,
+      ? `**Hugo with Haiku**, answers read by hand. \`hugo-01\` missed the same caller,
+  \`OpenFilesForWriting\`, in ${missed('hugo-01')} rounds, and \`hugo-03\` ended with an empty answer in
+  ${missed('hugo-03')}.`
+      : `**Hugo con Haiku**, respuestas leídas a mano. \`hugo-01\` omitió la misma llamada,
+  \`OpenFilesForWriting\`, en ${missed('hugo-01')} rondas, y \`hugo-03\` terminó con una respuesta vacía
+  en ${missed('hugo-03')}.`,
   ];
 }
 
@@ -449,7 +449,7 @@ function versions(language, summary, source) {
     language === 'en'
       ? [
           `Date of the runs: ${source.date}.`,
-          `Sharedgraph at commit \`${source.commit}\`, before the first release.`,
+          `Sharedgraph ${source.sharedgraph}.`,
           `graphify ${source.graphify}.`,
           `Claude Code ${source.claudeCode}.`,
           `Models, asked by alias: ${models}, as the aliases resolved on the computer that ran them.`,
@@ -457,7 +457,7 @@ function versions(language, summary, source) {
         ]
       : [
           `Fecha de las ejecuciones: ${source.date}.`,
-          `Sharedgraph en el commit \`${source.commit}\`, anterior a la primera versión.`,
+          `Sharedgraph ${source.sharedgraph}.`,
           `graphify ${source.graphify}.`,
           `Claude Code ${source.claudeCode}.`,
           `Modelos, pedidos por su alias: ${models}, como se resolvieron los alias en el equipo que los ejecutó.`,
@@ -484,20 +484,26 @@ function projects(language, source) {
  * @param {object} summary Statistics the tool computed.
  * @param {object} source Versions, projects and question counts of the runs.
  * @param {string[]} chartFiles Names of the charts.
+ * @param {Record<string, string>} sizes Width and height attributes of each chart and of its narrow variant.
  * @returns {Record<string, string>}
  */
-export function blocks(language, summary, source, chartFiles) {
+export function blocks(language, summary, source, chartFiles, sizes) {
   return {
     home: home(language, summary),
     scope: scope(language, summary, source),
     comparison: comparison(language, summary),
-    charts: charts(language, chartFiles),
+    charts: charts(language, chartFiles, sizes),
     weak: weak(language, summary),
     graphify: graphify(language, summary),
     questions: questions(language, summary, source),
     versions: versions(language, summary, source),
     projects: projects(language, source),
   };
+}
+
+function sizeOf(svg) {
+  const [, width, height] = /width="(\d+)" height="(\d+)"/u.exec(svg);
+  return `width="${width}" height="${height}"`;
 }
 
 async function read(path) {
@@ -517,15 +523,18 @@ export async function outputs(base) {
     .sort();
   const names = new Set(source.projects.map((project) => project.name));
   const files = new Map();
+  const sizes = {};
   for (const file of chartFiles) {
     const english = await read(resolve(base, CHARTS, 'en', file));
     const translated = translateChart(english, names);
     files.set(`${CHARTS}/es/${file}`, translated);
     files.set(`${CHARTS}/en/narrow-${file}`, narrowChart(english));
     files.set(`${CHARTS}/es/narrow-${file}`, narrowChart(translated));
+    sizes[file] = sizeOf(english);
+    sizes[`narrow-${file}`] = sizeOf(narrowChart(english));
   }
   for (const language of ['en', 'es']) {
-    const content = blocks(language, summary, source, chartFiles);
+    const content = blocks(language, summary, source, chartFiles, sizes);
     for (const [page, held] of Object.entries(PAGES)) {
       const path = `docs/${language}/${page}`;
       let text = await read(resolve(base, path));
@@ -553,7 +562,7 @@ async function importResults(base, tool) {
   const [, haiku, sonnet] = required(notes, /`haiku` \(`([^`]+)`\) and `sonnet` \(`([^`]+)`\)/u, 'models');
   const source = {
     date: required(notes, /Date of the runs: (\d{4}-\d{2}-\d{2})/u, 'date')[1],
-    commit: required(notes, /Sharedgraph at commit `([0-9a-f]+)`/u, 'commit')[1],
+    sharedgraph: required(notes, /Sharedgraph (\d+\.\d+\.\d+)\./u, 'version')[1],
     graphify: required(notes, /graphify (\d+\.\d+\.\d+)/u, 'graphify version')[1],
     claudeCode: required(notes, /Claude Code (\d+\.\d+\.\d+)/u, 'Claude Code version')[1],
     models: { haiku, sonnet },

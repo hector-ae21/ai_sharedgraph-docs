@@ -10,7 +10,7 @@ const SISTERS = {
   Kitsuform: 'https://hector-ae21.github.io/kitsuform-docs/',
 };
 const MINIMUM_TARGET = 40;
-const VERSION = '0.x';
+const VERSION = '1.x';
 const LANGUAGES = ['en', 'es'];
 const LOCALE = 'en-US';
 const HEADER_CONTROLS = [

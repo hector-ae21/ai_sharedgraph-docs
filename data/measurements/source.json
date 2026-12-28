@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-27",
-  "commit": "c242d47",
-  "graphify": "0.9.134",
+  "date": "2026-12-28",
+  "sharedgraph": "1.0.0",
+  "graphify": "0.9.137",
   "claudeCode": "2.1.296",
   "models": {
     "haiku": "claude-haiku-5-5",

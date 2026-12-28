@@ -5,70 +5,71 @@ description: Qué sale de tu equipo cuando Sharedgraph construye y comparte un g
 
 # Privacidad y modelos { #privacy-and-models }
 
-## Modelos { #models }
+El motor lee el código en el equipo que construye. Con graphify, un modelo, cuando el proyecto
+nombra uno, lee los documentos, artículos e imágenes del proyecto. Cada proyecto tiene una
+política `model` en el almacén, y nada va a un modelo salvo que esa política lo permita. Por
+defecto es `none`.
 
-Construir un grafo puede usar un modelo de lenguaje. Cada proyecto tiene un ajuste
-`model` en el almacén, y nada va a un modelo salvo que ese ajuste lo permita. El
-valor por defecto es `none`, es decir, solo análisis local del código.
+| `model` | Quién lee los ficheros | Necesita |
+| --- | --- | --- |
+| `none` (por defecto) | Nadie: solo se analiza el código | Nada |
+| `local` | Un modelo servido por [Ollama](https://ollama.com) en el mismo equipo | `graphifyy[ollama]`, y `OLLAMA_MODEL` para elegir el modelo |
+| `gemini` | Google Gemini | `graphifyy[gemini]`, `GEMINI_API_KEY` |
+| `claude` | Anthropic Claude | `graphifyy[anthropic]`, `ANTHROPIC_API_KEY` |
 
-| Valor | Qué pasa con graphify |
-| --- | --- |
-| `none` | Análisis local del código |
-| `gemini` | El contenido puede enviarse a Gemini. Necesita `GEMINI_API_KEY` o `GOOGLE_API_KEY` |
+Un modelo que un motor no puede usar se rechaza por su nombre: codebase-memory-mcp solo admite
+`none`.
 
-Cualquier otro valor se rechaza: `config.invalid` en un fichero de configuración y
-`usage.invalid` en `add --model`.
+## Define la política { #set-the-policy }
 
-Con `gemini`, `build` muestra qué se enviaría y pregunta
-antes de enviarlo. `--yes` acepta sin que se pregunte. Sin terminal en el que
-preguntar y sin `--yes`, no se envía nada:
+```console
+sharedgraph add https://github.com/acme/app.git --model gemini
+```
+
+O edita `model` en [`sharedgraph.yml`](../reference/configuration.md#sharedgraph-yml), para el
+almacén o para un proyecto. Una política nueva se aplica cuando la rama se mueve, o con
+`sync --full`.
+
+## Antes de que el contenido salga del equipo { #before-content-leaves-the-computer }
+
+`gemini` y `claude` envían contenido fuera del equipo y pueden costar dinero. `build` y `sync`
+listan los ficheros confirmados que se pueden enviar, antes de los patrones de exclusión, y no
+envían nada sin `--yes`. `build` además pregunta cuando hay una persona.
 
 ```text
-project: github.com/acme/app at da755e16cd
+project: github.com/acme/app at d52eb9b774
 engine: graphify, model: gemini
-committed files: 4 (590 bytes), minus: *.svg, *.lock, package-lock.json, pnpm-lock.yaml, *.min.js, dist/**, build/**
-The content of these files may be sent to the gemini model.
+committed files: 5 (581 bytes), minus: *.svg, *.lock, package-lock.json, pnpm-lock.yaml, *.min.js, dist/**, build/**
+The content of these files may be sent to the gemini model: src/app.js, src/config.js, src/logger.js, src/server.js, test/config.test.js
 model.denied: Nothing was sent to the gemini model.
 hint: Run it again with --yes to agree without being asked.
 ```
 
-Las variables que configuran otros modelos no se pasan a graphify.
+La [tarea programada](keep-graphs-up-to-date.md#run-it-as-a-scheduled-job) no pasa `--yes`, así
+que no construye esos proyectos.
+
+`local` se rechaza cuando `OLLAMA_BASE_URL` u `OLLAMA_HOST` apuntan a otro equipo, o cuando
+`OLLAMA_MODEL` nombra un modelo que Ollama ejecuta en su nube.
 
 ## Qué se construye { #what-is-built }
 
-El grafo se construye desde una exportación limpia de un commit. Los ficheros sin
-confirmar nunca llegan a un grafo compartido. Un almacén nuevo excluye los ficheros
-SVG, los de bloqueo, el JavaScript minificado, `dist/` y `build/`. El `exclude` de un
-proyecto en [`sharedgraph.yml`](../reference/configuration.md) añade patrones a los
-predeterminados.
+El grafo se construye desde una exportación limpia de un commit. Los ficheros sin confirmar
+nunca llegan a un grafo compartido, y no se ejecuta ningún filtro del proyecto: los ficheros
+guardados con Git LFS o git-crypt llegan al motor como su puntero o texto cifrado. Un almacén
+nuevo excluye ficheros SVG, ficheros de bloqueo, JavaScript minificado, `dist/` y `build/`. El
+`exclude` de un proyecto añade patrones a los de por defecto.
 
 ## Qué se comparte { #what-is-shared }
 
-Publicar envía `graph.json.gz`, `meta.json` y `report.md` a tu almacén. Describen
-tu código, así que protege el almacén como proteges el código.
+Publicar sube a tu almacén `graph.json.gz`, `meta.json` y, si existen, `report.md` y la firma.
+Describen tu código, así que protege el almacén como proteges el código. Antes, un
+[escaneo de secretos](secrets.md) lee el grafo y su informe.
 
 ## Lo que Sharedgraph nunca hace { #what-sharedgraph-never-does }
 
-- No envía telemetría.
+- No envía telemetría. Habla con tus remotos de Git y con nada más; los
+  [contadores locales](../reference/configuration.md#local-counts) se quedan en tu equipo.
 - No escribe ficheros, hooks ni configuración de Git dentro de un proyecto.
-- No guarda ni imprime las credenciales de una dirección remota.
+- No guarda ni imprime credenciales de una dirección remota.
 
-## Seguridad { #security }
-
-Sharedgraph trata la carpeta de un proyecto y un almacén como posiblemente hostiles.
-
-- Los programas se arrancan solo desde `PATH` o desde la ruta absoluta definida en
-  `config.yml`. Nunca se ejecuta un programa que esté dentro de un proyecto.
-- Los filtros de Git de un proyecto nunca se ejecutan durante `build`. Los ficheros
-  de Git LFS o git-crypt llegan al motor como el puntero o el texto cifrado que se
-  guarda.
-- Los grafos descargados tienen un tamaño limitado, y se comprueban sus nombres de
-  fichero, sumas y recuentos. Consulta
-  [Repositorio de grafos](store-repository.md#how-it-is-read).
-- Las rutas de motor de `config.yml` deben ser absolutas.
-- El texto de un grafo es un dato. No se imprime como instrucciones, y se le quitan
-  los caracteres de control.
-
-Las vulnerabilidades de Git y de graphify quedan fuera de lo que cubre Sharedgraph,
-igual que decidir quién puede escribir en tu almacén. Avisa de una vulnerabilidad con
-un [aviso privado](https://github.com/hector-ae21/ai_sharedgraph/security/advisories/new).
+Más en [Seguridad](../concepts/security.md).
