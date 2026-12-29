@@ -4342,10 +4342,48 @@
 
 <h1 id="sessions-and-mcp">Sessions and MCP<a class="headerlink" href="#sessions-and-mcp" title="Permanent link">&para;</a></h1>
 <h2 id="when-a-session-starts">When a session starts<a class="headerlink" href="#when-a-session-starts" title="Permanent link">&para;</a></h2>
+<div class="site-switch">
+<div aria-label="Diagram view" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-1" value="drawing" checked><span>Diagram</span></label>
+<label><input type="radio" name="site-switch-1" value="source"><span>UML code</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Scrollable UML sequence diagram of a session start" class="site-diagram" role="region" tabindex="0">
 <p><img alt="The hook starts the command, which reads the local copy, starts a separate pull when due and gives back at most six lines" height="421" src="../../../assets/diagrams/session-refresh.svg" width="829" /></p>
 </div>
+<div class="site-switch__source">
+<div aria-label="UML code" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@startuml session-refresh
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>!include _theme.iuml
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>hide footbox
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>participant &quot;Coding agent&quot; as Agent
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>participant &quot;Hook of\nthe plugin&quot; as Hook
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>participant &quot;sharedgraph\nhook session-start&quot; as Command
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>participant &quot;Home folder&quot; as Home
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>participant &quot;sharedgraph pull\ndetached&quot; as Pull
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>participant &quot;Store&quot; as Store
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>Agent -&gt; Hook : session starts
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>Hook -&gt; Command : start, without a shell
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>Command -&gt; Home : copy and its last check
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>Home --&gt; Command : graph of a commit
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>opt no copy, or checked over an hour ago,\nand no wait after a failure
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>  Command -&gt; Pull : start and forget
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>end
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>Command --&gt; Hook : at most six lines
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>Hook --&gt; Agent : same lines
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>Pull -&gt; Store : fetch what is new
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>Store --&gt; Pull : graph
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>Pull -&gt; Home : new copy, or a wait\nafter a failure
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>@enduml
+</span></code></pre></div>
+</div>
 <p><a href="../../../assets/diagrams/sources/session-refresh.puml">Open the PlantUML source</a></p>
+</div>
+</div>
+</div>
 <p>The answer uses only what is on the computer. The update runs in another process, and
 the next session sees its result.</p>
 <table>
@@ -4388,10 +4426,47 @@ a process that dies counts as failed. A <code>pull</code> by hand is never held 
 a program of the project folder. It waits ten seconds at most and passes on at most six
 lines. When the command is not installed, it says so once a day.</p>
 <h2 id="a-tool-call">A tool call<a class="headerlink" href="#a-tool-call" title="Permanent link">&para;</a></h2>
+<div class="site-switch">
+<div aria-label="Diagram view" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-2" value="drawing" checked><span>Diagram</span></label>
+<label><input type="radio" name="site-switch-2" value="source"><span>UML code</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Scrollable UML activity diagram of a tool call" class="site-diagram" role="region" tabindex="0">
 <p><img alt="The folder comes from cwd, the roots of the client or the server; the command runs and its text is cut at 40,000 characters" height="689" src="../../../assets/diagrams/mcp-call.svg" width="595" /></p>
 </div>
+<div class="site-switch__source">
+<div aria-label="UML code" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>@startuml mcp-call
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>!include _theme.iuml
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>start
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>:Read one JSON-RPC message;
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>if (Readable and within 1 MiB?) then (no)
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>  :Protocol error;
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>  stop
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>endif
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>if (Is cwd given?) then (yes)
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>  :Take that folder;
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>elseif (Does the client\nhave roots?) then (one project)
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>  :Take that root;
+</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>elseif () then (several projects)
+</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>  :Error of the tool:\npass cwd;
+</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>  stop
+</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>else (none)
+</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>  :Take the folder of\nthe server;
+</span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>endif
+</span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>:Run the command of the tool;
+</span><span id="__span-1-21"><a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a>:Cut the text at 40,000 characters;
+</span><span id="__span-1-22"><a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a>:Answer;
+</span><span id="__span-1-23"><a id="__codelineno-1-23" name="__codelineno-1-23" href="#__codelineno-1-23"></a>stop
+</span><span id="__span-1-24"><a id="__codelineno-1-24" name="__codelineno-1-24" href="#__codelineno-1-24"></a>@enduml
+</span></code></pre></div>
+</div>
 <p><a href="../../../assets/diagrams/sources/mcp-call.puml">Open the PlantUML source</a></p>
+</div>
+</div>
+</div>
 <p>A tool runs the command of the same name, in the process of the server. So the answer is
 the one a terminal gives, and there is no second set of rules.</p>
 <p>The folder is the hard part, because a server can outlive a project. <code>cwd</code> wins. Without

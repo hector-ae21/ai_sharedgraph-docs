@@ -4343,10 +4343,48 @@
 <h1 id="responder-a-una-pregunta">Responder a una pregunta<a class="headerlink" href="#responder-a-una-pregunta" title="Permanent link">&para;</a></h1>
 <p>Un grafo es de un commit, y la pregunta es sobre los ficheros de ahora. Además, a un
 motor se le escapan algunas llamadas. Por eso una respuesta tiene dos fuentes.</p>
+<div class="site-switch">
+<div aria-label="Vista del diagrama" class="site-switch__bar" role="radiogroup">
+<label><input type="radio" name="site-switch-1" value="drawing" checked><span>Diagrama</span></label>
+<label><input type="radio" name="site-switch-1" value="source"><span>Código UML</span></label>
+</div>
+<div class="site-switch__views">
 <div aria-label="Diagrama UML de componentes desplazable de una respuesta" class="site-diagram" role="region" tabindex="0">
 <p><img alt="Las aristas del grafo dan resultados salvo en los ficheros cambiados; las llamadas del texto se asignan, quedan sin resolver o se dejan fuera" height="475" src="../../../../assets/diagrams/answer-join.svg" width="650" /></p>
 </div>
+<div class="site-switch__source">
+<div aria-label="Código UML" class="site-switch__scroll" role="group" tabindex="0">
+<div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>@startuml answer-join
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>!include _theme.iuml
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>top to bottom direction
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>file &quot;Graph of a commit&quot; as Graph
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>file &quot;Checkout&quot; as Checkout
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>component &quot;Edges\ncalls the engine found&quot; as Edges
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>component &quot;Drift\ncommits behind,\nchanged files&quot; as Drift
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>component &quot;Text search\ncalls written, without\ncomments and strings&quot; as Text
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>component &quot;Assignment\nby receiver, import,\nfile and type&quot; as Assign
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>rectangle &quot;Results&quot; as Results
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>rectangle &quot;Unresolved&quot; as Unresolved
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>rectangle &quot;Left out&quot; as Omitted
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>Graph --&gt; Edges
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>Checkout --&gt; Drift
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>Checkout --&gt; Text
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>Drift --&gt; Edges : changed files\nare not taken\nfrom the graph
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>Edges --&gt; Results
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>Text --&gt; Assign
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>Assign --&gt; Results : one definition
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>Assign --&gt; Unresolved : cannot tell
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>Assign --&gt; Omitted : external code
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>@enduml
+</span></code></pre></div>
+</div>
 <p><a href="../../../../assets/diagrams/sources/answer-join.puml">Abrir el código PlantUML</a></p>
+</div>
+</div>
+</div>
 <h2 id="the-two-sources">Las dos fuentes<a class="headerlink" href="#the-two-sources" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
