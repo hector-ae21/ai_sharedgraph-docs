@@ -67,7 +67,7 @@ answered fewer questions correctly. In brackets, the 95% interval over the quest
 - **Small projects gain less.** Total tokens change -17% with Haiku on the small projects and -32% with Haiku and -38% with Sonnet on the large ones.
 - **Fully correct answers:** express with Haiku had 27/30 with Sharedgraph and 28/30 without a graph.
 - **Fully correct answers:** hugo with Haiku had 26/30 with Sharedgraph and 29/30 without a graph.
-- **Hugo with Haiku**, answers read by hand. `hugo-01` missed the same caller,
+- **Hugo with Haiku**, answers reviewed one by one. `hugo-01` missed the same caller,
   `OpenFilesForWriting`, in 3 of 5 rounds, and `hugo-03` ended with an empty answer in
   1 of 5.
 - **Runs in which the agent did not call the command.** The agent decides whether to call
@@ -104,11 +104,11 @@ Where graphify used directly did better than Sharedgraph:
 
 ## Limits
 
-- The questions were written for this benchmark, by the authors of the tool, with the evidence for
-  each answer noted in the question files. They are few, and about callers, callees, impact, paths,
-  locations and absences, which are not everything an agent is asked.
+- The questions were written for this benchmark, as part of the development of Sharedgraph, with the
+  evidence for each answer noted in the question files. They are few, and about callers, callees,
+  impact, paths, locations and absences, which are not everything an agent is asked.
 - A small number of projects and languages; another project can behave differently. One of them,
-  octoform, is by the same author as the tool.
+  octoform, is also mine.
 - The intervals say how much the result depends on which questions were drawn from these. They say
   nothing about other projects or kinds of question.
 - Cost is what Claude Code reported for each run. It depends on what was already in the prompt cache,

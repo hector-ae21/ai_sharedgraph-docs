@@ -369,10 +369,10 @@ function hugo(language, summary) {
   };
   return [
     language === 'en'
-      ? `**Hugo with Haiku**, answers read by hand. \`hugo-01\` missed the same caller,
+      ? `**Hugo with Haiku**, answers reviewed one by one. \`hugo-01\` missed the same caller,
   \`OpenFilesForWriting\`, in ${missed('hugo-01')} rounds, and \`hugo-03\` ended with an empty answer in
   ${missed('hugo-03')}.`
-      : `**Hugo con Haiku**, respuestas leídas a mano. \`hugo-01\` omitió la misma llamada,
+      : `**Hugo con Haiku**, respuestas revisadas una a una. \`hugo-01\` omitió la misma llamada,
   \`OpenFilesForWriting\`, en ${missed('hugo-01')} rondas, y \`hugo-03\` terminó con una respuesta vacía
   en ${missed('hugo-03')}.`,
   ];
