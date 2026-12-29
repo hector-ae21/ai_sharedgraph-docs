@@ -4,7 +4,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'nod
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import test from 'node:test';
-import { resolveMkDocs } from '../scripts/mkdocs.mjs';
+import { resolveZensical } from '../scripts/build.mjs';
 
 /**
  * Builds a one page site with the templates of this one.
@@ -21,21 +21,19 @@ function tiles(context, option) {
   writeFileSync(join(directory, 'mkdocs.yml'), `site_name: Fixture
 theme:
   name: material
+  variant: classic
   custom_dir: '${resolve('overrides').replaceAll('\\', '/')}'
   language: en
   font: false
   logo: logo.png
 extra:
+  languages: [{ locale: en, name: English }]
   author: { name: Author }
   product:
     sister: {}
     ${option}
 `);
-  const build = spawnSync(resolveMkDocs(resolve('.'), process.env), ['build'], {
-    cwd: directory,
-    encoding: 'utf8',
-    env: { ...process.env, NO_MKDOCS_2_WARNING: 'true' },
-  });
+  const build = spawnSync(resolveZensical(resolve('.'), process.env), ['build'], { cwd: directory, encoding: 'utf8' });
   assert.equal(build.status, 0, build.error?.message ?? build.stderr);
   const html = readFileSync(join(directory, 'site/index.html'), 'utf8');
   return [...html.matchAll(/class="(site-tile[^"]*)"/gu)].map(([, classes]) => classes);

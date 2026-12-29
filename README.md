@@ -1,7 +1,7 @@
 # Sharedgraph documentation
 
 [![Documentation CI](https://img.shields.io/github/actions/workflow/status/hector-ae21/ai_sharedgraph-docs/pull-request.yml?branch=v1.x&logo=github&label=docs)](https://github.com/hector-ae21/ai_sharedgraph-docs/actions/workflows/pull-request.yml)
-[![Material for MkDocs](https://img.shields.io/badge/Material_for_MkDocs-9.8.3-526cfe?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Zensical-0.1.8-526cfe)](https://zensical.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Source for the documentation of
@@ -28,6 +28,10 @@ npm run serve
 
 On Windows PowerShell, replace `.venv/bin/` with `.venv/Scripts/`.
 
+`npm run build` writes the site to `site/`, building each language in
+`.cache/site-build/`. `npm run serve` serves it at <http://127.0.0.1:8000/> and
+rebuilds on every change; reload the page to see it.
+
 Run every check with:
 
 ```console
@@ -47,7 +51,8 @@ checks list the markers. A publication fails while any is left.
 
 The English pages are under `docs/en/` and publish at the root of the edition.
 The Spanish pages are under `docs/es/`, with the same file names, and publish
-under `es/`. A page without a translation is shown in English with a notice.
+under `es/`. A page without a translation fails the build. The languages and the
+Spanish navigation titles are declared in `mkdocs.yml`, under `extra.languages`.
 
 An English address opens the Spanish page for a browser that prefers Spanish; a
 choice made in the language menu wins and holds for every site under

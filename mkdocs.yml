@@ -7,11 +7,10 @@ repo_url: https://github.com/hector-ae21/ai_sharedgraph-docs
 edit_uri: edit/v1.x/docs/
 copyright: Copyright &copy; 2026 Hector Arrechea
 strict: true
-exclude_docs: |
-  /docs.json
 
 theme:
   name: material
+  variant: classic
   custom_dir: overrides
   language: en
   logo: assets/brand/sharedgraph-mark.png
@@ -28,8 +27,6 @@ theme:
     - navigation.top
     - navigation.tracking
     - search.highlight
-    - search.share
-    - search.suggest
     - toc.follow
   palette:
     - media: "(prefers-color-scheme: light)"
@@ -47,103 +44,18 @@ theme:
         icon: material/weather-sunny
         name: Use light mode
 
-hooks:
-  - hooks/diagram_switch.py
-
 plugins:
-  - privacy
+  - privacy:
+      assets_exclude:
+        - cdn.plyr.io/*
+        - imasdk.googleapis.com/*
+        - pagead2.googlesyndication.com/*
+        - player.vimeo.com/*
+        - s0.2mdn.net/*
+        - unpkg.com/ace-builds*
+        - unpkg.com/glightbox*
+        - unpkg.com/pyodide*
   - search
-  - i18n:
-      docs_structure: folder
-      languages:
-        - locale: en
-          default: true
-          name: English
-          build: true
-        - locale: es
-          name: Español
-          build: true
-          site_description: Comparte el grafo de conocimiento de cada proyecto con tu equipo y sus agentes de IA, solo con Git
-          nav_translations:
-            "Home": "Inicio"
-            "Get started": "Primeros pasos"
-            "Installation": "Instalación"
-            "Quick start": "Inicio rápido"
-            "Share with your team": "Compartir con tu equipo"
-            "Guides": "Guías"
-            "Keep graphs up to date": "Mantener los grafos al día"
-            "Groups and impact": "Grupos e impacto"
-            "Static page of a store": "Página estática de un almacén"
-            "Coding agents": "Agentes de programación"
-            "Claude Code": "Claude Code"
-            "Visual Studio Code": "Visual Studio Code"
-            "Choose an engine": "Elegir un motor"
-            "Secrets": "Secretos"
-            "Signatures": "Firmas"
-            "Update from 0.x": "Actualizar desde 0.x"
-            "Protected branches": "Ramas protegidas"
-            "Move a store to one branch": "Pasar un almacén a una sola rama"
-            "ADR-017: Every graph in one branch": "ADR-017: Todos los grafos en una rama"
-            "Remove a project or a graph": "Quitar un proyecto o un grafo"
-            "Concepts": "Conceptos"
-            "How it works": "Cómo funciona"
-            "Security": "Seguridad"
-            "MCP tools": "Herramientas MCP"
-            "Compatibility": "Compatibilidad"
-            "Store repository": "Repositorio de grafos"
-            "Which graph is used": "Qué grafo se usa"
-            "Privacy and models": "Privacidad y modelos"
-            "Troubleshooting": "Resolución de problemas"
-            "Reference": "Referencia"
-            "Commands": "Comandos"
-            "Configuration": "Configuración"
-            "Graph format": "Formato del grafo"
-            "Exit codes": "Códigos de salida"
-            "Architecture": "Arquitectura"
-            "Architecture overview": "Introducción a la arquitectura"
-            "Requirements": "Requisitos"
-            "Requirements overview": "Introducción a los requisitos"
-            "Vision and context": "Visión y contexto"
-            "Vision": "Visión"
-            "Stakeholders": "Partes interesadas"
-            "Glossary": "Glosario"
-            "Operator context": "Contexto del operador"
-            "System context": "Contexto del sistema"
-            "Actors and use cases": "Actores y casos de uso"
-            "Use-case specifications": "Especificaciones de casos de uso"
-            "Use-case catalog": "Catálogo de casos de uso"
-            "Supplementary specification": "Especificación complementaria"
-            "Software structure": "Estructura del software"
-            "Container view": "Vista de contenedores"
-            "Runtime components": "Componentes en ejecución"
-            "Domain model": "Modelo de dominio"
-            "Deployment view": "Vista de despliegue"
-            "Use-case realizations": "Realizaciones de casos de uso"
-            "Behavior": "Comportamiento"
-            "Building a graph": "Construir un grafo"
-            "Publishing and fetching": "Publicar y descargar"
-            "The copy that answers": "La copia que responde"
-            "Answering a question": "Responder a una pregunta"
-            "The secret scan": "El escaneo de secretos"
-            "Signature checks": "Comprobación de firmas"
-            "Links between projects": "Enlaces entre proyectos"
-            "Sessions and MCP": "Sesiones y MCP"
-            "Installing into agents": "Instalación en los agentes"
-            "Trust and delivery": "Confianza y entrega"
-            "Trust and data flow": "Confianza y flujo de datos"
-            "Running in CI": "Ejecución en CI"
-            "Release pipeline": "Pipeline de publicación"
-            "Decisions and verification": "Decisiones y verificación"
-            "Decision records": "Registro de decisiones"
-            "Decisions overview": "Introducción a las decisiones"
-            "Traceability matrix": "Matriz de trazabilidad"
-            "Risks and limits": "Riesgos y límites"
-            "Measurements": "Mediciones"
-            "Results": "Resultados"
-            "Method": "Método"
-            "Project": "Proyecto"
-            "Changelog": "Registro de cambios"
-            "Contributing": "Contribuir"
 
 markdown_extensions:
   - abbr
@@ -156,8 +68,8 @@ markdown_extensions:
       permalink: true
   - pymdownx.details
   - pymdownx.emoji:
-      emoji_index: !!python/name:material.extensions.emoji.twemoji
-      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+      emoji_index: !!python/name:zensical.extensions.emoji.twemoji
+      emoji_generator: !!python/name:zensical.extensions.emoji.to_svg
   - pymdownx.highlight:
       anchor_linenums: true
       line_spans: __span
@@ -179,6 +91,92 @@ extra_javascript:
   - assets/javascripts/navigation.js
 
 extra:
+  languages:
+    - locale: en
+      name: English
+    - locale: es
+      name: Español
+      site_description: Comparte el grafo de conocimiento de cada proyecto con tu equipo y sus agentes de IA, solo con Git
+      nav_translations:
+        "Home": "Inicio"
+        "Get started": "Primeros pasos"
+        "Installation": "Instalación"
+        "Quick start": "Inicio rápido"
+        "Share with your team": "Compartir con tu equipo"
+        "Guides": "Guías"
+        "Keep graphs up to date": "Mantener los grafos al día"
+        "Groups and impact": "Grupos e impacto"
+        "Static page of a store": "Página estática de un almacén"
+        "Coding agents": "Agentes de programación"
+        "Claude Code": "Claude Code"
+        "Visual Studio Code": "Visual Studio Code"
+        "Choose an engine": "Elegir un motor"
+        "Secrets": "Secretos"
+        "Signatures": "Firmas"
+        "Update from 0.x": "Actualizar desde 0.x"
+        "Protected branches": "Ramas protegidas"
+        "Move a store to one branch": "Pasar un almacén a una sola rama"
+        "ADR-017: Every graph in one branch": "ADR-017: Todos los grafos en una rama"
+        "Remove a project or a graph": "Quitar un proyecto o un grafo"
+        "Concepts": "Conceptos"
+        "How it works": "Cómo funciona"
+        "Security": "Seguridad"
+        "MCP tools": "Herramientas MCP"
+        "Compatibility": "Compatibilidad"
+        "Store repository": "Repositorio de grafos"
+        "Which graph is used": "Qué grafo se usa"
+        "Privacy and models": "Privacidad y modelos"
+        "Troubleshooting": "Resolución de problemas"
+        "Reference": "Referencia"
+        "Commands": "Comandos"
+        "Configuration": "Configuración"
+        "Graph format": "Formato del grafo"
+        "Exit codes": "Códigos de salida"
+        "Architecture": "Arquitectura"
+        "Architecture overview": "Introducción a la arquitectura"
+        "Requirements": "Requisitos"
+        "Requirements overview": "Introducción a los requisitos"
+        "Vision and context": "Visión y contexto"
+        "Vision": "Visión"
+        "Stakeholders": "Partes interesadas"
+        "Glossary": "Glosario"
+        "Operator context": "Contexto del operador"
+        "System context": "Contexto del sistema"
+        "Actors and use cases": "Actores y casos de uso"
+        "Use-case specifications": "Especificaciones de casos de uso"
+        "Use-case catalog": "Catálogo de casos de uso"
+        "Supplementary specification": "Especificación complementaria"
+        "Software structure": "Estructura del software"
+        "Container view": "Vista de contenedores"
+        "Runtime components": "Componentes en ejecución"
+        "Domain model": "Modelo de dominio"
+        "Deployment view": "Vista de despliegue"
+        "Use-case realizations": "Realizaciones de casos de uso"
+        "Behavior": "Comportamiento"
+        "Building a graph": "Construir un grafo"
+        "Publishing and fetching": "Publicar y descargar"
+        "The copy that answers": "La copia que responde"
+        "Answering a question": "Responder a una pregunta"
+        "The secret scan": "El escaneo de secretos"
+        "Signature checks": "Comprobación de firmas"
+        "Links between projects": "Enlaces entre proyectos"
+        "Sessions and MCP": "Sesiones y MCP"
+        "Installing into agents": "Instalación en los agentes"
+        "Trust and delivery": "Confianza y entrega"
+        "Trust and data flow": "Confianza y flujo de datos"
+        "Running in CI": "Ejecución en CI"
+        "Release pipeline": "Pipeline de publicación"
+        "Decisions and verification": "Decisiones y verificación"
+        "Decision records": "Registro de decisiones"
+        "Decisions overview": "Introducción a las decisiones"
+        "Traceability matrix": "Matriz de trazabilidad"
+        "Risks and limits": "Riesgos y límites"
+        "Measurements": "Mediciones"
+        "Results": "Resultados"
+        "Method": "Método"
+        "Project": "Proyecto"
+        "Changelog": "Registro de cambios"
+        "Contributing": "Contribuir"
   documentation_root: https://hector-ae21.github.io/ai_sharedgraph-docs/
   author:
     name: Hector Arrechea
