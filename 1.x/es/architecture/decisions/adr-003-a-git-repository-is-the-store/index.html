@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Repositorio de grafos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ramas protegidas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pasar un almacén a una sola rama
   
 
     
@@ -3276,6 +3340,8 @@
       
         
       
+        
+      
     
     
     
@@ -3899,6 +3965,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Todos los grafos en una rama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4331,7 +4427,7 @@
 <tbody>
 <tr>
 <td>Estado</td>
-<td>En vigor en <code>1.0.1</code></td>
+<td>En vigor en <code>1.1.0</code></td>
 </tr>
 <tr>
 <td>Primera versión que lo muestra</td>
@@ -4344,7 +4440,9 @@
 leerlo. Quienes comparten código ya tienen las tres cosas para sus repositorios.</p>
 <h2 id="decision">Decisión<a class="headerlink" href="#decision" title="Permanent link">&para;</a></h2>
 <p>Un almacén es un repositorio Git. Lista sus proyectos en <code>sharedgraph.yml</code> y contiene
-una rama para cada grafo. Sin otros ajustes, el almacén de un proyecto es el repositorio
+sus grafos, organizados como dice
+<a href="../adr-004-one-commit-without-history-per-graph/">ADR-004</a> o
+<a href="../adr-017-every-graph-in-one-branch/">ADR-017</a>. Sin otros ajustes, el almacén de un proyecto es el repositorio
 <code>graphs</code> de su propietario.</p>
 <h2 id="consequences">Consecuencias<a class="headerlink" href="#consequences" title="Permanent link">&para;</a></h2>
 <ul>

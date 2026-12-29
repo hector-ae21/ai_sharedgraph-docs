@@ -197,6 +197,13 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-016-a-recorded-public-contract/"/>
     </url>
     <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-017-every-graph-in-one-branch/</loc>
+        <lastmod>2026-12-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/decisions/adr-017-every-graph-in-one-branch/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/architecture/decisions/adr-017-every-graph-in-one-branch/"/>
+    </url>
+    <url>
         <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/architecture/delivery/release-pipeline/</loc>
         <lastmod>2026-12-29</lastmod>
         <changefreq>daily</changefreq>
@@ -484,11 +491,25 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/guides/keep-graphs-up-to-date/"/>
     </url>
     <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/guides/move-to-one-branch/</loc>
+        <lastmod>2026-12-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/guides/move-to-one-branch/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/guides/move-to-one-branch/"/>
+    </url>
+    <url>
         <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/guides/privacy-and-models/</loc>
         <lastmod>2026-12-29</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/guides/privacy-and-models/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/guides/privacy-and-models/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/guides/protected-branches/</loc>
+        <lastmod>2026-12-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/guides/protected-branches/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/guides/protected-branches/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/guides/remove-a-project/</loc>
@@ -820,6 +841,13 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-016-a-recorded-public-contract/"/>
     </url>
     <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-017-every-graph-in-one-branch/</loc>
+        <lastmod>2026-12-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/decisions/adr-017-every-graph-in-one-branch/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xarchitecture/decisions/adr-017-every-graph-in-one-branch/"/>
+    </url>
+    <url>
         <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/architecture/delivery/release-pipeline/</loc>
         <lastmod>2026-12-29</lastmod>
         <changefreq>daily</changefreq>
@@ -1107,11 +1135,25 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xguides/keep-graphs-up-to-date/"/>
     </url>
     <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/guides/move-to-one-branch/</loc>
+        <lastmod>2026-12-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/guides/move-to-one-branch/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xguides/move-to-one-branch/"/>
+    </url>
+    <url>
         <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/guides/privacy-and-models/</loc>
         <lastmod>2026-12-29</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/guides/privacy-and-models/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xguides/privacy-and-models/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/guides/protected-branches/</loc>
+        <lastmod>2026-12-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/guides/protected-branches/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xguides/protected-branches/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/guides/remove-a-project/</loc>

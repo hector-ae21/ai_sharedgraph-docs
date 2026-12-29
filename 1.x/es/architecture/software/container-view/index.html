@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Repositorio de grafos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ramas protegidas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pasar un almacén a una sola rama
   
 
     
@@ -3355,6 +3419,8 @@
       
         
       
+        
+      
     
     
     
@@ -3886,6 +3952,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Todos los grafos en una rama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4304,7 +4400,7 @@
 </div>
 <div class="site-switch__views">
 <div aria-label="Diagrama UML de contenedores desplazable" class="site-diagram" role="region" tabindex="0">
-<p><img alt="El comando sharedgraph, iniciado directamente, por un hook o por MCP, lee un clon, usa su carpeta y un motor, y llega a un almacén" height="626" src="../../../../assets/diagrams/container-view.svg" width="713" /></p>
+<p><img alt="El comando sharedgraph, iniciado directamente, por un hook o por MCP, lee un clon, usa su carpeta y un motor, y llega a un almacén" height="617" src="../../../../assets/diagrams/container-view.svg" width="821" /></p>
 </div>
 <div class="site-switch__source">
 <div aria-label="Código UML" class="site-switch__scroll" role="group" tabindex="0">
@@ -4326,18 +4422,20 @@
 </span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>}
 </span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>package &quot;Git server&quot; {
 </span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>  database &quot;Store&quot; as Store
-</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>}
-</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>
-</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>Agent --&gt; Hook : session\nstarts
-</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>Agent --&gt; MCP : tool call
-</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>Person ---&gt; CLI : command
-</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>Hook --&gt; CLI : starts
-</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>MCP --&gt; CLI : same commands,\nin its own process
-</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a>CLI --&gt; Project : Git,\nread only
-</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>CLI --&gt; Home : reads and\nwrites
-</span><span id="__span-0-28"><a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>CLI --&gt; Engine : folder of sources,\nonly to build
-</span><span id="__span-0-29"><a id="__codelineno-0-29" name="__codelineno-0-29" href="#__codelineno-0-29"></a>CLI -right-&gt; Store : git fetch\nand push
-</span><span id="__span-0-30"><a id="__codelineno-0-30" name="__codelineno-0-30" href="#__codelineno-0-30"></a>@enduml
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>  component &quot;API of\nthe host&quot; as Api
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>}
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>Agent --&gt; Hook : session\nstarts
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>Agent --&gt; MCP : tool call
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>Person ---&gt; CLI : command
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>Hook --&gt; CLI : starts
+</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a>MCP --&gt; CLI : same commands,\nin its own process
+</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>CLI --&gt; Project : Git,\nread only
+</span><span id="__span-0-28"><a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>CLI --&gt; Home : reads and\nwrites
+</span><span id="__span-0-29"><a id="__codelineno-0-29" name="__codelineno-0-29" href="#__codelineno-0-29"></a>CLI --&gt; Engine : folder of sources,\nonly to build
+</span><span id="__span-0-30"><a id="__codelineno-0-30" name="__codelineno-0-30" href="#__codelineno-0-30"></a>CLI -right-&gt; Store : git fetch\nand push
+</span><span id="__span-0-31"><a id="__codelineno-0-31" name="__codelineno-0-31" href="#__codelineno-0-31"></a>CLI --&gt; Api : protected\nbranches
+</span><span id="__span-0-32"><a id="__codelineno-0-32" name="__codelineno-0-32" href="#__codelineno-0-32"></a>@enduml
 </span></code></pre></div>
 </div>
 <p><a href="../../../../assets/diagrams/sources/container-view.puml">Abrir el código PlantUML</a></p>
@@ -4411,7 +4509,11 @@
 </tr>
 <tr>
 <td>Entre <code>sharedgraph</code> y el almacén</td>
-<td>Una rama por grafo, con fetch y push</td>
+<td>Las ramas <code>main</code> y <code>graphs</code>, con fetch y push; solo los grafos que necesita cuando el servidor permite la clonación parcial</td>
+</tr>
+<tr>
+<td>De <code>sharedgraph</code> a la API del servidor Git</td>
+<td>Una petición de las ramas protegidas, con la credencial que Git tiene para ese servidor</td>
 </tr>
 <tr>
 <td>De <code>sharedgraph</code> al agente</td>

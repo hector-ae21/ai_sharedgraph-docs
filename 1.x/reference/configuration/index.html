@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Store repository
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protected branches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Move a store to one branch
   
 
     
@@ -3386,6 +3450,8 @@
       
         
       
+        
+      
     
     
     
@@ -3917,6 +3983,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Every graph in one branch
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4390,6 +4486,22 @@
 </thead>
 <tbody>
 <tr>
+<td><code>layout</code></td>
+<td>Optional. <code>folders</code> keeps every graph in the branch <code>graphs</code>. Without it, a branch for each graph</td>
+</tr>
+<tr>
+<td><code>owner</code></td>
+<td>Optional. <code>host/owner</code> of the store, from which the folders of projects are worked out. <code>init</code> and <code>migrate</code> write it</td>
+</tr>
+<tr>
+<td><code>branches</code>, <code>projects.&lt;name&gt;.branches</code></td>
+<td>Optional. <code>protected</code> or a list of names and patterns. See <a href="../../guides/protected-branches/">Protected branches</a></td>
+</tr>
+<tr>
+<td><code>maxBranches</code>, <code>projects.&lt;name&gt;.maxBranches</code></td>
+<td>Optional. Most branches with a graph for a project: 20, up to 100</td>
+</tr>
+<tr>
 <td><code>version</code></td>
 <td>Format of the file. It is <code>1</code></td>
 </tr>
@@ -4443,7 +4555,7 @@
 <code>package-lock.json</code>, <code>pnpm-lock.yaml</code>, <code>*.min.js</code>, <code>dist/**</code>, <code>build/**</code>. Unknown keys are errors.
 Commands that edit the file keep its comments and the order of its keys. Do not put passwords or
 tokens in a URL: use a Git credential helper or SSH. The
-<a href="https://github.com/hector-ae21/ai_sharedgraph/tree/v1.0.1/schemas">schemas</a> folder holds a JSON
+<a href="https://github.com/hector-ae21/ai_sharedgraph/tree/v1.1.0/schemas">schemas</a> folder holds a JSON
 Schema of the file.</p>
 <h2 id="config-yml">config.yml<a class="headerlink" href="#config-yml" title="Permanent link">&para;</a></h2>
 <p>It is optional and lives in the Sharedgraph home folder of each computer.</p>

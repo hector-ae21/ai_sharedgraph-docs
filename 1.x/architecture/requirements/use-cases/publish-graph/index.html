@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Store repository
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protected branches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Move a store to one branch
   
 
     
@@ -3412,6 +3476,8 @@
       
         
       
+        
+      
     
     
     
@@ -3930,6 +3996,36 @@
     
   
     ADR-016: A recorded public contract
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Every graph in one branch
   
 
     
@@ -4483,8 +4579,8 @@
 </span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>
 </span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>  Checking --&gt; Scanning
 </span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>  note on link
-</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>  &lt;b&gt;Sharedgraph&lt;/b&gt; compares the branch of the graph with the
-</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>  branch the store lists
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>  &lt;b&gt;Sharedgraph&lt;/b&gt; checks that the store lists or
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>  selects the branch of the graph
 </span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>  end note
 </span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>
 </span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>  Scanning --&gt; Signing
@@ -4548,7 +4644,7 @@
 <tr>
 <td>2</td>
 <td>Sharedgraph</td>
-<td>Compares the branch of the graph with the listed branch</td>
+<td>Checks that the store lists or selects the branch of the graph</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4568,12 +4664,12 @@
 <tr>
 <td>6</td>
 <td>Store</td>
-<td>Takes the new commit only if the branch is still at the revision that was read</td>
+<td>Takes the new commit only if the graph is still at the revision that was read</td>
 </tr>
 </tbody>
 </table>
 <h2 id="what-force-changes">What <code>--force</code> changes<a class="headerlink" href="#what-force-changes" title="Permanent link">&para;</a></h2>
-<p><code>--force</code> publishes a graph from another branch, and over a newer one. It does not skip
+<p><code>--force</code> publishes a graph from a branch that is not selected, and over a newer one. It does not skip
 the secret scan, does not replace a graph of a newer format and does not skip the
 signature that a store requires.</p>
 <h2 id="internal-states">Internal states<a class="headerlink" href="#internal-states" title="Permanent link">&para;</a></h2>
@@ -4589,7 +4685,7 @@ signature that a store requires.</p>
 <tr>
 <td><code>Checking</code></td>
 <td>The last build is known</td>
-<td>Refuse a graph of another branch</td>
+<td>Refuse a graph of a branch that is not selected</td>
 </tr>
 <tr>
 <td><code>Scanning</code></td>
@@ -4649,6 +4745,7 @@ signature that a store requires.</p>
 <li><a href="../../../behavior/publishing-and-fetching/">Publishing and fetching</a>,
   <a href="../../../behavior/the-secret-scan/">the secret scan</a></li>
 <li><a href="../../../decisions/adr-004-one-commit-without-history-per-graph/">ADR-004</a>,
+  <a href="../../../decisions/adr-017-every-graph-in-one-branch/">ADR-017</a>,
   <a href="../../../decisions/adr-008-scan-before-publishing/">ADR-008</a></li>
 <li>Code:
   <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/cli/commands/publish.ts"><code>src/cli/commands/publish.ts</code></a>,

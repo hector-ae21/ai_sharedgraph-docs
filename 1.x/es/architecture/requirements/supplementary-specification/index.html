@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Repositorio de grafos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ramas protegidas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pasar un almacén a una sola rama
   
 
     
@@ -3410,6 +3474,8 @@
       
         
       
+        
+      
     
     
     
@@ -3928,6 +3994,36 @@
     
   
     ADR-016: A recorded public contract
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Todos los grafos en una rama
   
 
     
@@ -4467,6 +4563,16 @@ identificadores con los ficheros del código y los casos de uso.</p>
 <td>BR-08</td>
 <td><code>sync</code> construye solo lo que se movió, salvo que se dé <code>--full</code>.</td>
 <td><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/store.test.ts"><code>store.test.ts</code></a>: "sync publishes what moved and nothing else"; <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/store.test.ts"><code>store.test.ts</code></a>: "--full publishes again what did not move"</td>
+</tr>
+<tr>
+<td>BR-09</td>
+<td>Un grafo se quita porque su rama ya no está solo cuando la lista de ramas se leyó entera, y nunca el de la rama listada.</td>
+<td><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/branches.test.ts"><code>branches.test.ts</code></a>: "unprotecting removes a graph, but not when the host cannot be read"; <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/branches.test.ts"><code>branches.test.ts</code></a>: "the main branch is never removed, and its absence is told"</td>
+</tr>
+<tr>
+<td>BR-10</td>
+<td>Una pregunta sobre una rama sin grafo usa la publicada más cercana y lo dice.</td>
+<td><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/select.test.ts"><code>select.test.ts</code></a>: "a query uses the graph of the branch, or of the one it comes from"</td>
 </tr>
 </tbody>
 </table>

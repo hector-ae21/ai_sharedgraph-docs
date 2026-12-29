@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Repositorio de grafos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ramas protegidas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pasar un almacén a una sola rama
   
 
     
@@ -3286,6 +3350,8 @@
       
         
       
+        
+      
     
     
     
@@ -3817,6 +3883,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Todos los grafos en una rama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4241,7 +4337,11 @@
 </tr>
 <tr>
 <td>Rama listada</td>
-<td>La rama cuyo grafo guarda el almacén para un proyecto</td>
+<td>La rama principal de un proyecto en el almacén. Siempre tiene grafo</td>
+</tr>
+<tr>
+<td>Rama elegida</td>
+<td>Una rama de la que el almacén guarda un grafo: la listada y las que nombra <code>branches</code></td>
 </tr>
 <tr>
 <td>Política de modelos</td>
@@ -4253,7 +4353,7 @@
 </tr>
 <tr>
 <td>Revisión</td>
-<td>El commit que contiene un grafo en el almacén. No es el commit del proyecto</td>
+<td>El árbol o commit que contiene un grafo en el almacén. No es el commit del proyecto</td>
 </tr>
 <tr>
 <td>Firmante</td>

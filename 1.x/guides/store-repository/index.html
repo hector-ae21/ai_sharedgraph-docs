@@ -20,7 +20,7 @@
         <link rel="prev" href="../signatures/">
       
       
-        <link rel="next" href="../which-graph-is-used/">
+        <link rel="next" href="../protected-branches/">
       
       
         
@@ -667,6 +667,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1113,6 +1117,66 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protected branches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Move a store to one branch
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -3375,6 +3439,8 @@
       
         
       
+        
+      
     
     
     
@@ -3906,6 +3972,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Every graph in one branch
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4342,6 +4438,7 @@
 <p>The data repository, or store, is an ordinary Git repository that holds the graphs
 of several projects.</p>
 <h2 id="layout">Layout<a class="headerlink" href="#layout" title="Permanent link">&para;</a></h2>
+<p>A store created by 1.1.0 or later has <code>layout: folders</code> and two branches:</p>
 <table>
 <thead>
 <tr>
@@ -4355,19 +4452,30 @@ of several projects.</p>
 <td><code>sharedgraph.yml</code>, a generated <code>README.md</code> and, with <code>init --ci</code>, the scheduled job</td>
 </tr>
 <tr>
-<td><code>graph/&lt;name&gt;</code></td>
-<td>One commit without parent with <code>graph.json.gz</code>, <code>meta.json</code> and, when there are any, <code>report.md</code> and <code>meta.json.sig</code></td>
+<td><code>graphs</code></td>
+<td>One commit without parent with every graph, at <code>&lt;project folder&gt;/&lt;branch folder&gt;/</code>, and a short <code>README.md</code></td>
 </tr>
 </tbody>
 </table>
-<p>Each publication replaces the branch of the project with a new commit without
-parent. See <a href="../../reference/configuration/">Configuration</a> for <code>sharedgraph.yml</code>
-and <a href="../../reference/graph-format/">Graph format</a> for the files.</p>
+<p>A store created by 1.0 has a branch <code>graph/&lt;name&gt;</code> for each graph instead of <code>graphs</code>. It works
+as before until you <a href="../move-to-one-branch/">move it</a>.</p>
+<p>A graph folder holds <code>graph.json.gz</code>, <code>meta.json</code> and, when there are any, <code>report.md</code> and
+<code>meta.json.sig</code>.</p>
+<p>The <strong>project folder</strong> is the path of the project below the owner of the store, its groups
+included, ending in the name the store gives it: <code>app</code>, or <code>team/api</code>. A project of another owner
+or host uses <code>&lt;host&gt;/&lt;owner&gt;/.../&lt;name&gt;</code>. Every part is in lower case and valid on Windows.</p>
+<p>The <strong>branch folder</strong> is <code>@</code> and the branch name, with every byte outside
+<code>A-Z a-z 0-9 . _ + -</code> written as <code>~</code> and two hex digits: <code>@main</code>, <code>@release~2f1.0.0</code>. A branch
+with capitals ends in <code>^</code>, followed by a hex mask when not all its letters are capitals:
+<code>@MOODLE_405_STABLE^</code>.</p>
+<p>See <a href="../../reference/configuration/">Configuration</a> for <code>sharedgraph.yml</code> and
+<a href="../../reference/graph-format/">Graph format</a> for the files.</p>
 <h2 id="how-it-is-written">How it is written<a class="headerlink" href="#how-it-is-written" title="Permanent link">&para;</a></h2>
 <p>Sharedgraph keeps a bare repository under <code>~/.sharedgraph/stores/</code> and writes with
 Git plumbing commands. It never creates a working tree. The push uses
 <code>--force-with-lease</code> with the revision it expects, so it cannot silently replace a
-publication that it has not seen.</p>
+publication that it has not seen. In the branch <code>graphs</code> it replaces one folder, and tries again
+when someone else published another graph meanwhile.</p>
 <h2 id="how-it-is-read">How it is read<a class="headerlink" href="#how-it-is-read" title="Permanent link">&para;</a></h2>
 <p><code>pull</code> applies these checks before the graph is used:</p>
 <table>
@@ -4396,8 +4504,10 @@ publication that it has not seen.</p>
 <li>Only the known file names, as ordinary files. No symbolic links.</li>
 <li>The SHA-256 of every file.</li>
 <li>The number of nodes and edges that <code>meta.json</code> states.</li>
-<li>A store may hold 2000 graph branches, and a fetch may bring 64 MB for each branch it asks for
-  and 2 GB in all.</li>
+<li>A store with folders may hold 5000 projects and 20,000 graphs. When the server does not allow
+  partial clone, a fetch may bring 1 GiB.</li>
+<li>A store with a branch for each graph may hold 2000 of them, and a fetch may bring 64 MB for
+  each branch it asks for and 2 GB in all.</li>
 </ul>
 <p>It writes to a temporary directory and renames it at the end, so a half-downloaded
 graph is never used.</p>
@@ -4452,9 +4562,9 @@ access rules as the code it describes.</p>
       </a>
     
     
-      <a href="../which-graph-is-used/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
+      <a href="../protected-branches/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
         <span class="site-pager__direction">Next</span>
-        <span class="site-pager__title">Which graph is used</span>
+        <span class="site-pager__title">Protected branches</span>
       </a>
     
   </nav>

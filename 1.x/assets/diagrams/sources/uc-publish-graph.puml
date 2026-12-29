@@ -16,8 +16,8 @@ state publishGraph as "UC-05 publishGraph()" {
 
   Checking --> Scanning
   note on link
-  <b>Sharedgraph</b> compares the branch of the graph with the
-  branch the store lists
+  <b>Sharedgraph</b> checks that the store lists or
+  selects the branch of the graph
   end note
 
   Scanning --> Signing

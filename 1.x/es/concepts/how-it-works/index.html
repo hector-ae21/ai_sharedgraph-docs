@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Repositorio de grafos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ramas protegidas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pasar un almacén a una sola rama
   
 
     
@@ -3375,6 +3439,8 @@
       
         
       
+        
+      
     
     
     
@@ -3906,6 +3972,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Todos los grafos en una rama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4357,7 +4453,7 @@ repositorio le haga preguntas.</p>
 </tr>
 <tr>
 <td>Almacén</td>
-<td>Un repositorio Git que lista proyectos en <code>sharedgraph.yml</code> y guarda el último grafo de cada uno</td>
+<td>Un repositorio Git que lista proyectos en <code>sharedgraph.yml</code> y guarda el último grafo de cada proyecto, y de cada rama elegida</td>
 </tr>
 <tr>
 <td>Carpeta de Sharedgraph</td>
@@ -4372,8 +4468,9 @@ graphify, un informe se guardan en la carpeta de Sharedgraph. Por defecto no int
 modelo.</p>
 <h2 id="sharing">Compartir<a class="headerlink" href="#sharing" title="Permanent link">&para;</a></h2>
 <p>Publicar escanea el grafo en busca de <a href="../../guides/secrets/">secretos</a>, lo firma cuando hay una
-clave y sustituye la rama <code>graph/&lt;name&gt;</code> del almacén por un commit sin padre. Un almacén guarda
-el último grafo de cada proyecto, sin historial de los anteriores. El acceso al almacén es el
+clave y sustituye la carpeta de ese grafo en la rama <code>graphs</code> del almacén, que es un commit sin
+padre. Un almacén guarda el último grafo de cada proyecto y
+<a href="../../guides/protected-branches/">rama elegida</a>, sin historial de los anteriores. El acceso al almacén es el
 acceso a los grafos.</p>
 <p><code>publish</code> comparte lo que construyó un equipo. <code>sync</code>, a mano o desde una
 <a href="../../guides/keep-graphs-up-to-date/">tarea programada</a>, construye y publica cada proyecto cuya

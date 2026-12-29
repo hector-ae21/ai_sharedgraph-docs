@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Store repository
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protected branches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Move a store to one branch
   
 
     
@@ -3423,6 +3487,8 @@
       
         
       
+        
+      
     
     
     
@@ -3941,6 +4007,36 @@
     
   
     ADR-016: A recorded public contract
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Every graph in one branch
   
 
     
@@ -4583,8 +4679,8 @@ turn.</p>
 </table>
 <h2 id="removing-a-project">Removing a project<a class="headerlink" href="#removing-a-project" title="Permanent link">&para;</a></h2>
 <p><code>remove</code> takes the project off the list and out of its groups, and then deletes its
-graph branch. <code>--keep-graph</code> leaves the graph. The branch is deleted only when it is
-still at the revision that was read.</p>
+graphs. <code>--keep-graph</code> leaves them, and <code>--branch</code> deletes one graph and keeps the project. A
+graph is deleted only when it is still at the revision that was read.</p>
 <h2 id="two-people-at-once">Two people at once<a class="headerlink" href="#two-people-at-once" title="Permanent link">&para;</a></h2>
 <p>A commit that someone else pushed to <code>main</code> is kept: the change is made again on top of
 it. When that commit changed <code>sharedgraph.yml</code> itself, the command stops with

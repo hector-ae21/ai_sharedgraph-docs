@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Repositorio de grafos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ramas protegidas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pasar un almacén a una sola rama
   
 
     
@@ -3388,6 +3452,8 @@
       
         
       
+        
+      
     
     
     
@@ -3919,6 +3985,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Todos los grafos en una rama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4379,12 +4475,14 @@
 <td>Un commit nuevo encima. Nunca se fuerza</td>
 </tr>
 <tr>
-<td><code>graph/&lt;name&gt;</code></td>
-<td>Un commit sin padre, con los ficheros del paquete</td>
-<td>La sustitución del commit</td>
+<td><code>graphs</code></td>
+<td>Un commit sin padre, con una carpeta por proyecto y rama</td>
+<td>La sustitución del commit, una carpeta cada vez</td>
 </tr>
 </tbody>
 </table>
+<p>Un almacén sin <code>layout</code> tiene, en lugar de <code>graphs</code>, una rama <code>graph/&lt;name&gt;</code> por cada grafo, que
+se sustituye entera.</p>
 <p>Sharedgraph escribe con un repositorio bare en su carpeta. Nunca crea un árbol de
 trabajo del almacén. La guía del
 <a href="../../../guides/store-repository/">repositorio de grafos</a> describe los ficheros.</p>
@@ -4493,15 +4591,15 @@ posterior.</p>
 </span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>participant &quot;Store&quot; as Store
 </span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>participant &quot;Computer B\nnewer commit&quot; as B
 </span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>
-</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>A -&gt; Store : read graph/app
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>A -&gt; Store : read the graph of app
 </span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>Store --&gt; A : revision 1
-</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>B -&gt; Store : read graph/app
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>B -&gt; Store : read the graph of app
 </span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>Store --&gt; B : revision 1
 </span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>B -&gt; Store : push, if still at revision 1
 </span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>Store --&gt; B : taken, now revision 2
 </span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>A -&gt; Store : push, if still at revision 1
 </span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>Store --&gt; A : refused
-</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>A -&gt; Store : read graph/app again
+</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>A -&gt; Store : read the graph of app again
 </span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>Store --&gt; A : revision 2, of a newer commit
 </span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>A -&gt; A : leave it, and say that\nthe store has a newer graph
 </span><span id="__span-1-21"><a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a>@enduml
@@ -4512,10 +4610,14 @@ posterior.</p>
 </div>
 </div>
 <p>El push nombra la revisión que se leyó. Git lo rechaza cuando la rama se ha movido, y
-Sharedgraph vuelve a leer y a comparar, como mucho cuatro veces. Después falla con
-<code>store.conflict</code>.</p>
+Sharedgraph vuelve a leer y a comparar. En la rama <code>graphs</code>, un push rechazado porque se publicó
+otro grafo se intenta otra vez, esperando cada vez más, mientras la carpeta de este grafo esté
+como se esperaba. Un grafo que no deja de cambiar falla con <code>store.conflict</code>. Un push que el
+servidor no pudo aceptar se intenta de nuevo del mismo modo.</p>
 <h2 id="the-readme-of-a-store">El README de un almacén<a class="headerlink" href="#the-readme-of-a-store" title="Permanent link">&para;</a></h2>
-<p>Cuando se publica un grafo, se actualiza en <code>main</code> la tabla del README. Ese push no se
+<p>En un almacén sin <code>layout</code>, cuando se publica un grafo se actualiza en <code>main</code> la tabla del README,
+una vez por cada ejecución de <code>sync</code>. En un almacén con carpetas el README lista los proyectos y
+solo cambia con <code>sharedgraph.yml</code>. El resto de este apartado trata del primer caso. Ese push no se
 fuerza. Cuando alguien fue más rápido, se repite encima del commit nuevo, como mucho
 cinco veces. Un fallo es un aviso, porque el grafo ya está allí.</p>
 <h2 id="what-is-checked-on-the-way-in">Qué se comprueba a la entrada<a class="headerlink" href="#what-is-checked-on-the-way-in" title="Permanent link">&para;</a></h2>

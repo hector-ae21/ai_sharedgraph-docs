@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Store repository
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protected branches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Move a store to one branch
   
 
     
@@ -3375,6 +3439,8 @@
       
         
       
+        
+      
     
     
     
@@ -3906,6 +3972,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Every graph in one branch
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4357,7 +4453,7 @@ questions.</p>
 </tr>
 <tr>
 <td>Store</td>
-<td>A Git repository that lists projects in <code>sharedgraph.yml</code> and keeps the latest graph of each</td>
+<td>A Git repository that lists projects in <code>sharedgraph.yml</code> and keeps the latest graph of each project, and of each selected branch</td>
 </tr>
 <tr>
 <td>Home folder</td>
@@ -4371,8 +4467,9 @@ files never reach a graph. The graph, a <code>meta.json</code> that says what it
 report are kept in the home folder. By default no model is involved.</p>
 <h2 id="sharing">Sharing<a class="headerlink" href="#sharing" title="Permanent link">&para;</a></h2>
 <p>Publishing scans the graph for <a href="../../guides/secrets/">secrets</a>, signs it when a key is set and
-replaces the branch <code>graph/&lt;name&gt;</code> of the store with one commit without parent. A store keeps the
-latest graph of each project, with no history of earlier ones. Access to the store is the access
+replaces the folder of that graph in the branch <code>graphs</code> of the store, which is one commit
+without parent. A store keeps the latest graph of each project and
+<a href="../../guides/protected-branches/">selected branch</a>, with no history of earlier ones. Access to the store is the access
 to the graphs.</p>
 <p><code>publish</code> shares what one computer built. <code>sync</code>, by hand or from a
 <a href="../../guides/keep-graphs-up-to-date/">scheduled job</a>, builds and publishes every project whose

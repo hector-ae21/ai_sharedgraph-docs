@@ -667,6 +667,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1094,6 +1098,66 @@
     
   
     Store repository
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protected branches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Move a store to one branch
   
 
     
@@ -3364,6 +3428,8 @@
       
         
       
+        
+      
     
     
     
@@ -3895,6 +3961,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Every graph in one branch
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4350,6 +4446,8 @@ back.</p>
 <p><code>--project</code> picks projects, and may be repeated. <code>--store &lt;url&gt;</code> names another store;
 <code>sharedgraph sync &lt;url&gt;</code> does the same, and scheduled jobs use that form. A project whose
 model is <code>gemini</code> or <code>claude</code> is only built by <code>sync --yes</code>.</p>
+<p>In a store that keeps <a href="../protected-branches/">more branches</a>, <code>sync</code> does the same for each
+selected branch, and removes the graph of a branch that is gone or no longer selected.</p>
 <h2 id="publish-again-when-the-branch-did-not-move">Publish again when the branch did not move<a class="headerlink" href="#publish-again-when-the-branch-did-not-move" title="Permanent link">&para;</a></h2>
 <p>A new engine version, model or exclusion takes effect when the branch next moves. To publish it
 right away:</p>
@@ -4376,7 +4474,7 @@ project. The folder is relative to where the command runs.</p>
 </span></code></pre></div>
 <div class="highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>Already a store: using it for the projects of github.com/acme
 </span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>Wrote .github/workflows/sharedgraph.yml
-</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>For private repositories, set SHAREDGRAPH_READ_TOKEN to a token that can only read them (repository secret)
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>For private repositories, set SHAREDGRAPH_READ_TOKEN to a token that can only read them (fine-grained: Contents read) (repository secret)
 </span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a>To sign the graphs, set the repository secret SHAREDGRAPH_SIGNING_KEY to an SSH private key without passphrase
 </span></code></pre></div>
 <table>

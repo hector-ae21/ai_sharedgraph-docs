@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Repositorio de grafos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ramas protegidas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pasar un almacén a una sola rama
   
 
     
@@ -3423,6 +3487,8 @@
       
         
       
+        
+      
     
     
     
@@ -3941,6 +4007,36 @@
     
   
     ADR-016: A recorded public contract
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Todos los grafos en una rama
   
 
     
@@ -4582,9 +4678,9 @@ turno.</p>
 </tbody>
 </table>
 <h2 id="removing-a-project">Quitar un proyecto<a class="headerlink" href="#removing-a-project" title="Permanent link">&para;</a></h2>
-<p><code>remove</code> quita el proyecto de la lista y de sus grupos, y después elimina la rama de su
-grafo. <code>--keep-graph</code> deja el grafo. La rama se elimina solo cuando sigue en la revisión
-que se leyó.</p>
+<p><code>remove</code> quita el proyecto de la lista y de sus grupos, y después elimina sus grafos.
+<code>--keep-graph</code> los deja, y <code>--branch</code> elimina un grafo y conserva el proyecto. Un grafo se elimina
+solo cuando sigue en la revisión que se leyó.</p>
 <h2 id="two-people-at-once">Dos personas a la vez<a class="headerlink" href="#two-people-at-once" title="Permanent link">&para;</a></h2>
 <p>Un commit que otra persona subió a <code>main</code> se conserva: el cambio se vuelve a hacer
 encima. Cuando ese commit cambió el propio <code>sharedgraph.yml</code>, el comando se detiene con

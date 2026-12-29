@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Store repository
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protected branches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Move a store to one branch
   
 
     
@@ -3276,6 +3340,8 @@
       
         
       
+        
+      
     
     
     
@@ -3899,6 +3965,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Every graph in one branch
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4331,7 +4427,7 @@
 <tbody>
 <tr>
 <td>Status</td>
-<td>In force in <code>1.0.1</code></td>
+<td>In force in <code>1.1.0</code></td>
 </tr>
 <tr>
 <td>First version that shows it</td>
@@ -4343,8 +4439,9 @@
 <p>A shared graph needs a place, an address and someone who decides who can read it. Those
 who share code already have all three for their repositories.</p>
 <h2 id="decision">Decision<a class="headerlink" href="#decision" title="Permanent link">&para;</a></h2>
-<p>A store is a Git repository. It lists its projects in <code>sharedgraph.yml</code> and holds one
-branch for each graph. Without other settings, the store of a project is the repository
+<p>A store is a Git repository. It lists its projects in <code>sharedgraph.yml</code> and holds their graphs,
+laid out as <a href="../adr-004-one-commit-without-history-per-graph/">ADR-004</a> or
+<a href="../adr-017-every-graph-in-one-branch/">ADR-017</a> says. Without other settings, the store of a project is the repository
 <code>graphs</code> of its owner.</p>
 <h2 id="consequences">Consequences<a class="headerlink" href="#consequences" title="Permanent link">&para;</a></h2>
 <ul>

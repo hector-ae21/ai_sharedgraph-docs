@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Store repository
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protected branches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Move a store to one branch
   
 
     
@@ -3410,6 +3474,8 @@
       
         
       
+        
+      
     
     
     
@@ -3928,6 +3994,36 @@
     
   
     ADR-016: A recorded public contract
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Every graph in one branch
   
 
     
@@ -4466,6 +4562,16 @@ identifiers with the files of the code and the use cases.</p>
 <td>BR-08</td>
 <td><code>sync</code> builds only what moved, unless <code>--full</code> is given.</td>
 <td><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/store.test.ts"><code>store.test.ts</code></a>: "sync publishes what moved and nothing else"; <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/store.test.ts"><code>store.test.ts</code></a>: "--full publishes again what did not move"</td>
+</tr>
+<tr>
+<td>BR-09</td>
+<td>A graph is removed because its branch is gone only when the list of branches was read in full, and never that of the listed branch.</td>
+<td><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/branches.test.ts"><code>branches.test.ts</code></a>: "unprotecting removes a graph, but not when the host cannot be read"; <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/branches.test.ts"><code>branches.test.ts</code></a>: "the main branch is never removed, and its absence is told"</td>
+</tr>
+<tr>
+<td>BR-10</td>
+<td>A question about a branch without a graph uses the nearest published one and says so.</td>
+<td><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/select.test.ts"><code>select.test.ts</code></a>: "a query uses the graph of the branch, or of the one it comes from"</td>
 </tr>
 </tbody>
 </table>

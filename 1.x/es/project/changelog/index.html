@@ -8,7 +8,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Cambios de cada versión de Sharedgraph, de la 0.1.0 a la 1.0.1.">
+        <meta name="description" content="Cambios de cada versión de Sharedgraph, de la 0.1.0 a la 1.1.0.">
       
       
         <meta name="author" content="Hector Arrechea">
@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Repositorio de grafos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ramas protegidas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pasar un almacén a una sola rama
   
 
     
@@ -3270,6 +3334,8 @@
       
         
       
+        
+      
     
     
     
@@ -3801,6 +3867,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Todos los grafos en una rama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4132,6 +4228,56 @@
       Tabla de contenidos
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#110" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.0 - 2026-12-29
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.1.0 - 2026-12-29">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#added-110" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Añadido
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#changed-110" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cambiado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fixed-110" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Corregido
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#101" class="md-nav__link">
@@ -4551,6 +4697,56 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#110" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1.0 - 2026-12-29
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1.1.0 - 2026-12-29">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#added-110" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Añadido
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#changed-110" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cambiado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fixed-110" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Corregido
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#101" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4919,6 +5115,35 @@
 
 
 <h1 id="changelog">Registro de cambios<a class="headerlink" href="#changelog" title="Permanent link">&para;</a></h1>
+<h2 id="110">1.1.0 - 2026-12-29<a class="headerlink" href="#110" title="Permanent link">&para;</a></h2>
+<p>Un almacén puede guardar todos los grafos en una rama, y un grafo de cada rama protegida de un
+proyecto. Los almacenes creados con versiones anteriores siguen funcionando hasta que los
+<a href="../../guides/move-to-one-branch/">pases</a>.</p>
+<p>La 1.0.x no puede usar un almacén con <code>layout: folders</code>: lo rechaza con <code>config.invalid</code>,
+<code>sharedgraph.yml: unknown key "layout"</code>.</p>
+<h3 id="added-110">Añadido<a class="headerlink" href="#added-110" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>layout: folders</code>: todos los grafos en la rama <code>graphs</code>, una carpeta por proyecto y rama.</li>
+<li><code>migrate</code>, que pasa un almacén sin construir ni firmar de nuevo.</li>
+<li><code>branches</code> y <code>maxBranches</code>: un <a href="../../guides/protected-branches/">grafo de cada rama protegida</a>,
+  o de las ramas que se indiquen por nombre o patrón.</li>
+<li><code>add --branches</code>, <code>sync --keep-removed</code>, <code>pull --branch</code> y <code>remove --branch</code>. Las respuestas
+  <code>--json</code> nombran la rama, y <code>sync</code> tiene los estados <code>removed</code> y <code>removable</code>.</li>
+<li>Las consultas usan el grafo de la rama actual, o el de la publicada más cercana, y dicen cuál.</li>
+<li><code>directory/sharedgraph</code>: el plugin solo con la skill, sin el hook de sesión, para directorios de
+  plugins que no aceptan hooks.</li>
+</ul>
+<h3 id="changed-110">Cambiado<a class="headerlink" href="#changed-110" title="Permanent link">&para;</a></h3>
+<ul>
+<li><code>init</code> crea los almacenes nuevos con <code>layout: folders</code> y <code>branches: protected</code>. Su README lista
+  los proyectos y enlaza sus carpetas, sin commits ni recuentos.</li>
+<li><code>sync</code> escribe el README de un almacén una vez por ejecución.</li>
+</ul>
+<h3 id="fixed-110">Corregido<a class="headerlink" href="#fixed-110" title="Permanent link">&para;</a></h3>
+<ul>
+<li>Un push que un servidor rechaza con "unable to migrate objects to permanent storage" se intenta
+  de nuevo.</li>
+</ul>
 <h2 id="101">1.0.1 - 2026-12-28<a class="headerlink" href="#101" title="Permanent link">&para;</a></h2>
 <h3 id="fixed-101">Corregido<a class="headerlink" href="#fixed-101" title="Permanent link">&para;</a></h3>
 <ul>

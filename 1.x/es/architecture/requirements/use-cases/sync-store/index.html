@@ -8,7 +8,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Especificación del caso de uso que publica el grafo de cada proyecto listado cuya rama se ha movido.">
+        <meta name="description" content="Especificación del caso de uso que publica el grafo de cada proyecto listado y rama elegida que se haya movido.">
       
       
         <meta name="author" content="Hector Arrechea">
@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Repositorio de grafos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ramas protegidas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pasar un almacén a una sola rama
   
 
     
@@ -2301,6 +2365,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#branches-that-are-gone" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ramas que ya no están
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#one-failure-does-not-stop-the-others" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -3423,6 +3498,8 @@
       
         
       
+        
+      
     
     
     
@@ -3954,6 +4031,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Todos los grafos en una rama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4353,6 +4460,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#branches-that-are-gone" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ramas que ya no están
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#one-failure-does-not-stop-the-others" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4455,7 +4573,7 @@
 </tr>
 <tr>
 <td>Objetivo</td>
-<td>Que cada grafo de un almacén sea el de la punta de su rama</td>
+<td>Que cada grafo de un almacén sea el de la punta de su rama, y cada rama elegida tenga el suyo</td>
 </tr>
 <tr>
 <td>Precondición</td>
@@ -4572,7 +4690,7 @@
 <tr>
 <td>3</td>
 <td>Sharedgraph</td>
-<td>Pregunta a cada proyecto por el commit de su rama, y deja los que no se han movido</td>
+<td>Pregunta a cada proyecto por el commit de sus ramas elegidas, y deja las que no se han movido</td>
 </tr>
 <tr>
 <td>4</td>
@@ -4599,6 +4717,10 @@
 </ul>
 <p>Una versión nueva del motor, un modelo o una exclusión no cuentan. <code>--full</code> publica de
 nuevo todos los proyectos elegidos.</p>
+<h2 id="branches-that-are-gone">Ramas que ya no están<a class="headerlink" href="#branches-that-are-gone" title="Permanent link">&para;</a></h2>
+<p>En un almacén con carpetas, el grafo de una rama que ya no existe o que ha dejado de estar elegida
+se quita, solo cuando la lista de ramas se leyó entera. Con <code>--keep-removed</code> no se quita nada, y
+la rama listada nunca se quita.</p>
 <h2 id="one-failure-does-not-stop-the-others">Un fallo no detiene a los demás<a class="headerlink" href="#one-failure-does-not-stop-the-others" title="Permanent link">&para;</a></h2>
 <p>Se construyen dos proyectos a la vez salvo que <code>--max</code> diga otra cosa. Un proyecto que
 falla se lista con su código, el resto sigue y el comando termina con <code>1</code>.</p>

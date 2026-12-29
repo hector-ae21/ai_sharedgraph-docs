@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Repositorio de grafos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ramas protegidas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pasar un almacén a una sola rama
   
 
     
@@ -3364,6 +3428,8 @@
       
         
       
+        
+      
     
     
     
@@ -3895,6 +3961,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Todos los grafos en una rama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4383,7 +4479,7 @@ añadir alguna.</p>
 </tr>
 <tr>
 <td>Ficheros</td>
-<td><code>sharedgraph.yml</code>, <code>config.yml</code>, <code>meta.json</code>, <code>graph.json.gz</code>, el <code>build.json</code> de una medición, los nombres de los ficheros de un grafo, las ramas <code>graph/&lt;project&gt;</code> de un almacén y los esquemas JSON</td>
+<td><code>sharedgraph.yml</code>, <code>config.yml</code>, <code>meta.json</code>, <code>graph.json.gz</code>, el <code>build.json</code> de una medición, los nombres de los ficheros de un grafo, las ramas de un almacén que contienen grafos, los nombres de sus carpetas y los esquemas JSON</td>
 </tr>
 <tr>
 <td>Biblioteca</td>
@@ -4424,6 +4520,9 @@ números solo cambian en una versión mayor. Una versión menor puede añadir un
 <code>sharedgraph.yml</code> y <code>config.yml</code> rechazan las claves que no conocen, así que un fichero que use una
 clave nueva necesita esa versión menor en todos los equipos que lo lean; el registro de cambios lo
 dice cuando ocurre. Toda versión 1.x lee lo que escribieron la 0.1.0 y posteriores.</p>
+<p>Las claves <code>layout</code>, <code>owner</code>, <code>branches</code> y <code>maxBranches</code> de <code>sharedgraph.yml</code> son nuevas en la
+1.1.0. La 1.0.x rechaza un fichero que las tenga, así que actualiza todos los equipos antes de
+<a href="../../guides/move-to-one-branch/">pasar un almacén</a> o de usar uno creado con la 1.1.0.</p>
 
 
 

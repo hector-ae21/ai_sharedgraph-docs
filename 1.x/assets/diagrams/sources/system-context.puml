@@ -12,8 +12,9 @@ rectangle "Sharedgraph\ncommand line, session hook\nand MCP server" as Sharedgra
 component "Engine\ngraphify or\ncodebase-memory-mcp" as Engine
 rectangle "Clone of the project\nread, never written" as Project
 package "Git server" {
-  database "Store\nsharedgraph.yml and\none branch a graph" as Store
+  database "Store\nsharedgraph.yml\nand graphs" as Store
   database "Repositories of\nthe projects" as Repositories
+  component "API of\nthe host" as Api
 }
 
 Developer --> Sharedgraph : asks
@@ -25,4 +26,5 @@ Sharedgraph -left-> Project : reads
 Sharedgraph -right-> Engine : starts,\nonly to build
 Sharedgraph --> Store : fetches and pushes
 Sharedgraph --> Repositories : clones,\nonly in sync
+Sharedgraph --> Api : protected\nbranches
 @enduml

@@ -20,7 +20,7 @@
         <link rel="prev" href="../signatures/">
       
       
-        <link rel="next" href="../which-graph-is-used/">
+        <link rel="next" href="../protected-branches/">
       
       
         
@@ -667,6 +667,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1113,6 +1117,66 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ramas protegidas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pasar un almacén a una sola rama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -3375,6 +3439,8 @@
       
         
       
+        
+      
     
     
     
@@ -3906,6 +3972,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Todos los grafos en una rama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4342,6 +4438,7 @@
 <p>El repositorio de datos, o almacén, es un repositorio Git normal que contiene los grafos de
 varios proyectos.</p>
 <h2 id="layout">Estructura<a class="headerlink" href="#layout" title="Permanent link">&para;</a></h2>
+<p>Un almacén creado con la 1.1.0 o posterior tiene <code>layout: folders</code> y dos ramas:</p>
 <table>
 <thead>
 <tr>
@@ -4355,18 +4452,31 @@ varios proyectos.</p>
 <td><code>sharedgraph.yml</code>, un <code>README.md</code> generado y, con <code>init --ci</code>, la tarea programada</td>
 </tr>
 <tr>
-<td><code>graph/&lt;name&gt;</code></td>
-<td>Un commit sin padre con <code>graph.json.gz</code>, <code>meta.json</code> y, si existen, <code>report.md</code> y <code>meta.json.sig</code></td>
+<td><code>graphs</code></td>
+<td>Un commit sin padre con todos los grafos, en <code>&lt;project folder&gt;/&lt;branch folder&gt;/</code>, y un <code>README.md</code> breve</td>
 </tr>
 </tbody>
 </table>
-<p>Cada publicación sustituye la rama del proyecto por un commit nuevo sin padre. Consulta
-<a href="../../reference/configuration/">Configuración</a> para <code>sharedgraph.yml</code> y
+<p>Un almacén creado con la 1.0 tiene, en lugar de <code>graphs</code>, una rama <code>graph/&lt;name&gt;</code> por cada grafo.
+Funciona como antes hasta que lo <a href="../move-to-one-branch/">pases</a>.</p>
+<p>La carpeta de un grafo contiene <code>graph.json.gz</code>, <code>meta.json</code> y, si existen, <code>report.md</code> y
+<code>meta.json.sig</code>.</p>
+<p>La <strong>carpeta del proyecto</strong> es la ruta del proyecto por debajo del propietario del almacén, con sus
+grupos, y termina en el nombre que le da el almacén: <code>app</code>, o <code>team/api</code>. Un proyecto de otro
+propietario o servidor usa <code>&lt;host&gt;/&lt;owner&gt;/.../&lt;name&gt;</code>. Cada parte va en minúsculas y es válida en
+Windows.</p>
+<p>La <strong>carpeta de la rama</strong> es <code>@</code> y el nombre de la rama, con cada byte fuera de
+<code>A-Z a-z 0-9 . _ + -</code> escrito como <code>~</code> y dos dígitos hexadecimales: <code>@main</code>, <code>@release~2f1.0.0</code>.
+Una rama con mayúsculas termina en <code>^</code>, seguido de una máscara hexadecimal cuando no todas sus
+letras son mayúsculas: <code>@MOODLE_405_STABLE^</code>.</p>
+<p>Consulta <a href="../../reference/configuration/">Configuración</a> para <code>sharedgraph.yml</code> y
 <a href="../../reference/graph-format/">Formato del grafo</a> para los ficheros.</p>
 <h2 id="how-it-is-written">Cómo se escribe<a class="headerlink" href="#how-it-is-written" title="Permanent link">&para;</a></h2>
 <p>Sharedgraph mantiene un repositorio bare en <code>~/.sharedgraph/stores/</code> y escribe con comandos de
 bajo nivel de Git. Nunca crea un árbol de trabajo. El push usa <code>--force-with-lease</code> con la
-revisión que espera, así que no puede sustituir en silencio una publicación que no ha visto.</p>
+revisión que espera, así que no puede sustituir en silencio una publicación que no ha visto. En
+la rama <code>graphs</code> sustituye una sola carpeta, y lo intenta otra vez cuando otra persona publicó
+mientras tanto otro grafo.</p>
 <h2 id="how-it-is-read">Cómo se lee<a class="headerlink" href="#how-it-is-read" title="Permanent link">&para;</a></h2>
 <p><code>pull</code> hace estas comprobaciones antes de usar el grafo:</p>
 <table>
@@ -4395,8 +4505,10 @@ revisión que espera, así que no puede sustituir en silencio una publicación q
 <li>Solo los nombres de fichero conocidos, como ficheros normales. Sin enlaces simbólicos.</li>
 <li>El SHA-256 de cada fichero.</li>
 <li>El número de nodos y aristas que indica <code>meta.json</code>.</li>
-<li>Un almacén puede tener 2000 ramas de grafo, y una descarga puede traer 64 MB por cada rama que
-  pide y 2 GB en total.</li>
+<li>Un almacén con carpetas puede tener 5000 proyectos y 20 000 grafos. Cuando el servidor no
+  permite la clonación parcial, una descarga puede traer 1 GiB.</li>
+<li>Un almacén con una rama por grafo puede tener 2000, y una descarga puede traer 64 MB por cada
+  rama que pide y 2 GB en total.</li>
 </ul>
 <p>Escribe en un directorio temporal y lo renombra al final, así que nunca se usa un grafo a medio
 descargar.</p>
@@ -4451,9 +4563,9 @@ que al código que describe.</p>
       </a>
     
     
-      <a href="../which-graph-is-used/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
+      <a href="../protected-branches/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
         <span class="site-pager__direction">Siguiente</span>
-        <span class="site-pager__title">Qué grafo se usa</span>
+        <span class="site-pager__title">Ramas protegidas</span>
       </a>
     
   </nav>

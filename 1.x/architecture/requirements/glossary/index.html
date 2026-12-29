@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Store repository
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protected branches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Move a store to one branch
   
 
     
@@ -3286,6 +3350,8 @@
       
         
       
+        
+      
     
     
     
@@ -3817,6 +3883,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Every graph in one branch
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4241,7 +4337,11 @@
 </tr>
 <tr>
 <td>Listed branch</td>
-<td>The branch whose graph the store keeps for a project</td>
+<td>The main branch of a project in the store. It always has a graph</td>
+</tr>
+<tr>
+<td>Selected branch</td>
+<td>A branch that the store keeps a graph of: the listed one, and those that <code>branches</code> names</td>
 </tr>
 <tr>
 <td>Model policy</td>
@@ -4253,7 +4353,7 @@
 </tr>
 <tr>
 <td>Revision</td>
-<td>The commit that holds a graph in the store. It is not the commit of the project</td>
+<td>The tree or commit that holds a graph in the store. It is not the commit of the project</td>
 </tr>
 <tr>
 <td>Signer</td>

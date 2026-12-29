@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Repositorio de grafos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ramas protegidas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pasar un almacén a una sola rama
   
 
     
@@ -1510,6 +1574,17 @@
     <span class="md-ellipsis">
       
         sharedgraph remove
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sharedgraph-migrate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        sharedgraph migrate
       
     </span>
   </a>
@@ -3634,6 +3709,8 @@
       
         
       
+        
+      
     
     
     
@@ -4165,6 +4242,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Todos los grafos en una rama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4620,6 +4727,17 @@
 </li>
         
           <li class="md-nav__item">
+  <a href="#sharedgraph-migrate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        sharedgraph migrate
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#sharedgraph-group-list" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4889,6 +5007,10 @@ empezaran en esa carpeta. Los que cambian algo admiten <code>--dry-run</code>.
 <td>Saca un proyecto de su almacén y <a href="../../guides/remove-a-project/">borra su grafo</a>.</td>
 </tr>
 <tr>
+<td><a href="#sharedgraph-migrate"><code>sharedgraph migrate</code></a></td>
+<td><a href="../../guides/move-to-one-branch/">Pasa un almacén</a> a una sola rama.</td>
+</tr>
+<tr>
 <td><a href="#sharedgraph-group-list"><code>sharedgraph group list</code></a></td>
 <td>Lista los <a href="../../guides/groups-and-impact/">grupos</a> de un almacén.</td>
 </tr>
@@ -5080,7 +5202,7 @@ lo pides. No escribe nada en tu proyecto. Consulta
 <p>Códigos de salida: <code>0</code> hecho, <code>1</code> ha fallado, <code>2</code> uso incorrecto.</p>
 <h3 id="sharedgraph-add"><code>sharedgraph add</code><a class="headerlink" href="#sharedgraph-add" title="Permanent link">&para;</a></h3>
 <p>Añade un proyecto a la lista de su almacén.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>sharedgraph add &lt;repo-url&gt; [--branch &lt;name&gt;] [--model &lt;policy&gt;] [--exclude &lt;pattern&gt;]... [--dry-run]
+<div class="highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>sharedgraph add &lt;repo-url&gt; [--branch &lt;name&gt;] [--branches &lt;name&gt;]... [--model &lt;policy&gt;] [--exclude &lt;pattern&gt;]... [--dry-run]
 </span></code></pre></div>
 <table>
 <thead>
@@ -5093,6 +5215,10 @@ lo pides. No escribe nada en tu proyecto. Consulta
 <tr>
 <td><code>--branch &lt;name&gt;</code></td>
 <td>Rama cuyo grafo guarda el almacén (por defecto: la del remoto)</td>
+</tr>
+<tr>
+<td><code>--branches &lt;name&gt;</code></td>
+<td>Otras ramas que guardar: <code>protected</code>, o nombres y patrones; puede repetirse</td>
 </tr>
 <tr>
 <td><code>--model &lt;policy&gt;</code></td>
@@ -5116,7 +5242,7 @@ lo pides. No escribe nada en tu proyecto. Consulta
 <p>Códigos de salida: <code>0</code> hecho, <code>1</code> ha fallado, <code>2</code> uso incorrecto.</p>
 <h3 id="sharedgraph-remove"><code>sharedgraph remove</code><a class="headerlink" href="#sharedgraph-remove" title="Permanent link">&para;</a></h3>
 <p>Saca un proyecto de su almacén y <a href="../../guides/remove-a-project/">borra su grafo</a>.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>sharedgraph remove &lt;project&gt; [--keep-graph] [--dry-run]
+<div class="highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>sharedgraph remove &lt;project&gt; [--branch &lt;name&gt;] [--keep-graph] [--dry-run]
 </span></code></pre></div>
 <table>
 <thead>
@@ -5126,6 +5252,10 @@ lo pides. No escribe nada en tu proyecto. Consulta
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><code>--branch &lt;name&gt;</code></td>
+<td>Borra solo el grafo de esta rama y deja el proyecto en la lista</td>
+</tr>
 <tr>
 <td><code>--keep-graph</code></td>
 <td>Deja el grafo publicado en el almacén</td>
@@ -5140,22 +5270,49 @@ lo pides. No escribe nada en tu proyecto. Consulta
 <div class="highlight"><pre><span></span><code><span id="__span-15-1"><a id="__codelineno-15-1" name="__codelineno-15-1" href="#__codelineno-15-1"></a><span class="go">sharedgraph remove shop --dry-run</span>
 </span></code></pre></div>
 <div class="highlight"><pre><span></span><code><span id="__span-16-1"><a id="__codelineno-16-1" name="__codelineno-16-1" href="#__codelineno-16-1"></a>Would remove shop from the list
-</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a>Would delete the graph of shop
+</span><span id="__span-16-2"><a id="__codelineno-16-2" name="__codelineno-16-2" href="#__codelineno-16-2"></a>Would delete the graph of shop (main)
 </span></code></pre></div>
+<p>Códigos de salida: <code>0</code> hecho, <code>1</code> ha fallado, <code>2</code> uso incorrecto.</p>
+<h3 id="sharedgraph-migrate"><code>sharedgraph migrate</code><a class="headerlink" href="#sharedgraph-migrate" title="Permanent link">&para;</a></h3>
+<p>Pasa un almacén a una sola rama con una carpeta por grafo. Consulta <a href="../../guides/move-to-one-branch/">Pasar un almacén a una sola rama</a>.</p>
+<div class="highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>sharedgraph migrate [&lt;store-url&gt;] [--branches protected] [--keep-branches] [--dry-run]
+</span></code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Efecto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--branches protected</code></td>
+<td>Guarda además un grafo de cada rama protegida</td>
+</tr>
+<tr>
+<td><code>--keep-branches</code></td>
+<td>No borra las ramas <code>graph/&lt;project&gt;</code></td>
+</tr>
+<tr>
+<td><code>--dry-run</code></td>
+<td>Muestra qué cambiaría y no cambia nada</td>
+</tr>
+</tbody>
+</table>
 <p>Códigos de salida: <code>0</code> hecho, <code>1</code> ha fallado, <code>2</code> uso incorrecto.</p>
 <h3 id="sharedgraph-group-list"><code>sharedgraph group list</code><a class="headerlink" href="#sharedgraph-group-list" title="Permanent link">&para;</a></h3>
 <p>Lista los <a href="../../guides/groups-and-impact/">grupos</a> de un almacén.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-17-1"><a id="__codelineno-17-1" name="__codelineno-17-1" href="#__codelineno-17-1"></a>sharedgraph group list
+<div class="highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a>sharedgraph group list
 </span></code></pre></div>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-18-1"><a id="__codelineno-18-1" name="__codelineno-18-1" href="#__codelineno-18-1"></a><span class="go">sharedgraph group list</span>
+<div class="highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="go">sharedgraph group list</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a>web: core, shop
+<div class="highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>web: core, shop
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> hecho, <code>1</code> ha fallado, <code>2</code> uso incorrecto.</p>
 <h3 id="sharedgraph-group-add"><code>sharedgraph group add</code><a class="headerlink" href="#sharedgraph-group-add" title="Permanent link">&para;</a></h3>
 <p>Pone proyectos en un grupo, que se crea si es nuevo.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-20-1"><a id="__codelineno-20-1" name="__codelineno-20-1" href="#__codelineno-20-1"></a>sharedgraph group add &lt;group&gt; &lt;project&gt;... [--dry-run]
+<div class="highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a>sharedgraph group add &lt;group&gt; &lt;project&gt;... [--dry-run]
 </span></code></pre></div>
 <table>
 <thead>
@@ -5172,14 +5329,14 @@ lo pides. No escribe nada en tu proyecto. Consulta
 </tbody>
 </table>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-21-1"><a id="__codelineno-21-1" name="__codelineno-21-1" href="#__codelineno-21-1"></a><span class="go">sharedgraph group add web core shop</span>
+<div class="highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a><span class="go">sharedgraph group add web core shop</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-22-1"><a id="__codelineno-22-1" name="__codelineno-22-1" href="#__codelineno-22-1"></a>Added core, shop to the group web
+<div class="highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>Added core, shop to the group web
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> hecho, <code>1</code> ha fallado, <code>2</code> uso incorrecto.</p>
 <h3 id="sharedgraph-group-remove"><code>sharedgraph group remove</code><a class="headerlink" href="#sharedgraph-group-remove" title="Permanent link">&para;</a></h3>
 <p>Saca proyectos de un grupo, o borra el grupo si no se nombra ninguno.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-23-1"><a id="__codelineno-23-1" name="__codelineno-23-1" href="#__codelineno-23-1"></a>sharedgraph group remove &lt;group&gt; [&lt;project&gt;...] [--dry-run]
+<div class="highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a>sharedgraph group remove &lt;group&gt; [&lt;project&gt;...] [--dry-run]
 </span></code></pre></div>
 <table>
 <thead>
@@ -5196,14 +5353,14 @@ lo pides. No escribe nada en tu proyecto. Consulta
 </tbody>
 </table>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-24-1"><a id="__codelineno-24-1" name="__codelineno-24-1" href="#__codelineno-24-1"></a><span class="go">sharedgraph group remove web shop --dry-run</span>
+<div class="highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a><span class="go">sharedgraph group remove web shop --dry-run</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-25-1"><a id="__codelineno-25-1" name="__codelineno-25-1" href="#__codelineno-25-1"></a>Would remove shop from the group web
+<div class="highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>Would remove shop from the group web
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> hecho, <code>1</code> ha fallado, <code>2</code> uso incorrecto.</p>
 <h3 id="sharedgraph-build"><code>sharedgraph build</code><a class="headerlink" href="#sharedgraph-build" title="Permanent link">&para;</a></h3>
 <p>Construye en este equipo el grafo del commit actual.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-26-1"><a id="__codelineno-26-1" name="__codelineno-26-1" href="#__codelineno-26-1"></a>sharedgraph build [path] [--yes] [--dry-run]
+<div class="highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a>sharedgraph build [path] [--yes] [--dry-run]
 </span></code></pre></div>
 <table>
 <thead>
@@ -5224,14 +5381,14 @@ lo pides. No escribe nada en tu proyecto. Consulta
 </tbody>
 </table>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-27-1"><a id="__codelineno-27-1" name="__codelineno-27-1" href="#__codelineno-27-1"></a><span class="go">sharedgraph build</span>
+<div class="highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a><span class="go">sharedgraph build</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-28-1"><a id="__codelineno-28-1" name="__codelineno-28-1" href="#__codelineno-28-1"></a>Built the graph of 728eb864a9: 10 nodes, 17 edges
+<div class="highlight"><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>Built the graph of 728eb864a9: 10 nodes, 17 edges
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> hecho, <code>1</code> ha fallado, <code>2</code> uso incorrecto.</p>
 <h3 id="sharedgraph-publish"><code>sharedgraph publish</code><a class="headerlink" href="#sharedgraph-publish" title="Permanent link">&para;</a></h3>
 <p>Publica en el almacén el grafo construido en este equipo. Admite un grafo de la rama listada, salvo con <code>--force</code>. Un grafo igual o más nuevo se queda.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-29-1"><a id="__codelineno-29-1" name="__codelineno-29-1" href="#__codelineno-29-1"></a>sharedgraph publish [path] [--force] [--dry-run]
+<div class="highlight"><pre><span></span><code><span id="__span-30-1"><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a>sharedgraph publish [path] [--force] [--dry-run]
 </span></code></pre></div>
 <table>
 <thead>
@@ -5252,14 +5409,14 @@ lo pides. No escribe nada en tu proyecto. Consulta
 </tbody>
 </table>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-30-1"><a id="__codelineno-30-1" name="__codelineno-30-1" href="#__codelineno-30-1"></a><span class="go">sharedgraph publish</span>
+<div class="highlight"><pre><span></span><code><span id="__span-31-1"><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a><span class="go">sharedgraph publish</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-31-1"><a id="__codelineno-31-1" name="__codelineno-31-1" href="#__codelineno-31-1"></a>Published app at 728eb864a9
+<div class="highlight"><pre><span></span><code><span id="__span-32-1"><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a>Published app at 728eb864a9
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> hecho, <code>1</code> ha fallado, <code>2</code> uso incorrecto, <code>3</code> aquí no se ha construido ningún grafo.</p>
 <h3 id="sharedgraph-sync"><code>sharedgraph sync</code><a class="headerlink" href="#sharedgraph-sync" title="Permanent link">&para;</a></h3>
 <p>Publica el grafo de cada proyecto listado cuya rama se ha movido. Consulta <a href="../../guides/keep-graphs-up-to-date/">Mantener los grafos al día</a>. <code>sync &lt;url&gt;</code> equivale a <code>--store &lt;url&gt;</code>, y <code>--only</code> se sigue aceptando en lugar de <code>--project</code>.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-32-1"><a id="__codelineno-32-1" name="__codelineno-32-1" href="#__codelineno-32-1"></a>sharedgraph sync [--store &lt;url&gt;] [--project &lt;name&gt;]... [--full] [--max &lt;n&gt;] [--yes] [--dry-run]
+<div class="highlight"><pre><span></span><code><span id="__span-33-1"><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a>sharedgraph sync [--store &lt;url&gt;] [--project &lt;name&gt;]... [--full] [--keep-removed] [--max &lt;n&gt;] [--yes] [--dry-run]
 </span></code></pre></div>
 <table>
 <thead>
@@ -5282,6 +5439,10 @@ lo pides. No escribe nada en tu proyecto. Consulta
 <td>Publica también los proyectos cuya rama no se ha movido</td>
 </tr>
 <tr>
+<td><code>--keep-removed</code></td>
+<td>Conserva los grafos de ramas que no existen o no están elegidas</td>
+</tr>
+<tr>
 <td><code>--max &lt;n&gt;</code></td>
 <td>Máximo de proyectos construidos a la vez (por defecto: 2)</td>
 </tr>
@@ -5296,17 +5457,17 @@ lo pides. No escribe nada en tu proyecto. Consulta
 </tbody>
 </table>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-33-1"><a id="__codelineno-33-1" name="__codelineno-33-1" href="#__codelineno-33-1"></a><span class="go">sharedgraph sync</span>
+<div class="highlight"><pre><span></span><code><span id="__span-34-1"><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a><span class="go">sharedgraph sync</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-34-1"><a id="__codelineno-34-1" name="__codelineno-34-1" href="#__codelineno-34-1"></a>published app d52eb9b774
-</span><span id="__span-34-2"><a id="__codelineno-34-2" name="__codelineno-34-2" href="#__codelineno-34-2"></a>current core 5caa9d3f3a
-</span><span id="__span-34-3"><a id="__codelineno-34-3" name="__codelineno-34-3" href="#__codelineno-34-3"></a>current shop 80e1229e01
-</span><span id="__span-34-4"><a id="__codelineno-34-4" name="__codelineno-34-4" href="#__codelineno-34-4"></a>3 projects: 1 published, 2 up to date, 0 failed
+<div class="highlight"><pre><span></span><code><span id="__span-35-1"><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a>published app d52eb9b774
+</span><span id="__span-35-2"><a id="__codelineno-35-2" name="__codelineno-35-2" href="#__codelineno-35-2"></a>current core 5caa9d3f3a
+</span><span id="__span-35-3"><a id="__codelineno-35-3" name="__codelineno-35-3" href="#__codelineno-35-3"></a>current shop 80e1229e01
+</span><span id="__span-35-4"><a id="__codelineno-35-4" name="__codelineno-35-4" href="#__codelineno-35-4"></a>3 projects: 1 published, 2 up to date, 0 failed
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> hecho, <code>1</code> ha fallado un proyecto o el comando, <code>2</code> uso incorrecto.</p>
 <h3 id="sharedgraph-pull"><code>sharedgraph pull</code><a class="headerlink" href="#sharedgraph-pull" title="Permanent link">&para;</a></h3>
 <p>Descarga el grafo publicado de un proyecto, o de todos los que hay bajo una carpeta.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-35-1"><a id="__codelineno-35-1" name="__codelineno-35-1" href="#__codelineno-35-1"></a>sharedgraph pull [path | --under &lt;folder&gt;] [--dry-run]
+<div class="highlight"><pre><span></span><code><span id="__span-36-1"><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a>sharedgraph pull [path | --under &lt;folder&gt;] [--branch &lt;name&gt;] [--dry-run]
 </span></code></pre></div>
 <table>
 <thead>
@@ -5316,6 +5477,10 @@ lo pides. No escribe nada en tu proyecto. Consulta
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><code>--branch &lt;name&gt;</code></td>
+<td>Descarga solo el grafo de esta rama, en un almacén con carpetas</td>
+</tr>
 <tr>
 <td><code>--under &lt;folder&gt;</code></td>
 <td>Descarga para cada proyecto Git bajo esta carpeta</td>
@@ -5327,29 +5492,29 @@ lo pides. No escribe nada en tu proyecto. Consulta
 </tbody>
 </table>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-36-1"><a id="__codelineno-36-1" name="__codelineno-36-1" href="#__codelineno-36-1"></a><span class="go">sharedgraph pull</span>
+<div class="highlight"><pre><span></span><code><span id="__span-37-1"><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a><span class="go">sharedgraph pull</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-37-1"><a id="__codelineno-37-1" name="__codelineno-37-1" href="#__codelineno-37-1"></a>Fetched the graph of 728eb864a9
+<div class="highlight"><pre><span></span><code><span id="__span-38-1"><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a>Fetched the graph of 728eb864a9
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> hecho, <code>1</code> ha fallado, <code>2</code> uso incorrecto, <code>3</code> no hay ningún grafo publicado.</p>
 <h3 id="sharedgraph-status"><code>sharedgraph status</code><a class="headerlink" href="#sharedgraph-status" title="Permanent link">&para;</a></h3>
 <p>Dice <a href="../../guides/which-graph-is-used/">qué grafo</a> tiene este proyecto y lo antiguo que es.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-38-1"><a id="__codelineno-38-1" name="__codelineno-38-1" href="#__codelineno-38-1"></a>sharedgraph status
+<div class="highlight"><pre><span></span><code><span id="__span-39-1"><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a>sharedgraph status
 </span></code></pre></div>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-39-1"><a id="__codelineno-39-1" name="__codelineno-39-1" href="#__codelineno-39-1"></a><span class="go">sharedgraph status</span>
+<div class="highlight"><pre><span></span><code><span id="__span-40-1"><a id="__codelineno-40-1" name="__codelineno-40-1" href="#__codelineno-40-1"></a><span class="go">sharedgraph status</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-40-1"><a id="__codelineno-40-1" name="__codelineno-40-1" href="#__codelineno-40-1"></a>project: github.com/acme/app at d52eb9b774
-</span><span id="__span-40-2"><a id="__codelineno-40-2" name="__codelineno-40-2" href="#__codelineno-40-2"></a>graph: 728eb864a9 (1 commit behind), built 2026-12-28T09:08:08.520Z
-</span><span id="__span-40-3"><a id="__codelineno-40-3" name="__codelineno-40-3" href="#__codelineno-40-3"></a>engine: graphify 0.9.137, model none
-</span><span id="__span-40-4"><a id="__codelineno-40-4" name="__codelineno-40-4" href="#__codelineno-40-4"></a>size: 10 nodes, 17 edges
-</span><span id="__span-40-5"><a id="__codelineno-40-5" name="__codelineno-40-5" href="#__codelineno-40-5"></a>built here
-</span><span id="__span-40-6"><a id="__codelineno-40-6" name="__codelineno-40-6" href="#__codelineno-40-6"></a>store: https://github.com/acme/graphs.git has 728eb864a9
+<div class="highlight"><pre><span></span><code><span id="__span-41-1"><a id="__codelineno-41-1" name="__codelineno-41-1" href="#__codelineno-41-1"></a>project: github.com/acme/app at d52eb9b774
+</span><span id="__span-41-2"><a id="__codelineno-41-2" name="__codelineno-41-2" href="#__codelineno-41-2"></a>graph: 728eb864a9 (1 commit behind), built 2026-12-28T09:08:08.520Z
+</span><span id="__span-41-3"><a id="__codelineno-41-3" name="__codelineno-41-3" href="#__codelineno-41-3"></a>engine: graphify 0.9.137, model none
+</span><span id="__span-41-4"><a id="__codelineno-41-4" name="__codelineno-41-4" href="#__codelineno-41-4"></a>size: 10 nodes, 17 edges
+</span><span id="__span-41-5"><a id="__codelineno-41-5" name="__codelineno-41-5" href="#__codelineno-41-5"></a>built here
+</span><span id="__span-41-6"><a id="__codelineno-41-6" name="__codelineno-41-6" href="#__codelineno-41-6"></a>store: https://github.com/acme/graphs.git has 728eb864a9
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> el grafo está al día, <code>1</code> ha fallado, <code>2</code> uso incorrecto, <code>3</code> el grafo está desactualizado o falta.</p>
 <h3 id="sharedgraph-verify"><code>sharedgraph verify</code><a class="headerlink" href="#sharedgraph-verify" title="Permanent link">&para;</a></h3>
 <p>Comprueba el grafo publicado de un proyecto, o todos los de su almacén. Consulta <a href="../../guides/signatures/#verify-a-store">Firmas</a>.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-41-1"><a id="__codelineno-41-1" name="__codelineno-41-1" href="#__codelineno-41-1"></a>sharedgraph verify [path | --all]
+<div class="highlight"><pre><span></span><code><span id="__span-42-1"><a id="__codelineno-42-1" name="__codelineno-42-1" href="#__codelineno-42-1"></a>sharedgraph verify [path | --all]
 </span></code></pre></div>
 <table>
 <thead>
@@ -5366,29 +5531,29 @@ lo pides. No escribe nada en tu proyecto. Consulta
 </tbody>
 </table>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-42-1"><a id="__codelineno-42-1" name="__codelineno-42-1" href="#__codelineno-42-1"></a><span class="go">sharedgraph verify --all</span>
+<div class="highlight"><pre><span></span><code><span id="__span-43-1"><a id="__codelineno-43-1" name="__codelineno-43-1" href="#__codelineno-43-1"></a><span class="go">sharedgraph verify --all</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-43-1"><a id="__codelineno-43-1" name="__codelineno-43-1" href="#__codelineno-43-1"></a>ok app d52eb9b774
-</span><span id="__span-43-2"><a id="__codelineno-43-2" name="__codelineno-43-2" href="#__codelineno-43-2"></a>ok core 5caa9d3f3a
-</span><span id="__span-43-3"><a id="__codelineno-43-3" name="__codelineno-43-3" href="#__codelineno-43-3"></a>ok shop 80e1229e01
-</span><span id="__span-43-4"><a id="__codelineno-43-4" name="__codelineno-43-4" href="#__codelineno-43-4"></a>3 graphs: 0 with problems
+<div class="highlight"><pre><span></span><code><span id="__span-44-1"><a id="__codelineno-44-1" name="__codelineno-44-1" href="#__codelineno-44-1"></a>ok app d52eb9b774
+</span><span id="__span-44-2"><a id="__codelineno-44-2" name="__codelineno-44-2" href="#__codelineno-44-2"></a>ok core 5caa9d3f3a
+</span><span id="__span-44-3"><a id="__codelineno-44-3" name="__codelineno-44-3" href="#__codelineno-44-3"></a>ok shop 80e1229e01
+</span><span id="__span-44-4"><a id="__codelineno-44-4" name="__codelineno-44-4" href="#__codelineno-44-4"></a>3 graphs: 0 with problems
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> sin problemas, <code>1</code> algún grafo tiene problemas o el comando ha fallado, <code>2</code> uso incorrecto, <code>3</code> el proyecto no tiene grafo publicado.</p>
 <h3 id="sharedgraph-doctor"><code>sharedgraph doctor</code><a class="headerlink" href="#sharedgraph-doctor" title="Permanent link">&para;</a></h3>
 <p>Comprueba lo que Sharedgraph necesita en este equipo y para este proyecto. Consulta <a href="../../getting-started/installation/#check-the-installation">la salida completa</a>.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-44-1"><a id="__codelineno-44-1" name="__codelineno-44-1" href="#__codelineno-44-1"></a>sharedgraph doctor
+<div class="highlight"><pre><span></span><code><span id="__span-45-1"><a id="__codelineno-45-1" name="__codelineno-45-1" href="#__codelineno-45-1"></a>sharedgraph doctor
 </span></code></pre></div>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-45-1"><a id="__codelineno-45-1" name="__codelineno-45-1" href="#__codelineno-45-1"></a><span class="go">sharedgraph doctor</span>
+<div class="highlight"><pre><span></span><code><span id="__span-46-1"><a id="__codelineno-46-1" name="__codelineno-46-1" href="#__codelineno-46-1"></a><span class="go">sharedgraph doctor</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-46-1"><a id="__codelineno-46-1" name="__codelineno-46-1" href="#__codelineno-46-1"></a>ok    node: 24.14.0
-</span><span id="__span-46-2"><a id="__codelineno-46-2" name="__codelineno-46-2" href="#__codelineno-46-2"></a>ok    git: git version 2.52.0.windows.1
-</span><span id="__span-46-3"><a id="__codelineno-46-3" name="__codelineno-46-3" href="#__codelineno-46-3"></a>warn  agents: no coding agent was found
+<div class="highlight"><pre><span></span><code><span id="__span-47-1"><a id="__codelineno-47-1" name="__codelineno-47-1" href="#__codelineno-47-1"></a>ok    node: 24.14.0
+</span><span id="__span-47-2"><a id="__codelineno-47-2" name="__codelineno-47-2" href="#__codelineno-47-2"></a>ok    git: git version 2.52.0.windows.1
+</span><span id="__span-47-3"><a id="__codelineno-47-3" name="__codelineno-47-3" href="#__codelineno-47-3"></a>warn  agents: no coding agent was found
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> no falla ninguna comprobación, <code>1</code> falla alguna, <code>2</code> uso incorrecto.</p>
 <h3 id="sharedgraph-site"><code>sharedgraph site</code><a class="headerlink" href="#sharedgraph-site" title="Permanent link">&para;</a></h3>
 <p>Escribe una <a href="../../guides/static-site/">página web estática</a> de un almacén y sus grafos.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-47-1"><a id="__codelineno-47-1" name="__codelineno-47-1" href="#__codelineno-47-1"></a>sharedgraph site [--out &lt;folder&gt;] [--project &lt;name&gt;]... [--store &lt;url&gt;] [--dry-run]
+<div class="highlight"><pre><span></span><code><span id="__span-48-1"><a id="__codelineno-48-1" name="__codelineno-48-1" href="#__codelineno-48-1"></a>sharedgraph site [--out &lt;folder&gt;] [--project &lt;name&gt;]... [--store &lt;url&gt;] [--dry-run]
 </span></code></pre></div>
 <table>
 <thead>
@@ -5417,24 +5582,24 @@ lo pides. No escribe nada en tu proyecto. Consulta
 </tbody>
 </table>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-48-1"><a id="__codelineno-48-1" name="__codelineno-48-1" href="#__codelineno-48-1"></a><span class="go">sharedgraph site --out ~/graphs-page</span>
+<div class="highlight"><pre><span></span><code><span id="__span-49-1"><a id="__codelineno-49-1" name="__codelineno-49-1" href="#__codelineno-49-1"></a><span class="go">sharedgraph site --out ~/graphs-page</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-49-1"><a id="__codelineno-49-1" name="__codelineno-49-1" href="#__codelineno-49-1"></a>published app d52eb9b774: 12 nodes, 18 edges
-</span><span id="__span-49-2"><a id="__codelineno-49-2" name="__codelineno-49-2" href="#__codelineno-49-2"></a>published core 5caa9d3f3a: 8 nodes, 6 edges
-</span><span id="__span-49-3"><a id="__codelineno-49-3" name="__codelineno-49-3" href="#__codelineno-49-3"></a>published shop 80e1229e01: 12 nodes, 11 edges
-</span><span id="__span-49-4"><a id="__codelineno-49-4" name="__codelineno-49-4" href="#__codelineno-49-4"></a>3 projects: 3 published, 0 without a graph, 0 unreadable
-</span><span id="__span-49-5"><a id="__codelineno-49-5" name="__codelineno-49-5" href="#__codelineno-49-5"></a>Wrote ~/graphs-page
-</span><span id="__span-49-6"><a id="__codelineno-49-6" name="__codelineno-49-6" href="#__codelineno-49-6"></a>Open ~/graphs-page/index.html in a browser
+<div class="highlight"><pre><span></span><code><span id="__span-50-1"><a id="__codelineno-50-1" name="__codelineno-50-1" href="#__codelineno-50-1"></a>published app d52eb9b774: 12 nodes, 18 edges
+</span><span id="__span-50-2"><a id="__codelineno-50-2" name="__codelineno-50-2" href="#__codelineno-50-2"></a>published core 5caa9d3f3a: 8 nodes, 6 edges
+</span><span id="__span-50-3"><a id="__codelineno-50-3" name="__codelineno-50-3" href="#__codelineno-50-3"></a>published shop 80e1229e01: 12 nodes, 11 edges
+</span><span id="__span-50-4"><a id="__codelineno-50-4" name="__codelineno-50-4" href="#__codelineno-50-4"></a>3 projects: 3 published, 0 without a graph, 0 unreadable
+</span><span id="__span-50-5"><a id="__codelineno-50-5" name="__codelineno-50-5" href="#__codelineno-50-5"></a>Wrote ~/graphs-page
+</span><span id="__span-50-6"><a id="__codelineno-50-6" name="__codelineno-50-6" href="#__codelineno-50-6"></a>Open ~/graphs-page/index.html in a browser
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> hecho, <code>1</code> no se puede leer un grafo o el comando ha fallado, <code>2</code> uso incorrecto.</p>
 <h3 id="sharedgraph-mcp"><code>sharedgraph mcp</code><a class="headerlink" href="#sharedgraph-mcp" title="Permanent link">&para;</a></h3>
 <p>Sirve las consultas a los agentes como <a href="../mcp-tools/">servidor MCP</a> por la entrada y la salida estándar. Su salida es el protocolo, así que <code>--json</code> no cambia nada.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-50-1"><a id="__codelineno-50-1" name="__codelineno-50-1" href="#__codelineno-50-1"></a>sharedgraph mcp
+<div class="highlight"><pre><span></span><code><span id="__span-51-1"><a id="__codelineno-51-1" name="__codelineno-51-1" href="#__codelineno-51-1"></a>sharedgraph mcp
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> cuando el cliente cierra la entrada, <code>2</code> uso incorrecto.</p>
 <h3 id="sharedgraph-callers"><code>sharedgraph callers</code><a class="headerlink" href="#sharedgraph-callers" title="Permanent link">&para;</a></h3>
 <p>Lista quién llama a una función, o construye un tipo. Consulta <a href="#names-in-queries">los nombres en las consultas</a>.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-51-1"><a id="__codelineno-51-1" name="__codelineno-51-1" href="#__codelineno-51-1"></a>sharedgraph callers &lt;name[@file]&gt; [--deep] [--tests] [--limit &lt;n&gt;] [--within &lt;folder&gt;]
+<div class="highlight"><pre><span></span><code><span id="__span-52-1"><a id="__codelineno-52-1" name="__codelineno-52-1" href="#__codelineno-52-1"></a>sharedgraph callers &lt;name[@file]&gt; [--deep] [--tests] [--limit &lt;n&gt;] [--within &lt;folder&gt;]
 </span></code></pre></div>
 <table>
 <thead>
@@ -5463,19 +5628,19 @@ lo pides. No escribe nada en tu proyecto. Consulta
 </tbody>
 </table>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-52-1"><a id="__codelineno-52-1" name="__codelineno-52-1" href="#__codelineno-52-1"></a><span class="go">sharedgraph callers parseConfig --deep --tests</span>
+<div class="highlight"><pre><span></span><code><span id="__span-53-1"><a id="__codelineno-53-1" name="__codelineno-53-1" href="#__codelineno-53-1"></a><span class="go">sharedgraph callers parseConfig --deep --tests</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-53-1"><a id="__codelineno-53-1" name="__codelineno-53-1" href="#__codelineno-53-1"></a>callers of parseConfig (graph 728eb864a9, 0 behind)
-</span><span id="__span-53-2"><a id="__codelineno-53-2" name="__codelineno-53-2" href="#__codelineno-53-2"></a>loadConfig src/config.js:6
-</span><span id="__span-53-3"><a id="__codelineno-53-3" name="__codelineno-53-3" href="#__codelineno-53-3"></a>checkParse test/config.test.js:4
-</span><span id="__span-53-4"><a id="__codelineno-53-4" name="__codelineno-53-4" href="#__codelineno-53-4"></a>2 startServer src/server.js:4 via loadConfig
-</span><span id="__span-53-5"><a id="__codelineno-53-5" name="__codelineno-53-5" href="#__codelineno-53-5"></a>3 main src/app.js:4 via startServer
-</span><span id="__span-53-6"><a id="__codelineno-53-6" name="__codelineno-53-6" href="#__codelineno-53-6"></a>= 4 results
+<div class="highlight"><pre><span></span><code><span id="__span-54-1"><a id="__codelineno-54-1" name="__codelineno-54-1" href="#__codelineno-54-1"></a>callers of parseConfig (graph 728eb864a9, 0 behind)
+</span><span id="__span-54-2"><a id="__codelineno-54-2" name="__codelineno-54-2" href="#__codelineno-54-2"></a>loadConfig src/config.js:6
+</span><span id="__span-54-3"><a id="__codelineno-54-3" name="__codelineno-54-3" href="#__codelineno-54-3"></a>checkParse test/config.test.js:4
+</span><span id="__span-54-4"><a id="__codelineno-54-4" name="__codelineno-54-4" href="#__codelineno-54-4"></a>2 startServer src/server.js:4 via loadConfig
+</span><span id="__span-54-5"><a id="__codelineno-54-5" name="__codelineno-54-5" href="#__codelineno-54-5"></a>3 main src/app.js:4 via startServer
+</span><span id="__span-54-6"><a id="__codelineno-54-6" name="__codelineno-54-6" href="#__codelineno-54-6"></a>= 4 results
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> respondido, también si no se encuentra nada o el grafo va por detrás; <code>1</code> ha fallado; <code>2</code> uso incorrecto; <code>3</code> no hay grafo.</p>
 <h3 id="sharedgraph-calls"><code>sharedgraph calls</code><a class="headerlink" href="#sharedgraph-calls" title="Permanent link">&para;</a></h3>
 <p>Lista a qué llama una función.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-54-1"><a id="__codelineno-54-1" name="__codelineno-54-1" href="#__codelineno-54-1"></a>sharedgraph calls &lt;name[@file]&gt; [--deep] [--tests] [--limit &lt;n&gt;] [--within &lt;folder&gt;]
+<div class="highlight"><pre><span></span><code><span id="__span-55-1"><a id="__codelineno-55-1" name="__codelineno-55-1" href="#__codelineno-55-1"></a>sharedgraph calls &lt;name[@file]&gt; [--deep] [--tests] [--limit &lt;n&gt;] [--within &lt;folder&gt;]
 </span></code></pre></div>
 <table>
 <thead>
@@ -5504,19 +5669,19 @@ lo pides. No escribe nada en tu proyecto. Consulta
 </tbody>
 </table>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-55-1"><a id="__codelineno-55-1" name="__codelineno-55-1" href="#__codelineno-55-1"></a><span class="go">sharedgraph calls main@src/app.js --deep</span>
+<div class="highlight"><pre><span></span><code><span id="__span-56-1"><a id="__codelineno-56-1" name="__codelineno-56-1" href="#__codelineno-56-1"></a><span class="go">sharedgraph calls main@src/app.js --deep</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-56-1"><a id="__codelineno-56-1" name="__codelineno-56-1" href="#__codelineno-56-1"></a>calls of main@src/app.js (graph 728eb864a9, 0 behind)
-</span><span id="__span-56-2"><a id="__codelineno-56-2" name="__codelineno-56-2" href="#__codelineno-56-2"></a>startServer src/server.js:3 (called at src/app.js:4)
-</span><span id="__span-56-3"><a id="__codelineno-56-3" name="__codelineno-56-3" href="#__codelineno-56-3"></a>2 loadConfig src/config.js:5 (called at src/server.js:4) via startServer
-</span><span id="__span-56-4"><a id="__codelineno-56-4" name="__codelineno-56-4" href="#__codelineno-56-4"></a>2 listen src/server.js:8 (called at src/server.js:5) via startServer
-</span><span id="__span-56-5"><a id="__codelineno-56-5" name="__codelineno-56-5" href="#__codelineno-56-5"></a>3 parseConfig src/config.js:1 (called at src/config.js:6) via loadConfig
-</span><span id="__span-56-6"><a id="__codelineno-56-6" name="__codelineno-56-6" href="#__codelineno-56-6"></a>= 4 results, tests left out
+<div class="highlight"><pre><span></span><code><span id="__span-57-1"><a id="__codelineno-57-1" name="__codelineno-57-1" href="#__codelineno-57-1"></a>calls of main@src/app.js (graph 728eb864a9, 0 behind)
+</span><span id="__span-57-2"><a id="__codelineno-57-2" name="__codelineno-57-2" href="#__codelineno-57-2"></a>startServer src/server.js:3 (called at src/app.js:4)
+</span><span id="__span-57-3"><a id="__codelineno-57-3" name="__codelineno-57-3" href="#__codelineno-57-3"></a>2 loadConfig src/config.js:5 (called at src/server.js:4) via startServer
+</span><span id="__span-57-4"><a id="__codelineno-57-4" name="__codelineno-57-4" href="#__codelineno-57-4"></a>2 listen src/server.js:8 (called at src/server.js:5) via startServer
+</span><span id="__span-57-5"><a id="__codelineno-57-5" name="__codelineno-57-5" href="#__codelineno-57-5"></a>3 parseConfig src/config.js:1 (called at src/config.js:6) via loadConfig
+</span><span id="__span-57-6"><a id="__codelineno-57-6" name="__codelineno-57-6" href="#__codelineno-57-6"></a>= 4 results, tests left out
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> respondido, también si no se encuentra nada o el grafo va por detrás; <code>1</code> ha fallado; <code>2</code> uso incorrecto; <code>3</code> no hay grafo.</p>
 <h3 id="sharedgraph-path"><code>sharedgraph path</code><a class="headerlink" href="#sharedgraph-path" title="Permanent link">&para;</a></h3>
 <p>Muestra la cadena de llamadas más corta de una función a otra.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-57-1"><a id="__codelineno-57-1" name="__codelineno-57-1" href="#__codelineno-57-1"></a>sharedgraph path &lt;from&gt; &lt;to&gt; [--within &lt;folder&gt;]
+<div class="highlight"><pre><span></span><code><span id="__span-58-1"><a id="__codelineno-58-1" name="__codelineno-58-1" href="#__codelineno-58-1"></a>sharedgraph path &lt;from&gt; &lt;to&gt; [--within &lt;folder&gt;]
 </span></code></pre></div>
 <table>
 <thead>
@@ -5533,18 +5698,18 @@ lo pides. No escribe nada en tu proyecto. Consulta
 </tbody>
 </table>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-58-1"><a id="__codelineno-58-1" name="__codelineno-58-1" href="#__codelineno-58-1"></a><span class="go">sharedgraph path main parseConfig</span>
+<div class="highlight"><pre><span></span><code><span id="__span-59-1"><a id="__codelineno-59-1" name="__codelineno-59-1" href="#__codelineno-59-1"></a><span class="go">sharedgraph path main parseConfig</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-59-1"><a id="__codelineno-59-1" name="__codelineno-59-1" href="#__codelineno-59-1"></a>path from main to parseConfig (graph 728eb864a9, 0 behind)
-</span><span id="__span-59-2"><a id="__codelineno-59-2" name="__codelineno-59-2" href="#__codelineno-59-2"></a>main src/app.js:3
-</span><span id="__span-59-3"><a id="__codelineno-59-3" name="__codelineno-59-3" href="#__codelineno-59-3"></a>-&gt; startServer src/server.js:3 (called at src/app.js:4)
-</span><span id="__span-59-4"><a id="__codelineno-59-4" name="__codelineno-59-4" href="#__codelineno-59-4"></a>-&gt; loadConfig src/config.js:5 (called at src/server.js:4)
-</span><span id="__span-59-5"><a id="__codelineno-59-5" name="__codelineno-59-5" href="#__codelineno-59-5"></a>-&gt; parseConfig src/config.js:1 (called at src/config.js:6)
+<div class="highlight"><pre><span></span><code><span id="__span-60-1"><a id="__codelineno-60-1" name="__codelineno-60-1" href="#__codelineno-60-1"></a>path from main to parseConfig (graph 728eb864a9, 0 behind)
+</span><span id="__span-60-2"><a id="__codelineno-60-2" name="__codelineno-60-2" href="#__codelineno-60-2"></a>main src/app.js:3
+</span><span id="__span-60-3"><a id="__codelineno-60-3" name="__codelineno-60-3" href="#__codelineno-60-3"></a>-&gt; startServer src/server.js:3 (called at src/app.js:4)
+</span><span id="__span-60-4"><a id="__codelineno-60-4" name="__codelineno-60-4" href="#__codelineno-60-4"></a>-&gt; loadConfig src/config.js:5 (called at src/server.js:4)
+</span><span id="__span-60-5"><a id="__codelineno-60-5" name="__codelineno-60-5" href="#__codelineno-60-5"></a>-&gt; parseConfig src/config.js:1 (called at src/config.js:6)
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> respondido, también si no se encuentra nada o el grafo va por detrás; <code>1</code> ha fallado; <code>2</code> uso incorrecto; <code>3</code> no hay grafo.</p>
 <h3 id="sharedgraph-impact"><code>sharedgraph impact</code><a class="headerlink" href="#sharedgraph-impact" title="Permanent link">&para;</a></h3>
 <p>Muestra a quién afecta cambiar una función o un tipo. Consulta <a href="../../guides/groups-and-impact/">Grupos e impacto</a>.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-60-1"><a id="__codelineno-60-1" name="__codelineno-60-1" href="#__codelineno-60-1"></a>sharedgraph impact &lt;name[@file]&gt; [--group &lt;name&gt;] [--depth &lt;n&gt;] [--limit &lt;n&gt;] [--within &lt;folder&gt;]
+<div class="highlight"><pre><span></span><code><span id="__span-61-1"><a id="__codelineno-61-1" name="__codelineno-61-1" href="#__codelineno-61-1"></a>sharedgraph impact &lt;name[@file]&gt; [--group &lt;name&gt;] [--depth &lt;n&gt;] [--limit &lt;n&gt;] [--within &lt;folder&gt;]
 </span></code></pre></div>
 <table>
 <thead>
@@ -5573,20 +5738,20 @@ lo pides. No escribe nada en tu proyecto. Consulta
 </tbody>
 </table>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-61-1"><a id="__codelineno-61-1" name="__codelineno-61-1" href="#__codelineno-61-1"></a><span class="go">sharedgraph impact parseConfig</span>
+<div class="highlight"><pre><span></span><code><span id="__span-62-1"><a id="__codelineno-62-1" name="__codelineno-62-1" href="#__codelineno-62-1"></a><span class="go">sharedgraph impact parseConfig</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-62-1"><a id="__codelineno-62-1" name="__codelineno-62-1" href="#__codelineno-62-1"></a>impact of parseConfig (graph 728eb864a9, 0 behind)
-</span><span id="__span-62-2"><a id="__codelineno-62-2" name="__codelineno-62-2" href="#__codelineno-62-2"></a>1 loadConfig src/config.js:6
-</span><span id="__span-62-3"><a id="__codelineno-62-3" name="__codelineno-62-3" href="#__codelineno-62-3"></a>2 startServer src/server.js:4 via loadConfig
-</span><span id="__span-62-4"><a id="__codelineno-62-4" name="__codelineno-62-4" href="#__codelineno-62-4"></a>3 main src/app.js:4 via startServer
-</span><span id="__span-62-5"><a id="__codelineno-62-5" name="__codelineno-62-5" href="#__codelineno-62-5"></a>tests:
-</span><span id="__span-62-6"><a id="__codelineno-62-6" name="__codelineno-62-6" href="#__codelineno-62-6"></a>1 checkParse test/config.test.js:4
-</span><span id="__span-62-7"><a id="__codelineno-62-7" name="__codelineno-62-7" href="#__codelineno-62-7"></a>= 3 callers within 5 steps, 1 in tests
+<div class="highlight"><pre><span></span><code><span id="__span-63-1"><a id="__codelineno-63-1" name="__codelineno-63-1" href="#__codelineno-63-1"></a>impact of parseConfig (graph 728eb864a9, 0 behind)
+</span><span id="__span-63-2"><a id="__codelineno-63-2" name="__codelineno-63-2" href="#__codelineno-63-2"></a>1 loadConfig src/config.js:6
+</span><span id="__span-63-3"><a id="__codelineno-63-3" name="__codelineno-63-3" href="#__codelineno-63-3"></a>2 startServer src/server.js:4 via loadConfig
+</span><span id="__span-63-4"><a id="__codelineno-63-4" name="__codelineno-63-4" href="#__codelineno-63-4"></a>3 main src/app.js:4 via startServer
+</span><span id="__span-63-5"><a id="__codelineno-63-5" name="__codelineno-63-5" href="#__codelineno-63-5"></a>tests:
+</span><span id="__span-63-6"><a id="__codelineno-63-6" name="__codelineno-63-6" href="#__codelineno-63-6"></a>1 checkParse test/config.test.js:4
+</span><span id="__span-63-7"><a id="__codelineno-63-7" name="__codelineno-63-7" href="#__codelineno-63-7"></a>= 3 callers within 5 steps, 1 in tests
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> respondido, también si no se encuentra nada o el grafo va por detrás; <code>1</code> ha fallado; <code>2</code> uso incorrecto; <code>3</code> no hay grafo.</p>
 <h3 id="sharedgraph-stats"><code>sharedgraph stats</code><a class="headerlink" href="#sharedgraph-stats" title="Permanent link">&para;</a></h3>
 <p>Muestra las <a href="../configuration/#local-counts">preguntas hechas</a> en este equipo. Los contadores no salen de él.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-63-1"><a id="__codelineno-63-1" name="__codelineno-63-1" href="#__codelineno-63-1"></a>sharedgraph stats [--reset] [--dry-run]
+<div class="highlight"><pre><span></span><code><span id="__span-64-1"><a id="__codelineno-64-1" name="__codelineno-64-1" href="#__codelineno-64-1"></a>sharedgraph stats [--reset] [--dry-run]
 </span></code></pre></div>
 <table>
 <thead>
@@ -5607,18 +5772,18 @@ lo pides. No escribe nada en tu proyecto. Consulta
 </tbody>
 </table>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-64-1"><a id="__codelineno-64-1" name="__codelineno-64-1" href="#__codelineno-64-1"></a><span class="go">sharedgraph stats</span>
+<div class="highlight"><pre><span></span><code><span id="__span-65-1"><a id="__codelineno-65-1" name="__codelineno-65-1" href="#__codelineno-65-1"></a><span class="go">sharedgraph stats</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-65-1"><a id="__codelineno-65-1" name="__codelineno-65-1" href="#__codelineno-65-1"></a>10 questions (callers 6, calls 1, path 1, impact 2) since 2026-12-28T09:08:29.409Z
-</span><span id="__span-65-2"><a id="__codelineno-65-2" name="__codelineno-65-2" href="#__codelineno-65-2"></a>github.com/acme/app: 8 questions (callers 5, calls 1, path 1, impact 1); graph 728eb864a9, 10 nodes, 17 edges, 2264 bytes, built 0 days ago
-</span><span id="__span-65-3"><a id="__codelineno-65-3" name="__codelineno-65-3" href="#__codelineno-65-3"></a>github.com/acme/core: 2 questions (callers 1, impact 1); graph 5caa9d3f3a, 8 nodes, 6 edges, 1762 bytes, built 0 days ago
-</span><span id="__span-65-4"><a id="__codelineno-65-4" name="__codelineno-65-4" href="#__codelineno-65-4"></a>github.com/acme/shop: 0 questions; graph 80e1229e01, 12 nodes, 11 edges, 2056 bytes, built 0 days ago
-</span><span id="__span-65-5"><a id="__codelineno-65-5" name="__codelineno-65-5" href="#__codelineno-65-5"></a>Kept in ~/.sharedgraph/stats.json
+<div class="highlight"><pre><span></span><code><span id="__span-66-1"><a id="__codelineno-66-1" name="__codelineno-66-1" href="#__codelineno-66-1"></a>10 questions (callers 6, calls 1, path 1, impact 2) since 2026-12-28T09:08:29.409Z
+</span><span id="__span-66-2"><a id="__codelineno-66-2" name="__codelineno-66-2" href="#__codelineno-66-2"></a>github.com/acme/app: 8 questions (callers 5, calls 1, path 1, impact 1); graph 728eb864a9, 10 nodes, 17 edges, 2264 bytes, built 0 days ago
+</span><span id="__span-66-3"><a id="__codelineno-66-3" name="__codelineno-66-3" href="#__codelineno-66-3"></a>github.com/acme/core: 2 questions (callers 1, impact 1); graph 5caa9d3f3a, 8 nodes, 6 edges, 1762 bytes, built 0 days ago
+</span><span id="__span-66-4"><a id="__codelineno-66-4" name="__codelineno-66-4" href="#__codelineno-66-4"></a>github.com/acme/shop: 0 questions; graph 80e1229e01, 12 nodes, 11 edges, 2056 bytes, built 0 days ago
+</span><span id="__span-66-5"><a id="__codelineno-66-5" name="__codelineno-66-5" href="#__codelineno-66-5"></a>Kept in ~/.sharedgraph/stats.json
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> hecho, <code>1</code> ha fallado, <code>2</code> uso incorrecto.</p>
 <h3 id="sharedgraph-measure"><code>sharedgraph measure</code><a class="headerlink" href="#sharedgraph-measure" title="Permanent link">&para;</a></h3>
 <p>Hace a Claude Code las mismas preguntas con y sin el grafo y compara. Necesita el comando <code>claude</code>, lee un <a href="../configuration/#question-file">fichero de preguntas</a>, muestra el número de ejecuciones y el límite de gasto, y pregunta antes de ejecutar.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-66-1"><a id="__codelineno-66-1" name="__codelineno-66-1" href="#__codelineno-66-1"></a>sharedgraph measure &lt;questions.yml&gt; --out &lt;folder&gt; --model &lt;model&gt; --max-usd &lt;amount&gt; [--repeat &lt;n&gt;] [--mode &lt;mode&gt;]... [--held-out only|exclude] [--yes] [--dry-run]
+<div class="highlight"><pre><span></span><code><span id="__span-67-1"><a id="__codelineno-67-1" name="__codelineno-67-1" href="#__codelineno-67-1"></a>sharedgraph measure &lt;questions.yml&gt; --out &lt;folder&gt; --model &lt;model&gt; --max-usd &lt;amount&gt; [--repeat &lt;n&gt;] [--mode &lt;mode&gt;]... [--held-out only|exclude] [--yes] [--dry-run]
 </span></code></pre></div>
 <table>
 <thead>
@@ -5663,36 +5828,36 @@ lo pides. No escribe nada en tu proyecto. Consulta
 </tbody>
 </table>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-67-1"><a id="__codelineno-67-1" name="__codelineno-67-1" href="#__codelineno-67-1"></a><span class="go">sharedgraph measure questions.yml --out out --model haiku --max-usd 1 --dry-run</span>
+<div class="highlight"><pre><span></span><code><span id="__span-68-1"><a id="__codelineno-68-1" name="__codelineno-68-1" href="#__codelineno-68-1"></a><span class="go">sharedgraph measure questions.yml --out out --model haiku --max-usd 1 --dry-run</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-68-1"><a id="__codelineno-68-1" name="__codelineno-68-1" href="#__codelineno-68-1"></a>{
-</span><span id="__span-68-2"><a id="__codelineno-68-2" name="__codelineno-68-2" href="#__codelineno-68-2"></a>  &quot;runs&quot;: 3,
-</span><span id="__span-68-3"><a id="__codelineno-68-3" name="__codelineno-68-3" href="#__codelineno-68-3"></a>  &quot;questions&quot;: 1,
-</span><span id="__span-68-4"><a id="__codelineno-68-4" name="__codelineno-68-4" href="#__codelineno-68-4"></a>  &quot;modes&quot;: [
-</span><span id="__span-68-5"><a id="__codelineno-68-5" name="__codelineno-68-5" href="#__codelineno-68-5"></a>    &quot;none&quot;,
-</span><span id="__span-68-6"><a id="__codelineno-68-6" name="__codelineno-68-6" href="#__codelineno-68-6"></a>    &quot;engine&quot;,
-</span><span id="__span-68-7"><a id="__codelineno-68-7" name="__codelineno-68-7" href="#__codelineno-68-7"></a>    &quot;sharedgraph&quot;
-</span><span id="__span-68-8"><a id="__codelineno-68-8" name="__codelineno-68-8" href="#__codelineno-68-8"></a>  ],
-</span><span id="__span-68-9"><a id="__codelineno-68-9" name="__codelineno-68-9" href="#__codelineno-68-9"></a>  &quot;repeat&quot;: 1,
-</span><span id="__span-68-10"><a id="__codelineno-68-10" name="__codelineno-68-10" href="#__codelineno-68-10"></a>  &quot;model&quot;: &quot;haiku&quot;,
-</span><span id="__span-68-11"><a id="__codelineno-68-11" name="__codelineno-68-11" href="#__codelineno-68-11"></a>  &quot;maxUsd&quot;: 1,
-</span><span id="__span-68-12"><a id="__codelineno-68-12" name="__codelineno-68-12" href="#__codelineno-68-12"></a>  &quot;maxUsdPerRun&quot;: 0.3333
-</span><span id="__span-68-13"><a id="__codelineno-68-13" name="__codelineno-68-13" href="#__codelineno-68-13"></a>}
-</span><span id="__span-68-14"><a id="__codelineno-68-14" name="__codelineno-68-14" href="#__codelineno-68-14"></a>Dry run: nothing was run.
+<div class="highlight"><pre><span></span><code><span id="__span-69-1"><a id="__codelineno-69-1" name="__codelineno-69-1" href="#__codelineno-69-1"></a>{
+</span><span id="__span-69-2"><a id="__codelineno-69-2" name="__codelineno-69-2" href="#__codelineno-69-2"></a>  &quot;runs&quot;: 3,
+</span><span id="__span-69-3"><a id="__codelineno-69-3" name="__codelineno-69-3" href="#__codelineno-69-3"></a>  &quot;questions&quot;: 1,
+</span><span id="__span-69-4"><a id="__codelineno-69-4" name="__codelineno-69-4" href="#__codelineno-69-4"></a>  &quot;modes&quot;: [
+</span><span id="__span-69-5"><a id="__codelineno-69-5" name="__codelineno-69-5" href="#__codelineno-69-5"></a>    &quot;none&quot;,
+</span><span id="__span-69-6"><a id="__codelineno-69-6" name="__codelineno-69-6" href="#__codelineno-69-6"></a>    &quot;engine&quot;,
+</span><span id="__span-69-7"><a id="__codelineno-69-7" name="__codelineno-69-7" href="#__codelineno-69-7"></a>    &quot;sharedgraph&quot;
+</span><span id="__span-69-8"><a id="__codelineno-69-8" name="__codelineno-69-8" href="#__codelineno-69-8"></a>  ],
+</span><span id="__span-69-9"><a id="__codelineno-69-9" name="__codelineno-69-9" href="#__codelineno-69-9"></a>  &quot;repeat&quot;: 1,
+</span><span id="__span-69-10"><a id="__codelineno-69-10" name="__codelineno-69-10" href="#__codelineno-69-10"></a>  &quot;model&quot;: &quot;haiku&quot;,
+</span><span id="__span-69-11"><a id="__codelineno-69-11" name="__codelineno-69-11" href="#__codelineno-69-11"></a>  &quot;maxUsd&quot;: 1,
+</span><span id="__span-69-12"><a id="__codelineno-69-12" name="__codelineno-69-12" href="#__codelineno-69-12"></a>  &quot;maxUsdPerRun&quot;: 0.3333
+</span><span id="__span-69-13"><a id="__codelineno-69-13" name="__codelineno-69-13" href="#__codelineno-69-13"></a>}
+</span><span id="__span-69-14"><a id="__codelineno-69-14" name="__codelineno-69-14" href="#__codelineno-69-14"></a>Dry run: nothing was run.
 </span></code></pre></div>
 <p>Códigos de salida: <code>0</code> hecho, <code>1</code> ha fallado, <code>2</code> uso incorrecto.</p>
 <h3 id="sharedgraph-hook-session-start"><code>sharedgraph hook session-start</code><a class="headerlink" href="#sharedgraph-hook-session-start" title="Permanent link">&para;</a></h3>
 <p>Imprime lo que se le dice a un agente al empezar una sesión. Lo ejecuta el <a href="../../guides/claude-code/">plugin de Claude Code</a>.</p>
-<div class="highlight"><pre><span></span><code><span id="__span-69-1"><a id="__codelineno-69-1" name="__codelineno-69-1" href="#__codelineno-69-1"></a>sharedgraph hook session-start
+<div class="highlight"><pre><span></span><code><span id="__span-70-1"><a id="__codelineno-70-1" name="__codelineno-70-1" href="#__codelineno-70-1"></a>sharedgraph hook session-start
 </span></code></pre></div>
 <p>Ejemplo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-70-1"><a id="__codelineno-70-1" name="__codelineno-70-1" href="#__codelineno-70-1"></a><span class="go">sharedgraph hook session-start</span>
+<div class="highlight"><pre><span></span><code><span id="__span-71-1"><a id="__codelineno-71-1" name="__codelineno-71-1" href="#__codelineno-71-1"></a><span class="go">sharedgraph hook session-start</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-71-1"><a id="__codelineno-71-1" name="__codelineno-71-1" href="#__codelineno-71-1"></a>Sharedgraph has a code graph of this project (commit d52eb9b774, built less than an hour ago).
-</span><span id="__span-71-2"><a id="__codelineno-71-2" name="__codelineno-71-2" href="#__codelineno-71-2"></a>Who calls a function: sharedgraph callers &lt;name[@file]&gt; [--deep]
-</span><span id="__span-71-3"><a id="__codelineno-71-3" name="__codelineno-71-3" href="#__codelineno-71-3"></a>What a function calls: sharedgraph calls &lt;name[@file]&gt; [--deep]
-</span><span id="__span-71-4"><a id="__codelineno-71-4" name="__codelineno-71-4" href="#__codelineno-71-4"></a>How one function reaches another: sharedgraph path &lt;from&gt; &lt;to&gt;
-</span><span id="__span-71-5"><a id="__codelineno-71-5" name="__codelineno-71-5" href="#__codelineno-71-5"></a>For anything else, search the files.
+<div class="highlight"><pre><span></span><code><span id="__span-72-1"><a id="__codelineno-72-1" name="__codelineno-72-1" href="#__codelineno-72-1"></a>Sharedgraph has a code graph of this project (commit d52eb9b774, built less than an hour ago).
+</span><span id="__span-72-2"><a id="__codelineno-72-2" name="__codelineno-72-2" href="#__codelineno-72-2"></a>Who calls a function: sharedgraph callers &lt;name[@file]&gt; [--deep]
+</span><span id="__span-72-3"><a id="__codelineno-72-3" name="__codelineno-72-3" href="#__codelineno-72-3"></a>What a function calls: sharedgraph calls &lt;name[@file]&gt; [--deep]
+</span><span id="__span-72-4"><a id="__codelineno-72-4" name="__codelineno-72-4" href="#__codelineno-72-4"></a>How one function reaches another: sharedgraph path &lt;from&gt; &lt;to&gt;
+</span><span id="__span-72-5"><a id="__codelineno-72-5" name="__codelineno-72-5" href="#__codelineno-72-5"></a>For anything else, search the files.
 </span></code></pre></div>
 <p>Códigos de salida: Siempre <code>0</code>.</p>
 

@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Repositorio de grafos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ramas protegidas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pasar un almacén a una sola rama
   
 
     
@@ -3274,6 +3338,8 @@
       
         
       
+        
+      
     
     
     
@@ -3792,6 +3858,36 @@
     
   
     ADR-016: A recorded public contract
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Todos los grafos en una rama
   
 
     
@@ -4370,7 +4466,7 @@
 <tbody>
 <tr>
 <td>LIM-01</td>
-<td>Un almacén guarda solo el último grafo de cada proyecto</td>
+<td>Un almacén guarda solo el último grafo de cada proyecto y rama</td>
 <td>Uno anterior hay que construirlo otra vez. Consulta <a href="../../decisions/adr-004-one-commit-without-history-per-graph/">ADR-004</a></td>
 </tr>
 <tr>
@@ -4422,6 +4518,11 @@
 <td>LIM-11</td>
 <td>Las vulnerabilidades de Git y de los motores quedan fuera del alcance</td>
 <td>Mantenlos al día</td>
+</tr>
+<tr>
+<td>LIM-12</td>
+<td>Un almacén con carpetas admite 5000 proyectos y 20 000 grafos, y un proyecto 100 ramas con grafo</td>
+<td>Usa varios almacenes, o elige menos ramas</td>
 </tr>
 </tbody>
 </table>

@@ -16,6 +16,7 @@ package "Computer of the user                                                   
 }
 package "Git server" {
   database "Store" as Store
+  component "API of\nthe host" as Api
 }
 
 Agent --> Hook : session\nstarts
@@ -27,4 +28,5 @@ CLI --> Project : Git,\nread only
 CLI --> Home : reads and\nwrites
 CLI --> Engine : folder of sources,\nonly to build
 CLI -right-> Store : git fetch\nand push
+CLI --> Api : protected\nbranches
 @enduml

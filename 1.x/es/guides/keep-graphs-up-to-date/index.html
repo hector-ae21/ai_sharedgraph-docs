@@ -667,6 +667,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1094,6 +1098,66 @@
     
   
     Repositorio de grafos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ramas protegidas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pasar un almacén a una sola rama
   
 
     
@@ -3364,6 +3428,8 @@
       
         
       
+        
+      
     
     
     
@@ -3895,6 +3961,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Todos los grafos en una rama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4350,6 +4446,8 @@ retrocede.</p>
 <p><code>--project</code> elige proyectos y puede repetirse. <code>--store &lt;url&gt;</code> indica otro almacén;
 <code>sharedgraph sync &lt;url&gt;</code> hace lo mismo, y las tareas programadas usan esa forma. Un proyecto
 cuyo modelo es <code>gemini</code> o <code>claude</code> solo se construye con <code>sync --yes</code>.</p>
+<p>En un almacén que guarda <a href="../protected-branches/">más ramas</a>, <code>sync</code> hace lo mismo con cada rama
+elegida, y quita el grafo de una rama que ya no existe o que ha dejado de estar elegida.</p>
 <h2 id="publish-again-when-the-branch-did-not-move">Publica de nuevo sin que la rama se haya movido<a class="headerlink" href="#publish-again-when-the-branch-did-not-move" title="Permanent link">&para;</a></h2>
 <p>Una versión nueva del motor, otro modelo o una exclusión nueva se aplican cuando la rama se
 mueve. Para publicarlo ya:</p>
@@ -4376,7 +4474,7 @@ ejecuta <code>sync</code>:</p>
 </span></code></pre></div>
 <div class="highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>Already a store: using it for the projects of github.com/acme
 </span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>Wrote .github/workflows/sharedgraph.yml
-</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>For private repositories, set SHAREDGRAPH_READ_TOKEN to a token that can only read them (repository secret)
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>For private repositories, set SHAREDGRAPH_READ_TOKEN to a token that can only read them (fine-grained: Contents read) (repository secret)
 </span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a>To sign the graphs, set the repository secret SHAREDGRAPH_SIGNING_KEY to an SSH private key without passphrase
 </span></code></pre></div>
 <table>

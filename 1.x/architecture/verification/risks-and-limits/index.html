@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Store repository
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protected branches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Move a store to one branch
   
 
     
@@ -3274,6 +3338,8 @@
       
         
       
+        
+      
     
     
     
@@ -3792,6 +3858,36 @@
     
   
     ADR-016: A recorded public contract
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Every graph in one branch
   
 
     
@@ -4370,7 +4466,7 @@
 <tbody>
 <tr>
 <td>LIM-01</td>
-<td>A store keeps only the latest graph of each project</td>
+<td>A store keeps only the latest graph of each project and branch</td>
 <td>An earlier one has to be built again. See <a href="../../decisions/adr-004-one-commit-without-history-per-graph/">ADR-004</a></td>
 </tr>
 <tr>
@@ -4422,6 +4518,11 @@
 <td>LIM-11</td>
 <td>Vulnerabilities of Git and of the engines are out of scope</td>
 <td>Keep them up to date</td>
+</tr>
+<tr>
+<td>LIM-12</td>
+<td>A store with folders holds 5000 projects and 20,000 graphs, and a project 100 branches with a graph</td>
+<td>Use several stores, or select fewer branches</td>
 </tr>
 </tbody>
 </table>

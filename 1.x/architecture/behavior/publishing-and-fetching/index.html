@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Store repository
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protected branches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Move a store to one branch
   
 
     
@@ -3388,6 +3452,8 @@
       
         
       
+        
+      
     
     
     
@@ -3919,6 +3985,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Every graph in one branch
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4379,12 +4475,14 @@
 <td>A new commit on top. Never forced</td>
 </tr>
 <tr>
-<td><code>graph/&lt;name&gt;</code></td>
-<td>One commit without parent, with the files of the bundle</td>
-<td>Replacing the commit</td>
+<td><code>graphs</code></td>
+<td>One commit without parent, with a folder for each project and branch</td>
+<td>Replacing the commit, one folder at a time</td>
 </tr>
 </tbody>
 </table>
+<p>A store without <code>layout</code> has, instead of <code>graphs</code>, a branch <code>graph/&lt;name&gt;</code> for each graph, which
+is replaced as a whole.</p>
 <p>Sharedgraph writes with a bare repository in the home folder. It never makes a working
 tree of the store. The <a href="../../../guides/store-repository/">store repository</a> guide
 describes the files.</p>
@@ -4493,15 +4591,15 @@ wins.</p>
 </span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>participant &quot;Store&quot; as Store
 </span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>participant &quot;Computer B\nnewer commit&quot; as B
 </span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>
-</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>A -&gt; Store : read graph/app
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>A -&gt; Store : read the graph of app
 </span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>Store --&gt; A : revision 1
-</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>B -&gt; Store : read graph/app
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>B -&gt; Store : read the graph of app
 </span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>Store --&gt; B : revision 1
 </span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>B -&gt; Store : push, if still at revision 1
 </span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>Store --&gt; B : taken, now revision 2
 </span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>A -&gt; Store : push, if still at revision 1
 </span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>Store --&gt; A : refused
-</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>A -&gt; Store : read graph/app again
+</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>A -&gt; Store : read the graph of app again
 </span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>Store --&gt; A : revision 2, of a newer commit
 </span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>A -&gt; A : leave it, and say that\nthe store has a newer graph
 </span><span id="__span-1-21"><a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a>@enduml
@@ -4512,10 +4610,14 @@ wins.</p>
 </div>
 </div>
 <p>The push names the revision that was read. Git refuses it when the branch has moved, and
-Sharedgraph reads and compares again, at most four times. After that it fails with
-<code>store.conflict</code>.</p>
+Sharedgraph reads and compares again. In the branch <code>graphs</code>, a push refused because another
+graph was published is tried again, waiting longer each time, while the folder of this graph is
+as expected. A graph that keeps changing fails with <code>store.conflict</code>. A push that the server
+could not take is tried again the same way.</p>
 <h2 id="the-readme-of-a-store">The README of a store<a class="headerlink" href="#the-readme-of-a-store" title="Permanent link">&para;</a></h2>
-<p>After a graph is published, the table in the README is updated on <code>main</code>. That push is
+<p>In a store without <code>layout</code>, after a graph is published the table in the README is updated on
+<code>main</code>, once for each run of <code>sync</code>. In a store with folders the README lists the projects and
+changes only with <code>sharedgraph.yml</code>. The rest of this section is about the first case. That push is
 not forced. When someone else was faster, it is made again on top of the new commit, at
 most five times. A failure is a warning, because the graph is already there.</p>
 <h2 id="what-is-checked-on-the-way-in">What is checked on the way in<a class="headerlink" href="#what-is-checked-on-the-way-in" title="Permanent link">&para;</a></h2>

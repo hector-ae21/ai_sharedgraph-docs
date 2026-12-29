@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Store repository
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protected branches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Move a store to one branch
   
 
     
@@ -3364,6 +3428,8 @@
       
         
       
+        
+      
     
     
     
@@ -3895,6 +3961,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Every graph in one branch
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4382,7 +4478,7 @@ earlier version, see <a href="../../guides/update-from-0x/">Update from 0.x</a>.
 </tr>
 <tr>
 <td>Files</td>
-<td><code>sharedgraph.yml</code>, <code>config.yml</code>, <code>meta.json</code>, <code>graph.json.gz</code>, the <code>build.json</code> of a measurement, the names of the files of a graph, the <code>graph/&lt;project&gt;</code> branches of a store and the JSON schemas</td>
+<td><code>sharedgraph.yml</code>, <code>config.yml</code>, <code>meta.json</code>, <code>graph.json.gz</code>, the <code>build.json</code> of a measurement, the names of the files of a graph, the branches of a store that hold graphs, the names of their folders and the JSON schemas</td>
 </tr>
 <tr>
 <td>Library</td>
@@ -4423,6 +4519,9 @@ These numbers only change in a major version. A minor version may add an optiona
 <code>sharedgraph.yml</code> and <code>config.yml</code> refuse keys they do not know, so a file that uses a new key
 needs that minor version on every computer that reads it; the changelog says so when it happens.
 Every 1.x version reads what 0.1.0 and later wrote.</p>
+<p>The keys <code>layout</code>, <code>owner</code>, <code>branches</code> and <code>maxBranches</code> of <code>sharedgraph.yml</code> are new in 1.1.0.
+1.0.x refuses a file that has them, so update every computer before you
+<a href="../../guides/move-to-one-branch/">move a store</a> or use a store that 1.1.0 created.</p>
 
 
 

@@ -665,6 +665,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1000,6 +1004,66 @@
     
   
     Repositorio de grafos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../guides/protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ramas protegidas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../guides/move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pasar un almacén a una sola rama
   
 
     
@@ -3412,6 +3476,8 @@
       
         
       
+        
+      
     
     
     
@@ -3930,6 +3996,36 @@
     
   
     ADR-016: A recorded public contract
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Todos los grafos en una rama
   
 
     
@@ -4483,8 +4579,8 @@
 </span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>
 </span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>  Checking --&gt; Scanning
 </span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>  note on link
-</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>  &lt;b&gt;Sharedgraph&lt;/b&gt; compares the branch of the graph with the
-</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>  branch the store lists
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>  &lt;b&gt;Sharedgraph&lt;/b&gt; checks that the store lists or
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>  selects the branch of the graph
 </span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>  end note
 </span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>
 </span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>  Scanning --&gt; Signing
@@ -4548,7 +4644,7 @@
 <tr>
 <td>2</td>
 <td>Sharedgraph</td>
-<td>Compara la rama del grafo con la rama listada</td>
+<td>Comprueba que el almacén lista o elige la rama del grafo</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4568,12 +4664,12 @@
 <tr>
 <td>6</td>
 <td>Almacén</td>
-<td>Acepta el commit nuevo solo si la rama sigue en la revisión que se leyó</td>
+<td>Acepta el commit nuevo solo si el grafo sigue en la revisión que se leyó</td>
 </tr>
 </tbody>
 </table>
 <h2 id="what-force-changes">Lo que cambia <code>--force</code><a class="headerlink" href="#what-force-changes" title="Permanent link">&para;</a></h2>
-<p><code>--force</code> publica un grafo de otra rama, y encima de uno más nuevo. No se salta el
+<p><code>--force</code> publica un grafo de una rama no elegida, y encima de uno más nuevo. No se salta el
 escaneo de secretos, no sustituye un grafo de un formato más nuevo y no se salta la
 firma que exige un almacén.</p>
 <h2 id="internal-states">Estados internos<a class="headerlink" href="#internal-states" title="Permanent link">&para;</a></h2>
@@ -4589,7 +4685,7 @@ firma que exige un almacén.</p>
 <tr>
 <td><code>Checking</code></td>
 <td>Se conoce la última construcción</td>
-<td>Rechazar un grafo de otra rama</td>
+<td>Rechazar un grafo de una rama no elegida</td>
 </tr>
 <tr>
 <td><code>Scanning</code></td>
@@ -4649,6 +4745,7 @@ firma que exige un almacén.</p>
 <li><a href="../../../behavior/publishing-and-fetching/">Publicar y descargar</a>,
   <a href="../../../behavior/the-secret-scan/">el escaneo de secretos</a></li>
 <li><a href="../../../decisions/adr-004-one-commit-without-history-per-graph/">ADR-004</a>,
+  <a href="../../../decisions/adr-017-every-graph-in-one-branch/">ADR-017</a>,
   <a href="../../../decisions/adr-008-scan-before-publishing/">ADR-008</a></li>
 <li>Código:
   <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/cli/commands/publish.ts"><code>src/cli/commands/publish.ts</code></a>,

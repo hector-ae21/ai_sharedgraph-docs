@@ -667,6 +667,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1023,6 +1027,66 @@
   
   
     <li class="md-nav__item">
+      <a href="../protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Protected branches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Move a store to one branch
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../which-graph-is-used/" class="md-nav__link">
         
   
@@ -1149,6 +1213,17 @@
     <span class="md-ellipsis">
       
         Take a project off the store
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#delete-the-graph-of-one-branch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Delete the graph of one branch
       
     </span>
   </a>
@@ -3342,6 +3417,8 @@
       
         
       
+        
+      
     
     
     
@@ -3873,6 +3950,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Every graph in one branch
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4239,6 +4346,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#delete-the-graph-of-one-branch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Delete the graph of one branch
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#remove-copies-and-settings-from-this-computer" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4281,12 +4399,13 @@
 <div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="go">sharedgraph remove shop --dry-run</span>
 </span></code></pre></div>
 <div class="highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Would remove shop from the list
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>Would delete the graph of shop
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>Would delete the graph of shop (main)
 </span></code></pre></div>
 </li>
 <li>
 <p>Run <code>sharedgraph remove shop</code>. The project leaves the list and its groups, a group left empty
-   is dropped, and the branch <code>graph/shop</code> is deleted.</p>
+   is dropped, and its graphs are deleted: the folder of each branch in <code>graphs</code>, or the branch
+   <code>graph/shop</code> in a store without <code>layout</code>.</p>
 </li>
 </ol>
 <p><code>--keep-graph</code> takes the project off the list and leaves the published graph in the store:</p>
@@ -4295,6 +4414,9 @@
 <div class="highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>Would remove shop from the list
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>The graph of shop stays in the store
 </span></code></pre></div>
+<h2 id="delete-the-graph-of-one-branch">Delete the graph of one branch<a class="headerlink" href="#delete-the-graph-of-one-branch" title="Permanent link">&para;</a></h2>
+<p><code>remove &lt;project&gt; --branch &lt;name&gt;</code> deletes that graph and keeps the project listed. The next
+<code>sync</code> publishes it again while the store selects the branch.</p>
 <h2 id="remove-copies-and-settings-from-this-computer">Remove copies and settings from this computer<a class="headerlink" href="#remove-copies-and-settings-from-this-computer" title="Permanent link">&para;</a></h2>
 <p><code>remove</code> changes the store. The copies that other computers hold stay there. To delete what this
 computer holds, delete the Sharedgraph home folder, <code>~/.sharedgraph</code> or <code>SHAREDGRAPH_HOME</code>,

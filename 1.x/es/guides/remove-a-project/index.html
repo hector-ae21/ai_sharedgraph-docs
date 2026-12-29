@@ -667,6 +667,10 @@
       
         
       
+        
+      
+        
+      
     
     
     
@@ -1023,6 +1027,66 @@
   
   
     <li class="md-nav__item">
+      <a href="../protected-branches/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ramas protegidas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../move-to-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pasar un almacén a una sola rama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../which-graph-is-used/" class="md-nav__link">
         
   
@@ -1149,6 +1213,17 @@
     <span class="md-ellipsis">
       
         Saca un proyecto del almacén
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#delete-the-graph-of-one-branch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Borra el grafo de una rama
       
     </span>
   </a>
@@ -3342,6 +3417,8 @@
       
         
       
+        
+      
     
     
     
@@ -3873,6 +3950,36 @@
 
               
             
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/decisions/adr-017-every-graph-in-one-branch/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR-017: Todos los grafos en una rama
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -4239,6 +4346,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#delete-the-graph-of-one-branch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Borra el grafo de una rama
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#remove-copies-and-settings-from-this-computer" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4281,12 +4399,13 @@
 <div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="go">sharedgraph remove shop --dry-run</span>
 </span></code></pre></div>
 <div class="highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>Would remove shop from the list
-</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>Would delete the graph of shop
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>Would delete the graph of shop (main)
 </span></code></pre></div>
 </li>
 <li>
 <p>Ejecuta <code>sharedgraph remove shop</code>. El proyecto sale de la lista y de sus grupos, un grupo que
-   queda vacío se elimina y se borra la rama <code>graph/shop</code>.</p>
+   queda vacío se elimina y se borran sus grafos: la carpeta de cada rama en <code>graphs</code>, o la rama
+   <code>graph/shop</code> en un almacén sin <code>layout</code>.</p>
 </li>
 </ol>
 <p><code>--keep-graph</code> saca el proyecto de la lista y deja el grafo publicado en el almacén:</p>
@@ -4295,6 +4414,9 @@
 <div class="highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>Would remove shop from the list
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>The graph of shop stays in the store
 </span></code></pre></div>
+<h2 id="delete-the-graph-of-one-branch">Borra el grafo de una rama<a class="headerlink" href="#delete-the-graph-of-one-branch" title="Permanent link">&para;</a></h2>
+<p><code>remove &lt;project&gt; --branch &lt;name&gt;</code> borra ese grafo y deja el proyecto en la lista. El siguiente
+<code>sync</code> lo publica de nuevo mientras el almacén elija la rama.</p>
 <h2 id="remove-copies-and-settings-from-this-computer">Quita copias y ajustes de este equipo<a class="headerlink" href="#remove-copies-and-settings-from-this-computer" title="Permanent link">&para;</a></h2>
 <p><code>remove</code> cambia el almacén. Las copias que tengan otros equipos siguen allí. Para borrar lo que
 tiene este equipo, borra la carpeta de Sharedgraph, <code>~/.sharedgraph</code> o <code>SHAREDGRAPH_HOME</code>,
