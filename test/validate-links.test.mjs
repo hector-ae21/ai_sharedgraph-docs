@@ -32,3 +32,12 @@ test('accepts the refusal of a host that cannot be checked, and nothing else fro
     'https://other.invalid/blocked returned HTTP 403',
   ]);
 });
+
+test('asks again with GET when HEAD answers 404', async (context) => {
+  const site = fixture(context, {
+    'index.html': '<a href="https://head.invalid/"></a><a href="https://gone.invalid/"></a>',
+  });
+  const request = async (url, { method }) => ({ status: method === 'GET' && url.includes('head') ? 200 : 404 });
+  const { failures } = await findBrokenLinks(site, request);
+  assert.deepEqual(failures, ['https://gone.invalid/ returned HTTP 404']);
+});

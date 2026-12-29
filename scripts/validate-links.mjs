@@ -79,7 +79,7 @@ async function checkExternalLink(url, request) {
   for (let attempt = 1; attempt <= 3; attempt += 1) {
     try {
       let response = await send(request, target, 'HEAD');
-      if (response.status === 403 || response.status === 405) {
+      if ([403, 404, 405].includes(response.status)) {
         response = await send(request, target, 'GET');
       }
       if (response.status < 400 || response.status === NOT_CHECKABLE.get(parsed.hostname)?.status) return '';
