@@ -44,8 +44,8 @@ turn.
 ## Removing a project
 
 `remove` takes the project off the list and out of its groups, and then deletes its
-graph branch. `--keep-graph` leaves the graph. The branch is deleted only when it is
-still at the revision that was read.
+graphs. `--keep-graph` leaves them, and `--branch` deletes one graph and keeps the project. A
+graph is deleted only when it is still at the revision that was read.
 
 ## Two people at once
 

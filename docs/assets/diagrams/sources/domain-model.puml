@@ -6,12 +6,15 @@ hide circle
 class StoreConfig {
   version: 1
   signatures: warn or require
+  layout, owner
+  branches, maxBranches
   allow: fingerprints
 }
 class ProjectEntry {
   url
   branch
   engine, model, exclude
+  branches, maxBranches
 }
 class Group {
   name
@@ -21,6 +24,7 @@ class ProjectId {
   key
 }
 class StoredGraph {
+  branch
   revision
   signed
 }
@@ -51,7 +55,7 @@ StoreConfig *-- "*" ProjectEntry
 StoreConfig *-- "*" Group
 Group o-- "1..*" ProjectEntry
 ProjectEntry ..> ProjectId : url gives
-ProjectEntry -- "0..1" StoredGraph : graph/<name>
+ProjectEntry -- "*" StoredGraph : one a branch
 StoredGraph *-- "1" GraphMeta
 GraphMeta --> "1" ProjectId
 GraphMeta *-- "1..2" GraphFile

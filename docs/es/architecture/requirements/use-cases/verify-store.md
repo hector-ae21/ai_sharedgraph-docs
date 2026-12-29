@@ -35,7 +35,7 @@ Lo que promete `sharedgraph verify`, turno a turno.
 | Turno | Parte | Intercambio |
 | --- | --- | --- |
 | 1 | Responsable del almacén | Pregunta por el grafo de un proyecto, o por todos con `--all` |
-| 2 | Sharedgraph | Lee las ramas de los grafos |
+| 2 | Sharedgraph | Lee los grafos del almacén |
 | 3 | Sharedgraph | Descarga cada grafo en una carpeta temporal y lo comprueba como hace `pull` |
 | 4 | Sharedgraph | Comprueba la firma, el proyecto que nombra y los secretos |
 
@@ -49,7 +49,7 @@ código. Sigue después de un problema, así que un grafo dañado no oculta otro
 
 | Estado | Descripción | Responsabilidad |
 | --- | --- | --- |
-| `Listing` | Se conocen las ramas | Incluir los grafos que el almacén no lista |
+| `Listing` | Se conocen los grafos | Incluir los grafos que el almacén no lista |
 | `Checking` | Se descarga un grafo | Informar del problema y seguir |
 | `Judging` | Se comprueban la firma, el lugar y los secretos | Nombrar al firmante, nunca el valor de un secreto |
 

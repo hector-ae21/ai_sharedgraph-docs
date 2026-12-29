@@ -5,7 +5,7 @@ import test from 'node:test';
 
 const LANGUAGES = ['en', 'es'];
 const COMMANDS = [
-  'setup', 'uninstall', 'init', 'add', 'remove', 'group list', 'group add', 'group remove', 'build', 'publish',
+  'setup', 'uninstall', 'init', 'add', 'remove', 'migrate', 'group list', 'group add', 'group remove', 'build', 'publish',
   'sync', 'pull', 'status', 'verify', 'doctor', 'site', 'mcp', 'callers', 'calls', 'path', 'impact', 'stats',
   'measure', 'hook session-start',
 ];

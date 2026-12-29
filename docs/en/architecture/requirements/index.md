@@ -5,7 +5,7 @@ description: The pages that say what Sharedgraph 1.x is for, who uses it and wha
 
 # Requirements
 
-These pages describe version `1.0.1` as its code and its tests show it. The
+These pages describe version `1.1.0` as its code and its tests show it. The
 [reference](../../reference/commands.md) lists each option. Here you find what a command
 is for and what it promises.
 

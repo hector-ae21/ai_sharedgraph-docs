@@ -27,6 +27,7 @@ registro dice dónde. Cuando no, el registro da solo lo que se deriva.
 | [ADR-014](adr-014-change-agent-files-reversibly.md) | Cambiar los ficheros de los agentes de forma que se pueda deshacer | `0.4.0` |
 | [ADR-015](adr-015-only-proven-links-are-followed.md) | Solo se siguen los enlaces probados entre proyectos | `0.5.0` |
 | [ADR-016](adr-016-a-recorded-public-contract.md) | Un contrato público registrado | `1.0.0` |
+| [ADR-017](adr-017-every-graph-in-one-branch.md) | Todos los grafos en una rama | `1.1.0` |
 
 ## Cambiar una decisión { #changing-a-decision }
 

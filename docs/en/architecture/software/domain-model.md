@@ -7,7 +7,7 @@ description: The entities of Sharedgraph 1.x, which file holds each one and the 
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML class diagram" tabindex="0" markdown>
 
-![A store configuration has projects and groups; each project has at most one stored graph, whose metadata a local copy also holds](../../../assets/diagrams/domain-model.svg){ width="482" height="889" }
+![A store configuration has projects and groups; each project has a stored graph for each selected branch, whose metadata a local copy also holds](../../../assets/diagrams/domain-model.svg){ width="483" height="938" }
 
 </div>
 
@@ -18,7 +18,7 @@ description: The entities of Sharedgraph 1.x, which file holds each one and the 
 | Entity | Kept in |
 | --- | --- |
 | `StoreConfig`, `ProjectEntry`, `Group` | [`sharedgraph.yml`](../../reference/configuration.md#sharedgraph-yml), on `main` of the store |
-| `StoredGraph` | The branch `graph/<name>` of the store |
+| `StoredGraph` | A folder of the branch `graphs` of the store, or the branch `graph/<name>` |
 | `GraphMeta`, `GraphFile` | [`meta.json`](../../reference/graph-format.md#metajson), next to the graph |
 | `LocalCopy` | A pointer in the home folder, next to the copies of the project |
 | `UserConfig` | [`config.yml`](../../reference/configuration.md#config-yml), in the home folder |
@@ -26,9 +26,10 @@ description: The entities of Sharedgraph 1.x, which file holds each one and the 
 
 ## Rules
 
-- A store has at most one graph for each project. Publishing replaces it.
+- A store has at most one graph for each project and branch. Publishing replaces it. A store
+  without `layout` has one for each project.
 - A graph is of one commit. `commit` is the commit of the project, and `revision` the
-  commit that holds the graph in the store.
+  tree of its folder in the store, or the commit of its branch.
 - `meta.json` names every other file with its size and checksum. That is why signing one
   file signs them all.
 - The name of a project inside a store can differ from the name of its repository. What

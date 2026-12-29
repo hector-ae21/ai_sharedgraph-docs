@@ -7,7 +7,7 @@ description: Graphs are shared through an ordinary repository, with no server an
 
 | Attribute | Value |
 | --- | --- |
-| Status | In force in `1.0.1` |
+| Status | In force in `1.1.0` |
 | First version that shows it | `0.1.0`, released on 2026-12-27 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 
 ## Context
@@ -17,8 +17,9 @@ who share code already have all three for their repositories.
 
 ## Decision
 
-A store is a Git repository. It lists its projects in `sharedgraph.yml` and holds one
-branch for each graph. Without other settings, the store of a project is the repository
+A store is a Git repository. It lists its projects in `sharedgraph.yml` and holds their graphs,
+laid out as [ADR-004](adr-004-one-commit-without-history-per-graph.md) or
+[ADR-017](adr-017-every-graph-in-one-branch.md) says. Without other settings, the store of a project is the repository
 `graphs` of its owner.
 
 ## Consequences

@@ -29,6 +29,8 @@ identifiers with the files of the code and the use cases.
 | BR-06 | The store of a project comes from `config.yml`, or is the repository `graphs` of its owner. | [`git-store.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/git-store.test.ts): "the store of a project comes from config.yml or the graphs repository" |
 | BR-07 | A graph built here stays until the store has one that it does not include. | [`work.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/work.test.ts): "a local build stays until the store has a graph that it does not include" |
 | BR-08 | `sync` builds only what moved, unless `--full` is given. | [`store.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/store.test.ts): "sync publishes what moved and nothing else"; [`store.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/store.test.ts): "--full publishes again what did not move" |
+| BR-09 | A graph is removed because its branch is gone only when the list of branches was read in full, and never that of the listed branch. | [`branches.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/branches.test.ts): "unprotecting removes a graph, but not when the host cannot be read"; [`branches.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/branches.test.ts): "the main branch is never removed, and its absence is told" |
+| BR-10 | A question about a branch without a graph uses the nearest published one and says so. | [`select.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/select.test.ts): "a query uses the graph of the branch, or of the one it comes from" |
 
 ## Safety
 

@@ -31,6 +31,10 @@ projects:
 
 | Clave | Significado |
 | --- | --- |
+| `layout` | Opcional. `folders` guarda todos los grafos en la rama `graphs`. Sin él, una rama por grafo |
+| `owner` | Opcional. `host/owner` del almacén, del que salen las carpetas de los proyectos. Lo escriben `init` y `migrate` |
+| `branches`, `projects.<name>.branches` | Opcional. `protected` o una lista de nombres y patrones. Consulta [Ramas protegidas](../guides/protected-branches.md) |
+| `maxBranches`, `projects.<name>.maxBranches` | Opcional. Máximo de ramas con grafo por proyecto: 20, hasta 100 |
 | `version` | Formato del fichero. Es `1` |
 | `defaults.engine` | Motor que construye los grafos: `graphify` o `codebase-memory-mcp`. Consulta [Elegir un motor](../guides/choose-an-engine.md) |
 | `defaults.model` | `none`, `local`, `gemini` o `claude`. Consulta [Privacidad y modelos](../guides/privacy-and-models.md) |
@@ -48,7 +52,7 @@ Un almacén nuevo empieza con `graphify`, `none` y estas exclusiones: `*.svg`, `
 `package-lock.json`, `pnpm-lock.yaml`, `*.min.js`, `dist/**`, `build/**`. Las claves desconocidas
 son un error. Los comandos que editan el fichero conservan sus comentarios y el orden de sus
 claves. No pongas contraseñas ni tokens en una URL: usa un asistente de credenciales de Git o
-SSH. La carpeta [schemas](https://github.com/hector-ae21/ai_sharedgraph/tree/v1.0.1/schemas)
+SSH. La carpeta [schemas](https://github.com/hector-ae21/ai_sharedgraph/tree/v1.1.0/schemas)
 contiene un JSON Schema del fichero.
 
 ## config.yml { #config-yml }

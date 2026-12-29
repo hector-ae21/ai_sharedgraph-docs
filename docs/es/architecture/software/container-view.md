@@ -7,7 +7,7 @@ description: Los procesos y los almacenes de datos de Sharedgraph 1.x y lo que c
 
 <div class="site-diagram" role="region" aria-label="Diagrama UML de contenedores desplazable" tabindex="0" markdown>
 
-![El comando sharedgraph, iniciado directamente, por un hook o por MCP, lee un clon, usa su carpeta y un motor, y llega a un almacén](../../../assets/diagrams/container-view.svg){ width="713" height="626" }
+![El comando sharedgraph, iniciado directamente, por un hook o por MCP, lee un clon, usa su carpeta y un motor, y llega a un almacén](../../../assets/diagrams/container-view.svg){ width="821" height="617" }
 
 </div>
 
@@ -34,7 +34,8 @@ No hay ningún servicio de Sharedgraph. Entre dos comandos no se ejecuta nada, s
 | Del clon a `sharedgraph` | Nombres de ficheros, texto y commits, leídos con Git |
 | De `sharedgraph` al motor | Una carpeta con los ficheros de un commit, y los argumentos |
 | Del motor a `sharedgraph` | Un fichero de grafo, y un informe cuando lo hay |
-| Entre `sharedgraph` y el almacén | Una rama por grafo, con fetch y push |
+| Entre `sharedgraph` y el almacén | Las ramas `main` y `graphs`, con fetch y push; solo los grafos que necesita cuando el servidor permite la clonación parcial |
+| De `sharedgraph` a la API del servidor Git | Una petición de las ramas protegidas, con la credencial que Git tiene para ese servidor |
 | De `sharedgraph` al agente | Texto acotado |
 
 ## La carpeta de Sharedgraph { #the-home-folder }

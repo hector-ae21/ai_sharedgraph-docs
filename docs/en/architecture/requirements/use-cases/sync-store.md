@@ -1,6 +1,6 @@
 ---
 title: "UC-06 syncStore()"
-description: Specification of the use case that publishes the graph of every listed project whose branch moved.
+description: Specification of the use case that publishes the graph of every listed project and selected branch that moved.
 ---
 
 # UC-06 `syncStore()`
@@ -14,7 +14,7 @@ What `sharedgraph sync` promises, turn by turn.
 | Identifier | UC-06 |
 | Name | `syncStore()` |
 | Primary actor | Scheduled job |
-| Goal | That every graph of a store is of the head of its branch |
+| Goal | That every graph of a store is of the head of its branch, and every selected branch has one |
 | Precondition | The engine is installed, and Git can read the projects and write to the store |
 | Successful postcondition | Each selected project is at the head of its branch |
 | Failure postcondition | The projects that failed keep the graph they had |
@@ -36,7 +36,7 @@ What `sharedgraph sync` promises, turn by turn.
 | --- | --- | --- |
 | 1 | Scheduled job | Names the store and, optionally, some projects |
 | 2 | Sharedgraph | Reads the list and the published graphs |
-| 3 | Sharedgraph | Asks each project for the commit of its branch, and leaves those that did not move |
+| 3 | Sharedgraph | Asks each project for the commit of its selected branches, and leaves those that did not move |
 | 4 | Sharedgraph | Makes a shallow copy of a project that moved, in its home folder |
 | 5 | Engine | Builds the graph from the export of that commit |
 | 6 | Sharedgraph | Scans, signs and publishes it, and lists what happened to each project |
@@ -49,6 +49,12 @@ What `sharedgraph sync` promises, turn by turn.
 
 A new engine version, model or exclusion does not count. `--full` publishes every
 selected project again.
+
+## Branches that are gone
+
+In a store with folders, the graph of a branch that is gone or no longer selected is removed,
+only when the list of branches was read in full. `--keep-removed` removes nothing, and the listed
+branch is never removed.
 
 ## One failure does not stop the others
 

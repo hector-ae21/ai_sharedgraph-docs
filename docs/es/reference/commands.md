@@ -16,6 +16,7 @@ empezaran en esa carpeta. Los que cambian algo admiten `--dry-run`.
 | [`sharedgraph init`](#sharedgraph-init) | Crea un [almacén](../guides/store-repository.md) en un repositorio vacío, o empieza a usar uno. |
 | [`sharedgraph add`](#sharedgraph-add) | Añade un proyecto a la lista de su almacén. |
 | [`sharedgraph remove`](#sharedgraph-remove) | Saca un proyecto de su almacén y [borra su grafo](../guides/remove-a-project.md). |
+| [`sharedgraph migrate`](#sharedgraph-migrate) | [Pasa un almacén](../guides/move-to-one-branch.md) a una sola rama. |
 | [`sharedgraph group list`](#sharedgraph-group-list) | Lista los [grupos](../guides/groups-and-impact.md) de un almacén. |
 | [`sharedgraph group add`](#sharedgraph-group-add) | Pone proyectos en un grupo, que se crea si es nuevo. |
 | [`sharedgraph group remove`](#sharedgraph-group-remove) | Saca proyectos de un grupo, o borra el grupo si no se nombra ninguno. |
@@ -160,12 +161,13 @@ Códigos de salida: `0` hecho, `1` ha fallado, `2` uso incorrecto.
 Añade un proyecto a la lista de su almacén.
 
 ```text
-sharedgraph add <repo-url> [--branch <name>] [--model <policy>] [--exclude <pattern>]... [--dry-run]
+sharedgraph add <repo-url> [--branch <name>] [--branches <name>]... [--model <policy>] [--exclude <pattern>]... [--dry-run]
 ```
 
 | Opción | Efecto |
 | --- | --- |
 | `--branch <name>` | Rama cuyo grafo guarda el almacén (por defecto: la del remoto) |
+| `--branches <name>` | Otras ramas que guardar: `protected`, o nombres y patrones; puede repetirse |
 | `--model <policy>` | Qué modelo puede leer los ficheros: `none`, `local`, `gemini` o `claude` |
 | `--exclude <pattern>` | Ficheros que se dejan fuera del grafo; puede repetirse |
 | `--dry-run` | Muestra qué se añadiría y no cambia nada |
@@ -187,11 +189,12 @@ Códigos de salida: `0` hecho, `1` ha fallado, `2` uso incorrecto.
 Saca un proyecto de su almacén y [borra su grafo](../guides/remove-a-project.md).
 
 ```text
-sharedgraph remove <project> [--keep-graph] [--dry-run]
+sharedgraph remove <project> [--branch <name>] [--keep-graph] [--dry-run]
 ```
 
 | Opción | Efecto |
 | --- | --- |
+| `--branch <name>` | Borra solo el grafo de esta rama y deja el proyecto en la lista |
 | `--keep-graph` | Deja el grafo publicado en el almacén |
 | `--dry-run` | Muestra qué se quitaría y no cambia nada |
 
@@ -203,8 +206,24 @@ sharedgraph remove shop --dry-run
 
 ```text
 Would remove shop from the list
-Would delete the graph of shop
+Would delete the graph of shop (main)
 ```
+
+Códigos de salida: `0` hecho, `1` ha fallado, `2` uso incorrecto.
+
+### `sharedgraph migrate` {#sharedgraph-migrate}
+
+Pasa un almacén a una sola rama con una carpeta por grafo. Consulta [Pasar un almacén a una sola rama](../guides/move-to-one-branch.md).
+
+```text
+sharedgraph migrate [<store-url>] [--branches protected] [--keep-branches] [--dry-run]
+```
+
+| Opción | Efecto |
+| --- | --- |
+| `--branches protected` | Guarda además un grafo de cada rama protegida |
+| `--keep-branches` | No borra las ramas `graph/<project>` |
+| `--dry-run` | Muestra qué cambiaría y no cambia nada |
 
 Códigos de salida: `0` hecho, `1` ha fallado, `2` uso incorrecto.
 
@@ -331,7 +350,7 @@ Códigos de salida: `0` hecho, `1` ha fallado, `2` uso incorrecto, `3` aquí no 
 Publica el grafo de cada proyecto listado cuya rama se ha movido. Consulta [Mantener los grafos al día](../guides/keep-graphs-up-to-date.md). `sync <url>` equivale a `--store <url>`, y `--only` se sigue aceptando en lugar de `--project`.
 
 ```text
-sharedgraph sync [--store <url>] [--project <name>]... [--full] [--max <n>] [--yes] [--dry-run]
+sharedgraph sync [--store <url>] [--project <name>]... [--full] [--keep-removed] [--max <n>] [--yes] [--dry-run]
 ```
 
 | Opción | Efecto |
@@ -339,6 +358,7 @@ sharedgraph sync [--store <url>] [--project <name>]... [--full] [--max <n>] [--y
 | `--store <url>` | Almacén en el que publicar, en lugar del del proyecto |
 | `--project <name>` | Mira solo este proyecto del almacén; puede repetirse |
 | `--full` | Publica también los proyectos cuya rama no se ha movido |
+| `--keep-removed` | Conserva los grafos de ramas que no existen o no están elegidas |
 | `--max <n>` | Máximo de proyectos construidos a la vez (por defecto: 2) |
 | `--yes` | Acepta enviar ficheros al modelo que nombra un proyecto |
 | `--dry-run` | Muestra qué se publicaría y no construye nada |
@@ -363,11 +383,12 @@ Códigos de salida: `0` hecho, `1` ha fallado un proyecto o el comando, `2` uso 
 Descarga el grafo publicado de un proyecto, o de todos los que hay bajo una carpeta.
 
 ```text
-sharedgraph pull [path | --under <folder>] [--dry-run]
+sharedgraph pull [path | --under <folder>] [--branch <name>] [--dry-run]
 ```
 
 | Opción | Efecto |
 | --- | --- |
+| `--branch <name>` | Descarga solo el grafo de esta rama, en un almacén con carpetas |
 | `--under <folder>` | Descarga para cada proyecto Git bajo esta carpeta |
 | `--dry-run` | Muestra qué se descargaría y no cambia nada |
 

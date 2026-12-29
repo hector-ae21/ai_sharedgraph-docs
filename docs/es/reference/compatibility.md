@@ -30,7 +30,7 @@ añadir alguna.
 | Códigos de error | Los de los fallos, como `graph.missing`, los de `verify` y `unexpected` |
 | Respuestas `--json` | Claves, tipos y unidades. Los tamaños van en bytes y las fechas en ISO 8601; `ms`, `Usd` y `Days` en el nombre de una clave indican su unidad |
 | MCP | Nombres de las herramientas, sus argumentos y anotaciones, y las revisiones del protocolo que se responden |
-| Ficheros | `sharedgraph.yml`, `config.yml`, `meta.json`, `graph.json.gz`, el `build.json` de una medición, los nombres de los ficheros de un grafo, las ramas `graph/<project>` de un almacén y los esquemas JSON |
+| Ficheros | `sharedgraph.yml`, `config.yml`, `meta.json`, `graph.json.gz`, el `build.json` de una medición, los nombres de los ficheros de un grafo, las ramas de un almacén que contienen grafos, los nombres de sus carpetas y los esquemas JSON |
 | Biblioteca | Los nombres y tipos que da `import ... from 'sharedgraph'` |
 | Entorno | `SHAREDGRAPH_HOME`, `SHAREDGRAPH_SIGNING_KEY` y, en una tarea programada, `SHAREDGRAPH_READ_TOKEN`, `SHAREDGRAPH_STORE_TOKEN` y `SHAREDGRAPH_SIGNING_KEY` |
 | Agentes | El comando `hook session-start` y la entrada del servidor MCP que escribe `setup` |
@@ -62,3 +62,7 @@ números solo cambian en una versión mayor. Una versión menor puede añadir un
 `sharedgraph.yml` y `config.yml` rechazan las claves que no conocen, así que un fichero que use una
 clave nueva necesita esa versión menor en todos los equipos que lo lean; el registro de cambios lo
 dice cuando ocurre. Toda versión 1.x lee lo que escribieron la 0.1.0 y posteriores.
+
+Las claves `layout`, `owner`, `branches` y `maxBranches` de `sharedgraph.yml` son nuevas en la
+1.1.0. La 1.0.x rechaza un fichero que las tenga, así que actualiza todos los equipos antes de
+[pasar un almacén](../guides/move-to-one-branch.md) o de usar uno creado con la 1.1.0.

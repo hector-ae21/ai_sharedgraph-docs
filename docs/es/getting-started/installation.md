@@ -21,7 +21,7 @@ Sharedgraph busca el motor en `PATH`, o en la ruta absoluta que indiques en
 ## Instala el comando { #install-the-command }
 
 ```console
-npm install --global sharedgraph@1.0.1
+npm install --global sharedgraph@1.1.0
 ```
 
 ## Comprueba la instalación { #check-the-installation }

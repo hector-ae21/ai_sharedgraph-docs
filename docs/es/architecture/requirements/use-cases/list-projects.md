@@ -43,9 +43,9 @@ turno.
 
 ## Quitar un proyecto { #removing-a-project }
 
-`remove` quita el proyecto de la lista y de sus grupos, y después elimina la rama de su
-grafo. `--keep-graph` deja el grafo. La rama se elimina solo cuando sigue en la revisión
-que se leyó.
+`remove` quita el proyecto de la lista y de sus grupos, y después elimina sus grafos.
+`--keep-graph` los deja, y `--branch` elimina un grafo y conserva el proyecto. Un grafo se elimina
+solo cuando sigue en la revisión que se leyó.
 
 ## Dos personas a la vez { #two-people-at-once }
 
