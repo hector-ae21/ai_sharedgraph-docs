@@ -68,6 +68,26 @@ Choose one way to install.
     scoop update sharedgraph
     ```
 
+=== "PyPI"
+
+    *Available since 1.3.0.* For Windows, macOS 13 or later and Linux. It brings the executable
+    and does not need Node.js. It needs Git 2.38 or later. On Linux it has the
+    [requirements](#linux-executables) below. Install it with pipx:
+
+    ```console
+    pipx install sharedgraph==1.3.0
+    sharedgraph --version
+    ```
+
+    Or with uv:
+
+    ```console
+    uv tool install sharedgraph==1.3.0
+    sharedgraph --version
+    ```
+
+    To update, run `pipx install --force` or `uv tool install` with the newer version.
+
 === "Executable"
 
     *Available since 1.3.0.* It does not need Node.js. It needs Git 2.38 or later. Each
@@ -142,9 +162,9 @@ Choose one way to install.
 
 ## Linux executables
 
-The Linux executables, also the one that Homebrew installs, need glibc. They are tried on
-Debian 12, Ubuntu 22.04 and Fedora 45 as published, with no library added. On Alpine, use the
-container image.
+The Linux executables, also the ones that Homebrew and PyPI install, need glibc. They are tried on
+Debian 12, Ubuntu 22.04 and Fedora 45 as published, with no library added. The PyPI wheels ask
+for glibc 2.28 or later. On Alpine, use the container image.
 
 ## Check the installation
 
@@ -192,7 +212,8 @@ sharedgraph uninstall
 ```
 
 Then remove the program the way you installed it: `npm uninstall --global sharedgraph`,
-`brew uninstall sharedgraph`, `scoop uninstall sharedgraph`, or delete the executable.
+`brew uninstall sharedgraph`, `scoop uninstall sharedgraph`, `pipx uninstall sharedgraph`,
+`uv tool uninstall sharedgraph`, or delete the executable.
 
 `uninstall` takes out what `setup` added. Settings and local copies stay in
 `~/.sharedgraph/`; delete that folder to remove them. Sharedgraph writes nothing inside your
