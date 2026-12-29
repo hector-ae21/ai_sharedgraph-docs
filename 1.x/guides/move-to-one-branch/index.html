@@ -4419,7 +4419,7 @@ optional. You need it to keep <a href="../protected-branches/">a graph for each 
 <h2 id="before-you-start">Before you start<a class="headerlink" href="#before-you-start" title="Permanent link">&para;</a></h2>
 <ul>
 <li>
-<p>Install 1.1.0 on every computer that uses the store. 1.0.x cannot use a moved store. It fails
+<p>Install 1.2.0 on every computer that uses the store. 1.0.x cannot use a moved store. It fails
   like this:</p>
 <div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>config.invalid: sharedgraph.yml: unknown key &quot;layout&quot;; expected version, defaults, projects, signatures, allow, groups
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>hint: Fix the file and run the command again.
@@ -4461,7 +4461,7 @@ command runs is not lost: the command reads the branches again before it deletes
 branch that cannot be read stays, and the command says why.</p>
 </li>
 <li>
-<p>Write the scheduled job again, if the store has one, so that it installs 1.1.0:</p>
+<p>Write the scheduled job again, if the store has one, so that it installs 1.2.0:</p>
 <div class="highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="go">sharedgraph init https://github.com/acme/graphs.git --ci github</span>
 </span></code></pre></div>
 </li>

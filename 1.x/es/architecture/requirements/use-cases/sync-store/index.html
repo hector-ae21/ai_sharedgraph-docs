@@ -2376,6 +2376,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#branches-with-nothing-to-analyze" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ramas sin nada que analizar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#one-failure-does-not-stop-the-others" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4471,6 +4482,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#branches-with-nothing-to-analyze" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ramas sin nada que analizar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#one-failure-does-not-stop-the-others" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4721,6 +4743,9 @@ nuevo todos los proyectos elegidos.</p>
 <p>En un almacén con carpetas, el grafo de una rama que ya no existe o que ha dejado de estar elegida
 se quita, solo cuando la lista de ramas se leyó entera. Con <code>--keep-removed</code> no se quita nada, y
 la rama listada nunca se quita.</p>
+<h2 id="branches-with-nothing-to-analyze">Ramas sin nada que analizar<a class="headerlink" href="#branches-with-nothing-to-analyze" title="Permanent link">&para;</a></h2>
+<p>Una rama elegida cuyos ficheros no dan al motor nada que analizar aparece como <code>empty</code>, y se quita
+el grafo que tuviera, en las mismas condiciones. En la rama listada es un fallo.</p>
 <h2 id="one-failure-does-not-stop-the-others">Un fallo no detiene a los demás<a class="headerlink" href="#one-failure-does-not-stop-the-others" title="Permanent link">&para;</a></h2>
 <p>Se construyen dos proyectos a la vez salvo que <code>--max</code> diga otra cosa. Un proyecto que
 falla se lista con su código, el resto sigue y el comando termina con <code>1</code>.</p>
@@ -4775,7 +4800,7 @@ falla se lista con su código, el resto sigue y el comando termina con <code>1</
 <tbody>
 <tr>
 <td><code>0</code></td>
-<td>Cada proyecto elegido está al día, o tiene un grafo más nuevo de otra persona</td>
+<td>Cada proyecto elegido está al día, o tiene un grafo más nuevo de otra persona; una rama que no sea la listada puede estar <code>empty</code></td>
 </tr>
 <tr>
 <td><code>1</code></td>

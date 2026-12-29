@@ -2376,6 +2376,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#branches-with-nothing-to-analyze" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Branches with nothing to analyze
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#one-failure-does-not-stop-the-others" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4471,6 +4482,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#branches-with-nothing-to-analyze" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Branches with nothing to analyze
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#one-failure-does-not-stop-the-others" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4721,6 +4743,9 @@ selected project again.</p>
 <p>In a store with folders, the graph of a branch that is gone or no longer selected is removed,
 only when the list of branches was read in full. <code>--keep-removed</code> removes nothing, and the listed
 branch is never removed.</p>
+<h2 id="branches-with-nothing-to-analyze">Branches with nothing to analyze<a class="headerlink" href="#branches-with-nothing-to-analyze" title="Permanent link">&para;</a></h2>
+<p>A selected branch whose files give the engine nothing to analyze is reported as <code>empty</code>, and a graph
+it had is removed under the same conditions. On the listed branch it is a failure.</p>
 <h2 id="one-failure-does-not-stop-the-others">One failure does not stop the others<a class="headerlink" href="#one-failure-does-not-stop-the-others" title="Permanent link">&para;</a></h2>
 <p>Two projects are built at once unless <code>--max</code> says otherwise. A project that fails is
 listed with its code, the rest go on, and the command ends with <code>1</code>.</p>
@@ -4775,7 +4800,7 @@ listed with its code, the rest go on, and the command ends with <code>1</code>.<
 <tbody>
 <tr>
 <td><code>0</code></td>
-<td>Every selected project is current, or has a newer graph from someone else</td>
+<td>Every selected project is current, or has a newer graph from someone else; a branch other than the listed one may be <code>empty</code></td>
 </tr>
 <tr>
 <td><code>1</code></td>

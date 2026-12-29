@@ -1111,6 +1111,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#branches-with-nothing-to-analyze" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ramas sin nada que analizar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#read-the-list-of-protected-branches" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4368,6 +4379,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#branches-with-nothing-to-analyze" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ramas sin nada que analizar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#read-the-list-of-protected-branches" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4483,6 +4505,27 @@ rechaza la petición o no nombra ninguna rama protegida. Con <code>--keep-remove
 rama listada conserva su grafo aunque el repositorio pierda la rama.</p>
 <p>Un proyecto tiene como mucho 20 ramas con grafo, o <code>maxBranches</code>, hasta 100. Por encima se toman
 la listada y las de commits más recientes, con un aviso.</p>
+<h2 id="branches-with-nothing-to-analyze">Ramas sin nada que analizar<a class="headerlink" href="#branches-with-nothing-to-analyze" title="Permanent link">&para;</a></h2>
+<p>Una rama elegida puede no tener nada que el motor lea: solo un <code>README.md</code>, por ejemplo, o nada que
+quede tras las exclusiones. <code>sync</code> la muestra como <code>empty</code>, y no es un fallo. Aquí <code>release/2.0</code>
+solo tiene un <code>README.md</code>:</p>
+<div class="highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>published app main 193ae91f28
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>published app release/1.0 193ae91f28
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>empty app release/2.0 b966e9ba81
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>1 project, 3 graphs: 2 published, 0 up to date, 1 empty, 0 failed
+</span></code></pre></div>
+<p>Cuando una rama que tenía grafo se queda sin nada que analizar, <code>sync</code> quita ese grafo, en las
+mismas condiciones que el de una rama que deja de estar elegida. Aquí se borró el código de
+<code>release/1.0</code>:</p>
+<div class="highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>current app main 193ae91f28
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>empty app release/1.0 9aa4414b76
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>removed app release/1.0
+</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a>empty app release/2.0 b966e9ba81
+</span><span id="__span-6-5"><a id="__codelineno-6-5" name="__codelineno-6-5" href="#__codelineno-6-5"></a>1 project, 3 graphs: 0 published, 1 removed, 1 up to date, 2 empty, 0 failed
+</span></code></pre></div>
+<p>Una rama vacía no tiene grafo con el que comparar, así que cada ejecución la vuelve a mirar. Una
+ejecución con <code>--dry-run</code> no construye nada, así que la muestra como una que publicaría. En la rama
+listada, no tener nada que analizar es un fallo.</p>
 <h2 id="read-the-list-of-protected-branches">Lee la lista de ramas protegidas<a class="headerlink" href="#read-the-list-of-protected-branches" title="Permanent link">&para;</a></h2>
 <p>Sharedgraph pregunta a la API de GitHub, GitHub Enterprise o GitLab por HTTPS, con la credencial
 que Git ya tiene para ese servidor, o con <code>SHAREDGRAPH_READ_TOKEN</code> en una tarea programada. Nunca
@@ -4514,12 +4557,12 @@ te la pide.</p>
 <li>La rama publicada con el ancestro común con <code>HEAD</code> más cercano, la listada en caso de empate.</li>
 </ol>
 <p>La respuesta dice cuál ha usado:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="go">sharedgraph callers parseConfig</span>
+<div class="highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="go">sharedgraph callers parseConfig</span>
 </span></code></pre></div>
-<div class="highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>graph: branch release/1.0 at 4fae661029, the nearest to the current branch
-</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>callers of parseConfig (graph 4fae661029, 1 behind)
-</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a>appMain src/app.js:4
-</span><span id="__span-6-4"><a id="__codelineno-6-4" name="__codelineno-6-4" href="#__codelineno-6-4"></a>= 1 result, tests left out
+<div class="highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>graph: branch release/1.0 at 4fae661029, the nearest to the current branch
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>callers of parseConfig (graph 4fae661029, 1 behind)
+</span><span id="__span-8-3"><a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>appMain src/app.js:4
+</span><span id="__span-8-4"><a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>= 1 result, tests left out
 </span></code></pre></div>
 <p><code>build</code> guarda el grafo de una rama que el almacén no elige solo en tu equipo. Desaparece cuando
 borras la rama. Para los <a href="../groups-and-impact/">enlaces entre proyectos</a>, el otro proyecto responde

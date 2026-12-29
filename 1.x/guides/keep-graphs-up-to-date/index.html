@@ -4447,7 +4447,9 @@ back.</p>
 <code>sharedgraph sync &lt;url&gt;</code> does the same, and scheduled jobs use that form. A project whose
 model is <code>gemini</code> or <code>claude</code> is only built by <code>sync --yes</code>.</p>
 <p>In a store that keeps <a href="../protected-branches/">more branches</a>, <code>sync</code> does the same for each
-selected branch, and removes the graph of a branch that is gone or no longer selected.</p>
+selected branch, and removes the graph of a branch that is gone or no longer selected. A selected
+branch with <a href="../protected-branches/#branches-with-nothing-to-analyze">nothing to analyze</a> is
+reported as <code>empty</code> and is not a failure.</p>
 <h2 id="publish-again-when-the-branch-did-not-move">Publish again when the branch did not move<a class="headerlink" href="#publish-again-when-the-branch-did-not-move" title="Permanent link">&para;</a></h2>
 <p>A new engine version, model or exclusion takes effect when the branch next moves. To publish it
 right away:</p>
