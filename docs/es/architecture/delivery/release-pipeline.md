@@ -37,8 +37,7 @@ el repositorio está preparado para ello.
 - `verify` termina comprobando que no cambió ningún fichero versionado.
 - Las dependencias se revisan en cada pull request, y CodeQL se ejecuta además cada
   semana.
--
-  [`test/contract/contract.json`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/contract/contract.json)
+- [`test/contract/contract.json`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/contract/contract.json)
   se compara con el código. Consulta
   [ADR-016](../decisions/adr-016-a-recorded-public-contract.md).
 - El paquete se instala y se inicia desde su archivo, y el servidor MCP se prueba con el
@@ -60,15 +59,12 @@ desplegarlas.
 
 ## Evidencia { #evidence }
 
--
-  [`.github/workflows/ci.yml`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/.github/workflows/ci.yml),
+- [`.github/workflows/ci.yml`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/.github/workflows/ci.yml),
   [`.github/workflows/release.yml`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/.github/workflows/release.yml),
   [`.github/workflows/security.yml`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/.github/workflows/security.yml)
--
-  [`scripts/release-metadata.mjs`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/scripts/release-metadata.mjs),
+- [`scripts/release-metadata.mjs`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/scripts/release-metadata.mjs),
   [`scripts/verify-package.mjs`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/scripts/verify-package.mjs),
   [`scripts/verify-inspector.mjs`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/scripts/verify-inspector.mjs),
   [`scripts/coverage-floor.json`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/scripts/coverage-floor.json)
--
-  [`publish.yml`](https://github.com/hector-ae21/ai_sharedgraph-docs/blob/v1.x/.github/workflows/publish.yml)
+- [`publish.yml`](https://github.com/hector-ae21/ai_sharedgraph-docs/blob/v1.x/.github/workflows/publish.yml)
   de este sitio

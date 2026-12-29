@@ -37,13 +37,9 @@ again.
 
 ## Evidence
 
--
-  [`src/storage/folders.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/folders.ts),
+- [`src/storage/folders.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/folders.ts),
   [`src/storage/layout.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/layout.ts),
   [`src/storage/migrate.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/migrate.ts)
--
-  [`folders.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/folders.test.ts): "publishers in two processes all succeed"
--
-  [`folders.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/folders.test.ts): "one folder of a store of 200 projects is pushed without the others"
--
-  [`migrate.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/migrate.test.ts): "a store is moved to folders byte for byte, once"
+- [`folders.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/folders.test.ts): "publishers in two processes all succeed"
+- [`folders.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/folders.test.ts): "one folder of a store of 200 projects is pushed without the others"
+- [`migrate.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/migrate.test.ts): "a store is moved to folders byte for byte, once"

@@ -75,8 +75,7 @@ en un clon que esté dentro de otro. Un fallo se lista y no detiene al resto.
 
 ## Referencias { #references }
 
--
-  [Publicar y descargar](../../behavior/publishing-and-fetching.md#what-is-checked-on-the-way-in)
+- [Publicar y descargar](../../behavior/publishing-and-fetching.md#what-is-checked-on-the-way-in)
 - [La copia que responde](../../behavior/the-copy-that-answers.md)
 - Código:
   [`src/cli/commands/pull.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/cli/commands/pull.ts),

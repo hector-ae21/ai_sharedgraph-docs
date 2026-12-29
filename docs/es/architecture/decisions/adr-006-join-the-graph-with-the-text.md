@@ -34,13 +34,10 @@ declarados. Cuando eso no basta, se lista como sin resolver.
 
 ## Evidencia { #evidence }
 
--
-  [`src/query/search.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/query/search.ts),
+- [`src/query/search.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/query/search.ts),
   [`src/query/assign.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/query/assign.ts),
   [`src/query/source.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/query/source.ts)
--
-  [`calls.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/calls.test.ts):
+- [`calls.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/calls.test.ts):
   "callers joins the graph with the text and leaves out comments, strings and tests"
--
-  [`calls.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/calls.test.ts):
+- [`calls.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/calls.test.ts):
   "files changed since the graph are read from the text and the answer says how far behind"
