@@ -16,6 +16,7 @@ started in that folder. Commands that change something accept `--dry-run`.
 | [`sharedgraph init`](#sharedgraph-init) | Creates a [store](../guides/store-repository.md) in an empty repository, or starts using one. |
 | [`sharedgraph add`](#sharedgraph-add) | Lists a project in its store. |
 | [`sharedgraph remove`](#sharedgraph-remove) | Takes a project off its store and [deletes its graph](../guides/remove-a-project.md). |
+| [`sharedgraph migrate`](#sharedgraph-migrate) | [Moves a store](../guides/move-to-one-branch.md) to one branch. |
 | [`sharedgraph group list`](#sharedgraph-group-list) | Lists the [groups](../guides/groups-and-impact.md) of a store. |
 | [`sharedgraph group add`](#sharedgraph-group-add) | Puts projects in a group, which is made when it is new. |
 | [`sharedgraph group remove`](#sharedgraph-group-remove) | Takes projects out of a group, or deletes the group when none is named. |
@@ -157,12 +158,13 @@ Exit codes: `0` done, `1` failed, `2` wrong usage.
 Lists a project in its store.
 
 ```text
-sharedgraph add <repo-url> [--branch <name>] [--model <policy>] [--exclude <pattern>]... [--dry-run]
+sharedgraph add <repo-url> [--branch <name>] [--branches <name>]... [--model <policy>] [--exclude <pattern>]... [--dry-run]
 ```
 
 | Option | Effect |
 | --- | --- |
 | `--branch <name>` | Branch whose graph the store keeps (default: the remote default) |
+| `--branches <name>` | Other branches to keep: `protected`, or names and patterns; may be repeated |
 | `--model <policy>` | Which model may read the files: none, local, gemini or claude |
 | `--exclude <pattern>` | Files to leave out of the graph; may be repeated |
 | `--dry-run` | Show what would be listed and change nothing |
@@ -184,11 +186,12 @@ Exit codes: `0` done, `1` failed, `2` wrong usage.
 Takes a project off its store and [deletes its graph](../guides/remove-a-project.md).
 
 ```text
-sharedgraph remove <project> [--keep-graph] [--dry-run]
+sharedgraph remove <project> [--branch <name>] [--keep-graph] [--dry-run]
 ```
 
 | Option | Effect |
 | --- | --- |
+| `--branch <name>` | Delete only the graph of this branch and keep the project listed |
 | `--keep-graph` | Leave the published graph in the store |
 | `--dry-run` | Show what would be removed and change nothing |
 
@@ -200,8 +203,24 @@ sharedgraph remove shop --dry-run
 
 ```text
 Would remove shop from the list
-Would delete the graph of shop
+Would delete the graph of shop (main)
 ```
+
+Exit codes: `0` done, `1` failed, `2` wrong usage.
+
+### `sharedgraph migrate`
+
+Moves a store to one branch with a folder for each graph. See [Move a store to one branch](../guides/move-to-one-branch.md).
+
+```text
+sharedgraph migrate [<store-url>] [--branches protected] [--keep-branches] [--dry-run]
+```
+
+| Option | Effect |
+| --- | --- |
+| `--branches protected` | Also keep a graph of every protected branch |
+| `--keep-branches` | Do not delete the `graph/<project>` branches |
+| `--dry-run` | Show what would change and change nothing |
 
 Exit codes: `0` done, `1` failed, `2` wrong usage.
 
@@ -328,7 +347,7 @@ Exit codes: `0` done, `1` failed, `2` wrong usage, `3` no graph was built here.
 Publishes the graph of every listed project whose branch moved. See [Keep graphs up to date](../guides/keep-graphs-up-to-date.md). `sync <url>` is the same as `--store <url>`, and `--only` is still accepted for `--project`.
 
 ```text
-sharedgraph sync [--store <url>] [--project <name>]... [--full] [--max <n>] [--yes] [--dry-run]
+sharedgraph sync [--store <url>] [--project <name>]... [--full] [--keep-removed] [--max <n>] [--yes] [--dry-run]
 ```
 
 | Option | Effect |
@@ -336,6 +355,7 @@ sharedgraph sync [--store <url>] [--project <name>]... [--full] [--max <n>] [--y
 | `--store <url>` | Store to publish to, instead of the project one |
 | `--project <name>` | Look only at this project of the store; may be repeated |
 | `--full` | Publish again also the projects whose branch did not move |
+| `--keep-removed` | Keep the graphs of branches that are gone or not selected |
 | `--max <n>` | Most projects built at once (default: 2) |
 | `--yes` | Agree to send files to the model a project names |
 | `--dry-run` | Show what would be published and build nothing |
@@ -360,11 +380,12 @@ Exit codes: `0` done, `1` a project or the command failed, `2` wrong usage.
 Fetches the published graph of one project, or of all below a folder.
 
 ```text
-sharedgraph pull [path | --under <folder>] [--dry-run]
+sharedgraph pull [path | --under <folder>] [--branch <name>] [--dry-run]
 ```
 
 | Option | Effect |
 | --- | --- |
+| `--branch <name>` | Fetch only the graph of this branch, in a store with folders |
 | `--under <folder>` | Fetch for every Git project below this folder |
 | `--dry-run` | Show what would be fetched and change nothing |
 

@@ -14,7 +14,7 @@ state verifyStore as "UC-10 verifyStore()" {
 
   Listing --> Checking
   note on link
-  <b>Sharedgraph</b> reads the graph branches of the store
+  <b>Sharedgraph</b> reads the graphs of the store
   end note
 
   Checking --> Judging

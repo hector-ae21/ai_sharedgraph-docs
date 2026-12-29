@@ -1,9 +1,40 @@
 ---
 title: Changelog
-description: Changes of each version of Sharedgraph, from 0.1.0 to 1.0.1.
+description: Changes of each version of Sharedgraph, from 0.1.0 to 1.1.0.
 ---
 
 # Changelog
+
+## 1.1.0 - 2026-12-29
+
+A store can keep every graph in one branch, and a graph for each protected branch of a project.
+Stores made by earlier versions keep working until you [move them](../guides/move-to-one-branch.md).
+
+A store with `layout: folders` cannot be used by 1.0.x, which refuses it with `config.invalid`:
+`sharedgraph.yml: unknown key "layout"`.
+
+### Added
+
+- `layout: folders`: every graph in the branch `graphs`, one folder for each project and branch.
+- `migrate`, which moves a store without building or signing again.
+- `branches` and `maxBranches`: a [graph for each protected branch](../guides/protected-branches.md),
+  or for the branches named by name or pattern.
+- `add --branches`, `sync --keep-removed`, `pull --branch` and `remove --branch`. `--json` answers
+  name the branch, and `sync` has the states `removed` and `removable`.
+- Queries use the graph of the current branch, or of the nearest published one, and say which.
+- `directory/sharedgraph`: the plugin with the skill only, without the session hook, for plugin
+  directories that do not accept hooks.
+
+### Changed
+
+- `init` creates new stores with `layout: folders` and `branches: protected`. Their README lists
+  the projects and links to their folders, without commits or counts.
+- `sync` writes the README of a store once for each run.
+
+### Fixed
+
+- A push that a server rejects with "unable to migrate objects to permanent storage" is tried
+  again.
 
 ## 1.0.1 - 2026-12-28
 

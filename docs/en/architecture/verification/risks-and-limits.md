@@ -22,7 +22,7 @@ description: What can still go wrong with a careful use of Sharedgraph 1.x, what
 
 | ID | Limit | Effect |
 | --- | --- | --- |
-| LIM-01 | A store keeps only the latest graph of each project | An earlier one has to be built again. See [ADR-004](../decisions/adr-004-one-commit-without-history-per-graph.md) |
+| LIM-01 | A store keeps only the latest graph of each project and branch | An earlier one has to be built again. See [ADR-004](../decisions/adr-004-one-commit-without-history-per-graph.md) |
 | LIM-02 | Every build reads the whole commit | A large project takes time, also after a small change. See [ADR-005](../decisions/adr-005-always-a-full-build.md) |
 | LIM-03 | Sharedgraph reads names, imports and declared types, and does not run or compile the code | Calls through reflection, generated code or a value of unknown type can be missing or unresolved |
 | LIM-04 | Graphs hold little about other projects | `impact --group` proves uses in few languages. See the [guide](../../guides/groups-and-impact.md) |
@@ -33,6 +33,7 @@ description: What can still go wrong with a careful use of Sharedgraph 1.x, what
 | LIM-09 | The tests use Git repositories on disk | The behavior of a real server, such as its limits for pushes, is not covered by them |
 | LIM-10 | `codebase-memory-mcp` was tried on Linux x86_64 only | On other systems it can fail |
 | LIM-11 | Vulnerabilities of Git and of the engines are out of scope | Keep them up to date |
+| LIM-12 | A store with folders holds 5000 projects and 20,000 graphs, and a project 100 branches with a graph | Use several stores, or select fewer branches |
 
 What a graph is worth, and the questions where it does not help, is in the
 [measurements](../../measurements/index.md#where-it-does-not-help).

@@ -37,7 +37,7 @@ What `sharedgraph pull` promises, turn by turn.
 | 1 | Developer | Runs `pull`, or asks a question when there is no copy |
 | 2 | Sharedgraph | Finds the store |
 | 3 | Sharedgraph | Compares the published revision with the copy |
-| 4 | Store | Sends the one commit of the graph branch |
+| 4 | Store | Sends the files of the graph, or of each published branch |
 | 5 | Sharedgraph | Checks the metadata and the signature, and then the files |
 | 6 | Sharedgraph | Puts the graph in a new folder and points to it |
 

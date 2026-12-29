@@ -31,6 +31,10 @@ projects:
 
 | Key | Meaning |
 | --- | --- |
+| `layout` | Optional. `folders` keeps every graph in the branch `graphs`. Without it, a branch for each graph |
+| `owner` | Optional. `host/owner` of the store, from which the folders of projects are worked out. `init` and `migrate` write it |
+| `branches`, `projects.<name>.branches` | Optional. `protected` or a list of names and patterns. See [Protected branches](../guides/protected-branches.md) |
+| `maxBranches`, `projects.<name>.maxBranches` | Optional. Most branches with a graph for a project: 20, up to 100 |
 | `version` | Format of the file. It is `1` |
 | `defaults.engine` | Engine that builds the graphs: `graphify` or `codebase-memory-mcp`. See [Choose an engine](../guides/choose-an-engine.md) |
 | `defaults.model` | `none`, `local`, `gemini` or `claude`. See [Privacy and models](../guides/privacy-and-models.md) |
@@ -48,7 +52,7 @@ A new store starts with `graphify`, `none` and these exclusions: `*.svg`, `*.loc
 `package-lock.json`, `pnpm-lock.yaml`, `*.min.js`, `dist/**`, `build/**`. Unknown keys are errors.
 Commands that edit the file keep its comments and the order of its keys. Do not put passwords or
 tokens in a URL: use a Git credential helper or SSH. The
-[schemas](https://github.com/hector-ae21/ai_sharedgraph/tree/v1.0.1/schemas) folder holds a JSON
+[schemas](https://github.com/hector-ae21/ai_sharedgraph/tree/v1.1.0/schemas) folder holds a JSON
 Schema of the file.
 
 ## config.yml { #config-yml }

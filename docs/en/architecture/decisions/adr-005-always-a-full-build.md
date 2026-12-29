@@ -7,7 +7,7 @@ description: Sharedgraph does not use the incremental modes of an engine.
 
 | Attribute | Value |
 | --- | --- |
-| Status | In force in `1.0.1` |
+| Status | In force in `1.1.0` |
 | First version that shows it | `0.1.0`, released on 2026-12-27 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 | Reason | Stated in the [README](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/README.md#keeping-graphs-up-to-date) |
 

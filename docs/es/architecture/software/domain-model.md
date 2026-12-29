@@ -7,7 +7,7 @@ description: Las entidades de Sharedgraph 1.x, qué fichero contiene cada una y 
 
 <div class="site-diagram" role="region" aria-label="Diagrama UML de clases desplazable" tabindex="0" markdown>
 
-![La configuración de un almacén tiene proyectos y grupos; cada proyecto tiene como mucho un grafo, cuyos metadatos tiene también una copia local](../../../assets/diagrams/domain-model.svg){ width="482" height="889" }
+![La configuración de un almacén tiene proyectos y grupos; cada proyecto tiene un grafo por cada rama elegida, cuyos metadatos tiene también una copia local](../../../assets/diagrams/domain-model.svg){ width="483" height="938" }
 
 </div>
 
@@ -18,7 +18,7 @@ description: Las entidades de Sharedgraph 1.x, qué fichero contiene cada una y 
 | Entidad | Se guarda en |
 | --- | --- |
 | `StoreConfig`, `ProjectEntry`, `Group` | [`sharedgraph.yml`](../../reference/configuration.md#sharedgraph-yml), en `main` del almacén |
-| `StoredGraph` | La rama `graph/<name>` del almacén |
+| `StoredGraph` | Una carpeta de la rama `graphs` del almacén, o la rama `graph/<name>` |
 | `GraphMeta`, `GraphFile` | [`meta.json`](../../reference/graph-format.md#metajson), junto al grafo |
 | `LocalCopy` | Un puntero en la carpeta de Sharedgraph, junto a las copias del proyecto |
 | `UserConfig` | [`config.yml`](../../reference/configuration.md#config-yml), en la carpeta de Sharedgraph |
@@ -26,9 +26,10 @@ description: Las entidades de Sharedgraph 1.x, qué fichero contiene cada una y 
 
 ## Reglas { #rules }
 
-- Un almacén tiene como mucho un grafo por proyecto. Publicar lo sustituye.
-- Un grafo es de un commit. `commit` es el commit del proyecto, y `revision` el commit
-  que contiene el grafo en el almacén.
+- Un almacén tiene como mucho un grafo por proyecto y rama. Publicar lo sustituye. Un almacén sin
+  `layout` tiene uno por proyecto.
+- Un grafo es de un commit. `commit` es el commit del proyecto, y `revision` el árbol
+  de su carpeta en el almacén, o el commit de su rama. No es el commit del proyecto.
 - `meta.json` nombra los demás ficheros con su tamaño y su suma de comprobación. Por eso
   firmar un fichero los firma todos.
 - El nombre de un proyecto dentro de un almacén puede ser distinto del de su

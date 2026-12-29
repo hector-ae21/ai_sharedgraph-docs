@@ -7,7 +7,7 @@ description: The processes and data stores of Sharedgraph 1.x and what crosses b
 
 <div class="site-diagram" role="region" aria-label="Scrollable UML container diagram" tabindex="0" markdown>
 
-![The sharedgraph command, started directly, by a hook or by MCP, reads a clone, uses its home folder and an engine, and reaches a store](../../../assets/diagrams/container-view.svg){ width="713" height="626" }
+![The sharedgraph command, started directly, by a hook or by MCP, reads a clone, uses its home folder and an engine, and reaches a store](../../../assets/diagrams/container-view.svg){ width="821" height="617" }
 
 </div>
 
@@ -34,7 +34,8 @@ that a session started.
 | Clone to `sharedgraph` | File names, text and commits, read with Git |
 | `sharedgraph` to engine | A folder with the files of one commit, and the arguments |
 | Engine to `sharedgraph` | A graph file, and a report when there is one |
-| `sharedgraph` and store | One branch for each graph, with fetch and push |
+| `sharedgraph` and store | The branches `main` and `graphs`, with fetch and push; only the graphs it needs when the server allows partial clone |
+| `sharedgraph` to the API of the Git host | A request for the protected branches, with the credential Git has for that host |
 | `sharedgraph` to agent | Bounded text |
 
 ## The home folder

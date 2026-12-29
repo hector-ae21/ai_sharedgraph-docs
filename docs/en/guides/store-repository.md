@@ -10,21 +10,38 @@ of several projects.
 
 ## Layout
 
+A store created by 1.1.0 or later has `layout: folders` and two branches:
+
 | Branch | Content |
 | --- | --- |
 | `main` | `sharedgraph.yml`, a generated `README.md` and, with `init --ci`, the scheduled job |
-| `graph/<name>` | One commit without parent with `graph.json.gz`, `meta.json` and, when there are any, `report.md` and `meta.json.sig` |
+| `graphs` | One commit without parent with every graph, at `<project folder>/<branch folder>/`, and a short `README.md` |
 
-Each publication replaces the branch of the project with a new commit without
-parent. See [Configuration](../reference/configuration.md) for `sharedgraph.yml`
-and [Graph format](../reference/graph-format.md) for the files.
+A store created by 1.0 has a branch `graph/<name>` for each graph instead of `graphs`. It works
+as before until you [move it](move-to-one-branch.md).
+
+A graph folder holds `graph.json.gz`, `meta.json` and, when there are any, `report.md` and
+`meta.json.sig`.
+
+The **project folder** is the path of the project below the owner of the store, its groups
+included, ending in the name the store gives it: `app`, or `team/api`. A project of another owner
+or host uses `<host>/<owner>/.../<name>`. Every part is in lower case and valid on Windows.
+
+The **branch folder** is `@` and the branch name, with every byte outside
+`A-Z a-z 0-9 . _ + -` written as `~` and two hex digits: `@main`, `@release~2f1.0.0`. A branch
+with capitals ends in `^`, followed by a hex mask when not all its letters are capitals:
+`@MOODLE_405_STABLE^`.
+
+See [Configuration](../reference/configuration.md) for `sharedgraph.yml` and
+[Graph format](../reference/graph-format.md) for the files.
 
 ## How it is written
 
 Sharedgraph keeps a bare repository under `~/.sharedgraph/stores/` and writes with
 Git plumbing commands. It never creates a working tree. The push uses
 `--force-with-lease` with the revision it expects, so it cannot silently replace a
-publication that it has not seen.
+publication that it has not seen. In the branch `graphs` it replaces one folder, and tries again
+when someone else published another graph meanwhile.
 
 ## How it is read
 
@@ -39,8 +56,10 @@ publication that it has not seen.
 - Only the known file names, as ordinary files. No symbolic links.
 - The SHA-256 of every file.
 - The number of nodes and edges that `meta.json` states.
-- A store may hold 2000 graph branches, and a fetch may bring 64 MB for each branch it asks for
-  and 2 GB in all.
+- A store with folders may hold 5000 projects and 20,000 graphs. When the server does not allow
+  partial clone, a fetch may bring 1 GiB.
+- A store with a branch for each graph may hold 2000 of them, and a fetch may bring 64 MB for
+  each branch it asks for and 2 GB in all.
 
 It writes to a temporary directory and renames it at the end, so a half-downloaded
 graph is never used.

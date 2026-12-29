@@ -18,10 +18,11 @@ description: The words of the Sharedgraph architecture pages, each with one mean
 | Home folder | `~/.sharedgraph`, or the folder in `SHAREDGRAPH_HOME` |
 | Key of a project | `host/owner/name` in lower case, taken from its `origin` remote |
 | Lease | The revision a push expects to find. The server refuses the push when it finds another |
-| Listed branch | The branch whose graph the store keeps for a project |
+| Listed branch | The main branch of a project in the store. It always has a graph |
+| Selected branch | A branch that the store keeps a graph of: the listed one, and those that `branches` names |
 | Model policy | Which model may read the files of a project: `none`, `local`, `gemini` or `claude` |
 | Proven link | A use in another project that writes the full name of what it uses |
-| Revision | The commit that holds a graph in the store. It is not the commit of the project |
+| Revision | The tree or commit that holds a graph in the store. It is not the commit of the project |
 | Signer | A name with a public key that a user trusts |
 | Store | The Git repository that lists projects and holds their graphs |
 | Unresolved | A call that was found and could not be given to one definition |

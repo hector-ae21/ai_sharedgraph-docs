@@ -1,9 +1,41 @@
 ---
 title: Registro de cambios
-description: Cambios de cada versión de Sharedgraph, de la 0.1.0 a la 1.0.1.
+description: Cambios de cada versión de Sharedgraph, de la 0.1.0 a la 1.1.0.
 ---
 
 # Registro de cambios { #changelog }
+
+## 1.1.0 - 2026-12-29 { #110 }
+
+Un almacén puede guardar todos los grafos en una rama, y un grafo de cada rama protegida de un
+proyecto. Los almacenes creados con versiones anteriores siguen funcionando hasta que los
+[pases](../guides/move-to-one-branch.md).
+
+La 1.0.x no puede usar un almacén con `layout: folders`: lo rechaza con `config.invalid`,
+`sharedgraph.yml: unknown key "layout"`.
+
+### Añadido { #added-110 }
+
+- `layout: folders`: todos los grafos en la rama `graphs`, una carpeta por proyecto y rama.
+- `migrate`, que pasa un almacén sin construir ni firmar de nuevo.
+- `branches` y `maxBranches`: un [grafo de cada rama protegida](../guides/protected-branches.md),
+  o de las ramas que se indiquen por nombre o patrón.
+- `add --branches`, `sync --keep-removed`, `pull --branch` y `remove --branch`. Las respuestas
+  `--json` nombran la rama, y `sync` tiene los estados `removed` y `removable`.
+- Las consultas usan el grafo de la rama actual, o el de la publicada más cercana, y dicen cuál.
+- `directory/sharedgraph`: el plugin solo con la skill, sin el hook de sesión, para directorios de
+  plugins que no aceptan hooks.
+
+### Cambiado { #changed-110 }
+
+- `init` crea los almacenes nuevos con `layout: folders` y `branches: protected`. Su README lista
+  los proyectos y enlaza sus carpetas, sin commits ni recuentos.
+- `sync` escribe el README de un almacén una vez por ejecución.
+
+### Corregido { #fixed-110 }
+
+- Un push que un servidor rechaza con "unable to migrate objects to permanent storage" se intenta
+  de nuevo.
 
 ## 1.0.1 - 2026-12-28 { #101 }
 

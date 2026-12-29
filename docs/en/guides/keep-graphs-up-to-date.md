@@ -46,6 +46,9 @@ back.
 `sharedgraph sync <url>` does the same, and scheduled jobs use that form. A project whose
 model is `gemini` or `claude` is only built by `sync --yes`.
 
+In a store that keeps [more branches](protected-branches.md), `sync` does the same for each
+selected branch, and removes the graph of a branch that is gone or no longer selected.
+
 ## Publish again when the branch did not move
 
 A new engine version, model or exclusion takes effect when the branch next moves. To publish it
@@ -89,7 +92,7 @@ sharedgraph init https://github.com/acme/graphs.git --ci github
 ```text
 Already a store: using it for the projects of github.com/acme
 Wrote .github/workflows/sharedgraph.yml
-For private repositories, set SHAREDGRAPH_READ_TOKEN to a token that can only read them (repository secret)
+For private repositories, set SHAREDGRAPH_READ_TOKEN to a token that can only read them (fine-grained: Contents read) (repository secret)
 To sign the graphs, set the repository secret SHAREDGRAPH_SIGNING_KEY to an SSH private key without passphrase
 ```
 

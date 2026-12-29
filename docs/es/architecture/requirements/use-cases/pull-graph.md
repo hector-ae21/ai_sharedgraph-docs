@@ -37,7 +37,7 @@ Lo que promete `sharedgraph pull`, turno a turno.
 | 1 | Desarrollador | Ejecuta `pull`, o hace una pregunta cuando no hay copia |
 | 2 | Sharedgraph | Encuentra el almacén |
 | 3 | Sharedgraph | Compara la revisión publicada con la copia |
-| 4 | Almacén | Envía el único commit de la rama del grafo |
+| 4 | Almacén | Envía los ficheros del grafo, o de cada rama publicada |
 | 5 | Sharedgraph | Comprueba los metadatos y la firma, y después los ficheros |
 | 6 | Sharedgraph | Pone el grafo en una carpeta nueva y apunta a ella |
 

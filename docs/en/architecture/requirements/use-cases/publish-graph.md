@@ -35,15 +35,15 @@ What `sharedgraph publish` promises, turn by turn.
 | Turn | Party | Exchange |
 | --- | --- | --- |
 | 1 | Graph publisher | Runs `publish` |
-| 2 | Sharedgraph | Compares the branch of the graph with the listed branch |
+| 2 | Sharedgraph | Checks that the store lists or selects the branch of the graph |
 | 3 | Sharedgraph | Looks for secrets in the graph, the report and the metadata |
 | 4 | Sharedgraph | Signs the metadata when a key is set |
 | 5 | Sharedgraph | Reads what the store holds now and compares the commits |
-| 6 | Store | Takes the new commit only if the branch is still at the revision that was read |
+| 6 | Store | Takes the new commit only if the graph is still at the revision that was read |
 
 ## What `--force` changes
 
-`--force` publishes a graph from another branch, and over a newer one. It does not skip
+`--force` publishes a graph from a branch that is not selected, and over a newer one. It does not skip
 the secret scan, does not replace a graph of a newer format and does not skip the
 signature that a store requires.
 
@@ -51,7 +51,7 @@ signature that a store requires.
 
 | State | Description | Responsibility |
 | --- | --- | --- |
-| `Checking` | The last build is known | Refuse a graph of another branch |
+| `Checking` | The last build is known | Refuse a graph of a branch that is not selected |
 | `Scanning` | The bundle is read | Stop at any finding that is not allowed |
 | `Signing` | The metadata is signed | Stop when the store requires a signature and there is no key |
 | `Comparing` | The two graphs are compared | Keep a newer one |
@@ -80,6 +80,7 @@ A README that could not be updated is a warning. The graph is already published 
 - [Publishing and fetching](../../behavior/publishing-and-fetching.md),
   [the secret scan](../../behavior/the-secret-scan.md)
 - [ADR-004](../../decisions/adr-004-one-commit-without-history-per-graph.md),
+  [ADR-017](../../decisions/adr-017-every-graph-in-one-branch.md),
   [ADR-008](../../decisions/adr-008-scan-before-publishing.md)
 - Code:
   [`src/cli/commands/publish.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/cli/commands/publish.ts),

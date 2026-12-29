@@ -49,6 +49,8 @@ Los títulos de las pruebas están en la
 | BR-06 | UC-04 a UC-07 | [`src/storage/resolve.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/resolve.ts) | Probado |
 | BR-07 | UC-07 | [`src/sync/pull.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/pull.ts) | Probado |
 | BR-08 | UC-06 | [`src/sync/store.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/store.ts) | Probado |
+| BR-09 | UC-06 | [`src/sync/branches.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/branches.ts), [`src/sync/store.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/store.ts) | Probado |
+| BR-10 | UC-08 | [`src/sync/select.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/select.ts) | Probado |
 | SAF-01 | Todos | [`src/core/paths.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/core/paths.ts), [`src/core/exec.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/core/exec.ts) | Probado |
 | SAF-02 | UC-05, UC-06 | [`src/storage/git-store.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/git-store.ts) | Probado |
 | SAF-03 | UC-03 | [`src/storage/git-store.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/git-store.ts) | Probado |

@@ -7,7 +7,7 @@ description: Una publicación sustituye la rama de un grafo por un commit que no
 
 | Atributo | Valor |
 | --- | --- |
-| Estado | En vigor en `1.0.1` |
+| Estado | En vigor en `1.1.0` en los almacenes sin `layout`; en los demás la sustituye [ADR-017](adr-017-every-graph-in-one-branch.md) |
 | Primera versión que lo muestra | `0.1.0`, publicada el 2026-12-27 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 
 ## Contexto { #context }

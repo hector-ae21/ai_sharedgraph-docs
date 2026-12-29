@@ -46,6 +46,9 @@ retrocede.
 `sharedgraph sync <url>` hace lo mismo, y las tareas programadas usan esa forma. Un proyecto
 cuyo modelo es `gemini` o `claude` solo se construye con `sync --yes`.
 
+En un almacén que guarda [más ramas](protected-branches.md), `sync` hace lo mismo con cada rama
+elegida, y quita el grafo de una rama que ya no existe o que ha dejado de estar elegida.
+
 ## Publica de nuevo sin que la rama se haya movido { #publish-again-when-the-branch-did-not-move }
 
 Una versión nueva del motor, otro modelo o una exclusión nueva se aplican cuando la rama se
@@ -89,7 +92,7 @@ sharedgraph init https://github.com/acme/graphs.git --ci github
 ```text
 Already a store: using it for the projects of github.com/acme
 Wrote .github/workflows/sharedgraph.yml
-For private repositories, set SHAREDGRAPH_READ_TOKEN to a token that can only read them (repository secret)
+For private repositories, set SHAREDGRAPH_READ_TOKEN to a token that can only read them (fine-grained: Contents read) (repository secret)
 To sign the graphs, set the repository secret SHAREDGRAPH_SIGNING_KEY to an SSH private key without passphrase
 ```
 

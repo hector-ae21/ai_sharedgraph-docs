@@ -29,7 +29,7 @@ Dropping a version listed here needs a major version. A minor version may add so
 | Error codes | The codes of failures, such as `graph.missing`, those of `verify`, and `unexpected` |
 | `--json` answers | Keys, types and units. Sizes are in bytes and dates are ISO 8601; `ms`, `Usd` and `Days` in a key name its unit |
 | MCP | Tool names, their arguments and annotations, and the protocol revisions answered |
-| Files | `sharedgraph.yml`, `config.yml`, `meta.json`, `graph.json.gz`, the `build.json` of a measurement, the names of the files of a graph, the `graph/<project>` branches of a store and the JSON schemas |
+| Files | `sharedgraph.yml`, `config.yml`, `meta.json`, `graph.json.gz`, the `build.json` of a measurement, the names of the files of a graph, the branches of a store that hold graphs, the names of their folders and the JSON schemas |
 | Library | The names and types that `import ... from 'sharedgraph'` gives |
 | Environment | `SHAREDGRAPH_HOME`, `SHAREDGRAPH_SIGNING_KEY` and, in a scheduled job, `SHAREDGRAPH_READ_TOKEN`, `SHAREDGRAPH_STORE_TOKEN` and `SHAREDGRAPH_SIGNING_KEY` |
 | Coding agents | The command `hook session-start` and the MCP server entry that `setup` writes |
@@ -61,3 +61,7 @@ These numbers only change in a major version. A minor version may add an optiona
 `sharedgraph.yml` and `config.yml` refuse keys they do not know, so a file that uses a new key
 needs that minor version on every computer that reads it; the changelog says so when it happens.
 Every 1.x version reads what 0.1.0 and later wrote.
+
+The keys `layout`, `owner`, `branches` and `maxBranches` of `sharedgraph.yml` are new in 1.1.0.
+1.0.x refuses a file that has them, so update every computer before you
+[move a store](../guides/move-to-one-branch.md) or use a store that 1.1.0 created.

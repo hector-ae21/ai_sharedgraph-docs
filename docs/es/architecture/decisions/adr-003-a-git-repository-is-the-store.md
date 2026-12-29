@@ -7,7 +7,7 @@ description: Los grafos se comparten en un repositorio normal, sin un servidor n
 
 | Atributo | Valor |
 | --- | --- |
-| Estado | En vigor en `1.0.1` |
+| Estado | En vigor en `1.1.0` |
 | Primera versión que lo muestra | `0.1.0`, publicada el 2026-12-27 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 
 ## Contexto { #context }
@@ -18,7 +18,9 @@ leerlo. Quienes comparten código ya tienen las tres cosas para sus repositorios
 ## Decisión { #decision }
 
 Un almacén es un repositorio Git. Lista sus proyectos en `sharedgraph.yml` y contiene
-una rama para cada grafo. Sin otros ajustes, el almacén de un proyecto es el repositorio
+sus grafos, organizados como dice
+[ADR-004](adr-004-one-commit-without-history-per-graph.md) o
+[ADR-017](adr-017-every-graph-in-one-branch.md). Sin otros ajustes, el almacén de un proyecto es el repositorio
 `graphs` de su propietario.
 
 ## Consecuencias { #consequences }

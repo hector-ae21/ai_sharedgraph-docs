@@ -17,11 +17,12 @@ You need permission to push to the store. Run the command from a project of the 
 
     ```text
     Would remove shop from the list
-    Would delete the graph of shop
+    Would delete the graph of shop (main)
     ```
 
 2. Run `sharedgraph remove shop`. The project leaves the list and its groups, a group left empty
-   is dropped, and the branch `graph/shop` is deleted.
+   is dropped, and its graphs are deleted: the folder of each branch in `graphs`, or the branch
+   `graph/shop` in a store without `layout`.
 
 `--keep-graph` takes the project off the list and leaves the published graph in the store:
 
@@ -33,6 +34,11 @@ sharedgraph remove shop --keep-graph --dry-run
 Would remove shop from the list
 The graph of shop stays in the store
 ```
+
+## Delete the graph of one branch
+
+`remove <project> --branch <name>` deletes that graph and keeps the project listed. The next
+`sync` publishes it again while the store selects the branch.
 
 ## Remove copies and settings from this computer
 

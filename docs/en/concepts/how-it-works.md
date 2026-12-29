@@ -14,7 +14,7 @@ questions.
 | Piece | What it is |
 | --- | --- |
 | Project | A Git repository with an `origin` remote. Sharedgraph reads it and writes nothing in it |
-| Store | A Git repository that lists projects in `sharedgraph.yml` and keeps the latest graph of each |
+| Store | A Git repository that lists projects in `sharedgraph.yml` and keeps the latest graph of each project, and of each selected branch |
 | Home folder | `~/.sharedgraph` on each computer, with the local copies, the stores and the settings |
 
 ## Building
@@ -26,8 +26,9 @@ report are kept in the home folder. By default no model is involved.
 ## Sharing
 
 Publishing scans the graph for [secrets](../guides/secrets.md), signs it when a key is set and
-replaces the branch `graph/<name>` of the store with one commit without parent. A store keeps the
-latest graph of each project, with no history of earlier ones. Access to the store is the access
+replaces the folder of that graph in the branch `graphs` of the store, which is one commit
+without parent. A store keeps the latest graph of each project and
+[selected branch](../guides/protected-branches.md), with no history of earlier ones. Access to the store is the access
 to the graphs.
 
 `publish` shares what one computer built. `sync`, by hand or from a

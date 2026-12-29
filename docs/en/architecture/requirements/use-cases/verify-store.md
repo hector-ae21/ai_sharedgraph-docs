@@ -35,7 +35,7 @@ What `sharedgraph verify` promises, turn by turn.
 | Turn | Party | Exchange |
 | --- | --- | --- |
 | 1 | Store owner | Asks about the graph of a project, or about all with `--all` |
-| 2 | Sharedgraph | Reads the graph branches |
+| 2 | Sharedgraph | Reads the graphs of the store |
 | 3 | Sharedgraph | Fetches each graph into a temporary folder and checks it as `pull` does |
 | 4 | Sharedgraph | Checks the signature, the project it names and the secrets |
 
@@ -49,7 +49,7 @@ a problem, so one damaged graph does not hide another.
 
 | State | Description | Responsibility |
 | --- | --- | --- |
-| `Listing` | The branches are known | Include graphs that the store does not list |
+| `Listing` | The graphs are known | Include graphs that the store does not list |
 | `Checking` | A graph is fetched | Report the problem and go on |
 | `Judging` | Signature, place and secrets are checked | Name the signer, never the value of a secret |
 

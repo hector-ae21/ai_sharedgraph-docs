@@ -10,7 +10,10 @@ description: How graphs are laid out in a store, what happens when two people pu
 | Branch | Holds | Changes by |
 | --- | --- | --- |
 | `main` | `sharedgraph.yml`, a generated README and, optionally, the job | A new commit on top. Never forced |
-| `graph/<name>` | One commit without parent, with the files of the bundle | Replacing the commit |
+| `graphs` | One commit without parent, with a folder for each project and branch | Replacing the commit, one folder at a time |
+
+A store without `layout` has, instead of `graphs`, a branch `graph/<name>` for each graph, which
+is replaced as a whole.
 
 Sharedgraph writes with a bare repository in the home folder. It never makes a working
 tree of the store. The [store repository](../../guides/store-repository.md) guide
@@ -50,12 +53,16 @@ wins.
 [Open the PlantUML source](../../../assets/diagrams/sources/publish-race.puml)
 
 The push names the revision that was read. Git refuses it when the branch has moved, and
-Sharedgraph reads and compares again, at most four times. After that it fails with
-`store.conflict`.
+Sharedgraph reads and compares again. In the branch `graphs`, a push refused because another
+graph was published is tried again, waiting longer each time, while the folder of this graph is
+as expected. A graph that keeps changing fails with `store.conflict`. A push that the server
+could not take is tried again the same way.
 
 ## The README of a store
 
-After a graph is published, the table in the README is updated on `main`. That push is
+In a store without `layout`, after a graph is published the table in the README is updated on
+`main`, once for each run of `sync`. In a store with folders the README lists the projects and
+changes only with `sharedgraph.yml`. The rest of this section is about the first case. That push is
 not forced. When someone else was faster, it is made again on top of the new commit, at
 most five times. A failure is a warning, because the graph is already there.
 

@@ -80,6 +80,9 @@ plugins:
             "Secrets": "Secretos"
             "Signatures": "Firmas"
             "Update from 0.x": "Actualizar desde 0.x"
+            "Protected branches": "Ramas protegidas"
+            "Move a store to one branch": "Pasar un almacén a una sola rama"
+            "ADR-017: Every graph in one branch": "ADR-017: Todos los grafos en una rama"
             "Remove a project or a graph": "Quitar un proyecto o un grafo"
             "Concepts": "Conceptos"
             "How it works": "Cómo funciona"
@@ -231,6 +234,8 @@ nav:
       - Secrets: guides/secrets.md
       - Signatures: guides/signatures.md
       - Store repository: guides/store-repository.md
+      - Protected branches: guides/protected-branches.md
+      - Move a store to one branch: guides/move-to-one-branch.md
       - Which graph is used: guides/which-graph-is-used.md
       - Update from 0.x: guides/update-from-0x.md
       - Remove a project or a graph: guides/remove-a-project.md
@@ -310,6 +315,7 @@ nav:
               - "ADR-014: Change agent files so that it can be undone": architecture/decisions/adr-014-change-agent-files-reversibly.md
               - "ADR-015: Only proven links between projects are followed": architecture/decisions/adr-015-only-proven-links-are-followed.md
               - "ADR-016: A recorded public contract": architecture/decisions/adr-016-a-recorded-public-contract.md
+              - "ADR-017: Every graph in one branch": architecture/decisions/adr-017-every-graph-in-one-branch.md
           - Traceability matrix: architecture/verification/traceability-matrix.md
           - Risks and limits: architecture/verification/risks-and-limits.md
   - Measurements:

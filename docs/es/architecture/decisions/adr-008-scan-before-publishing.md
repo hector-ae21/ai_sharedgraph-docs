@@ -7,7 +7,7 @@ description: Un grafo con un hallazgo no sale del equipo, y los tokens conocidos
 
 | Atributo | Valor |
 | --- | --- |
-| Estado | En vigor en `1.0.1` |
+| Estado | En vigor en `1.1.0` |
 | Primera versión que lo muestra | `0.3.0`, publicada el 2026-12-28 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 
 ## Contexto { #context }

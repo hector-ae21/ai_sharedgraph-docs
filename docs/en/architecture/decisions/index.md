@@ -27,6 +27,7 @@ record says where. When it is not, the record gives only what follows.
 | [ADR-014](adr-014-change-agent-files-reversibly.md) | Change agent files so that it can be undone | `0.4.0` |
 | [ADR-015](adr-015-only-proven-links-are-followed.md) | Only proven links between projects are followed | `0.5.0` |
 | [ADR-016](adr-016-a-recorded-public-contract.md) | A recorded public contract | `1.0.0` |
+| [ADR-017](adr-017-every-graph-in-one-branch.md) | Every graph in one branch | `1.1.0` |
 
 ## Changing a decision
 

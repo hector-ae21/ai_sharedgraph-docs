@@ -14,7 +14,7 @@ repositorio le haga preguntas.
 | Pieza | Qué es |
 | --- | --- |
 | Proyecto | Un repositorio Git con un remoto `origin`. Sharedgraph lo lee y no escribe nada en él |
-| Almacén | Un repositorio Git que lista proyectos en `sharedgraph.yml` y guarda el último grafo de cada uno |
+| Almacén | Un repositorio Git que lista proyectos en `sharedgraph.yml` y guarda el último grafo de cada proyecto, y de cada rama elegida |
 | Carpeta de Sharedgraph | `~/.sharedgraph` en cada equipo, con las copias locales, los almacenes y los ajustes |
 
 ## Construir { #building }
@@ -27,8 +27,9 @@ modelo.
 ## Compartir { #sharing }
 
 Publicar escanea el grafo en busca de [secretos](../guides/secrets.md), lo firma cuando hay una
-clave y sustituye la rama `graph/<name>` del almacén por un commit sin padre. Un almacén guarda
-el último grafo de cada proyecto, sin historial de los anteriores. El acceso al almacén es el
+clave y sustituye la carpeta de ese grafo en la rama `graphs` del almacén, que es un commit sin
+padre. Un almacén guarda el último grafo de cada proyecto y
+[rama elegida](../guides/protected-branches.md), sin historial de los anteriores. El acceso al almacén es el
 acceso a los grafos.
 
 `publish` comparte lo que construyó un equipo. `sync`, a mano o desde una

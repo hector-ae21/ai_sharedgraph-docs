@@ -10,7 +10,10 @@ description: Cómo se disponen los grafos en un almacén, qué ocurre cuando dos
 | Rama | Contiene | Cambia con |
 | --- | --- | --- |
 | `main` | `sharedgraph.yml`, un README generado y, si se pidió, la tarea | Un commit nuevo encima. Nunca se fuerza |
-| `graph/<name>` | Un commit sin padre, con los ficheros del paquete | La sustitución del commit |
+| `graphs` | Un commit sin padre, con una carpeta por proyecto y rama | La sustitución del commit, una carpeta cada vez |
+
+Un almacén sin `layout` tiene, en lugar de `graphs`, una rama `graph/<name>` por cada grafo, que
+se sustituye entera.
 
 Sharedgraph escribe con un repositorio bare en su carpeta. Nunca crea un árbol de
 trabajo del almacén. La guía del
@@ -50,12 +53,16 @@ posterior.
 [Abrir el código PlantUML](../../../assets/diagrams/sources/publish-race.puml)
 
 El push nombra la revisión que se leyó. Git lo rechaza cuando la rama se ha movido, y
-Sharedgraph vuelve a leer y a comparar, como mucho cuatro veces. Después falla con
-`store.conflict`.
+Sharedgraph vuelve a leer y a comparar. En la rama `graphs`, un push rechazado porque se publicó
+otro grafo se intenta otra vez, esperando cada vez más, mientras la carpeta de este grafo esté
+como se esperaba. Un grafo que no deja de cambiar falla con `store.conflict`. Un push que el
+servidor no pudo aceptar se intenta de nuevo del mismo modo.
 
 ## El README de un almacén { #the-readme-of-a-store }
 
-Cuando se publica un grafo, se actualiza en `main` la tabla del README. Ese push no se
+En un almacén sin `layout`, cuando se publica un grafo se actualiza en `main` la tabla del README,
+una vez por cada ejecución de `sync`. En un almacén con carpetas el README lista los proyectos y
+solo cambia con `sharedgraph.yml`. El resto de este apartado trata del primer caso. Ese push no se
 fuerza. Cuando alguien fue más rápido, se repite encima del commit nuevo, como mucho
 cinco veces. Un fallo es un aviso, porque el grafo ya está allí.
 

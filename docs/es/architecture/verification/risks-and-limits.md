@@ -22,7 +22,7 @@ description: Lo que aún puede salir mal con un uso cuidadoso de Sharedgraph 1.x
 
 | ID | Límite | Efecto |
 | --- | --- | --- |
-| LIM-01 | Un almacén guarda solo el último grafo de cada proyecto | Uno anterior hay que construirlo otra vez. Consulta [ADR-004](../decisions/adr-004-one-commit-without-history-per-graph.md) |
+| LIM-01 | Un almacén guarda solo el último grafo de cada proyecto y rama | Uno anterior hay que construirlo otra vez. Consulta [ADR-004](../decisions/adr-004-one-commit-without-history-per-graph.md) |
 | LIM-02 | Cada construcción lee el commit entero | Un proyecto grande lleva tiempo, también tras un cambio pequeño. Consulta [ADR-005](../decisions/adr-005-always-a-full-build.md) |
 | LIM-03 | Sharedgraph lee nombres, importaciones y tipos declarados, y no ejecuta ni compila el código | Las llamadas por reflexión, de código generado o sobre un valor de tipo desconocido pueden faltar o quedar sin resolver |
 | LIM-04 | Los grafos contienen poco sobre otros proyectos | `impact --group` prueba usos en pocos lenguajes. Consulta la [guía](../../guides/groups-and-impact.md) |
@@ -33,6 +33,7 @@ description: Lo que aún puede salir mal con un uso cuidadoso de Sharedgraph 1.x
 | LIM-09 | Las pruebas usan repositorios Git en disco | No cubren el comportamiento de un servidor real, como sus límites para un push |
 | LIM-10 | `codebase-memory-mcp` solo se ha probado en Linux x86_64 | En otros sistemas puede fallar |
 | LIM-11 | Las vulnerabilidades de Git y de los motores quedan fuera del alcance | Mantenlos al día |
+| LIM-12 | Un almacén con carpetas admite 5000 proyectos y 20 000 grafos, y un proyecto 100 ramas con grafo | Usa varios almacenes, o elige menos ramas |
 
 Cuánto vale un grafo, y las preguntas en las que no ayuda, está en las
 [mediciones](../../measurements/index.md#where-it-does-not-help).

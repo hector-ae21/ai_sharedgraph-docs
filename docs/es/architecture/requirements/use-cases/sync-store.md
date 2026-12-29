@@ -1,6 +1,6 @@
 ---
 title: "UC-06 syncStore()"
-description: Especificación del caso de uso que publica el grafo de cada proyecto listado cuya rama se ha movido.
+description: Especificación del caso de uso que publica el grafo de cada proyecto listado y rama elegida que se haya movido.
 ---
 
 # UC-06 `syncStore()`
@@ -14,7 +14,7 @@ Lo que promete `sharedgraph sync`, turno a turno.
 | Identificador | UC-06 |
 | Nombre | `syncStore()` |
 | Actor principal | Tarea programada |
-| Objetivo | Que cada grafo de un almacén sea el de la punta de su rama |
+| Objetivo | Que cada grafo de un almacén sea el de la punta de su rama, y cada rama elegida tenga el suyo |
 | Precondición | El motor está instalado, y Git puede leer los proyectos y escribir en el almacén |
 | Poscondición de éxito | Cada proyecto elegido está en la punta de su rama |
 | Poscondición de fallo | Los proyectos que fallaron conservan el grafo que tenían |
@@ -36,7 +36,7 @@ Lo que promete `sharedgraph sync`, turno a turno.
 | --- | --- | --- |
 | 1 | Tarea programada | Nombra el almacén y, si quiere, algunos proyectos |
 | 2 | Sharedgraph | Lee la lista y los grafos publicados |
-| 3 | Sharedgraph | Pregunta a cada proyecto por el commit de su rama, y deja los que no se han movido |
+| 3 | Sharedgraph | Pregunta a cada proyecto por el commit de sus ramas elegidas, y deja las que no se han movido |
 | 4 | Sharedgraph | Hace en su carpeta una copia superficial de un proyecto que se ha movido |
 | 5 | Motor | Construye el grafo desde la exportación de ese commit |
 | 6 | Sharedgraph | Lo escanea, lo firma y lo publica, y lista qué ha pasado con cada proyecto |
@@ -49,6 +49,12 @@ Lo que promete `sharedgraph sync`, turno a turno.
 
 Una versión nueva del motor, un modelo o una exclusión no cuentan. `--full` publica de
 nuevo todos los proyectos elegidos.
+
+## Ramas que ya no están { #branches-that-are-gone }
+
+En un almacén con carpetas, el grafo de una rama que ya no existe o que ha dejado de estar elegida
+se quita, solo cuando la lista de ramas se leyó entera. Con `--keep-removed` no se quita nada, y
+la rama listada nunca se quita.
 
 ## Un fallo no detiene a los demás { #one-failure-does-not-stop-the-others }
 
