@@ -68,7 +68,7 @@ menos, o que acertó menos preguntas. Entre paréntesis, el intervalo del 95 % s
 - **Los proyectos pequeños ganan menos.** Los tokens totales cambian -17 % con Haiku en los pequeños y -32 % con Haiku y -38 % con Sonnet en los grandes.
 - **Respuestas totalmente correctas:** express con Haiku tuvo 27/30 con Sharedgraph y 28/30 sin grafo.
 - **Respuestas totalmente correctas:** hugo con Haiku tuvo 26/30 con Sharedgraph y 29/30 sin grafo.
-- **Hugo con Haiku**, respuestas leídas a mano. `hugo-01` omitió la misma llamada,
+- **Hugo con Haiku**, respuestas revisadas una a una. `hugo-01` omitió la misma llamada,
   `OpenFilesForWriting`, en 3 de 5 rondas, y `hugo-03` terminó con una respuesta vacía
   en 1 de 5.
 - **Ejecuciones en las que el agente no llamó al comando.** El agente decide si llama a
@@ -106,11 +106,12 @@ Donde graphify usado directamente lo hizo mejor que Sharedgraph:
 
 ## Límites { #limits }
 
-- Las preguntas se escribieron para esta medición, por los autores de la herramienta, con la prueba de
-  cada respuesta anotada en los ficheros de preguntas. Son pocas, y tratan de quién llama, a qué se
-  llama, impacto, recorridos, ubicaciones y ausencias, que no es todo lo que se le pregunta a un agente.
+- Las preguntas se escribieron para esta medición, como parte del desarrollo de Sharedgraph, con la
+  prueba de cada respuesta anotada en los ficheros de preguntas. Son pocas, y tratan de quién llama, a
+  qué se llama, impacto, recorridos, ubicaciones y ausencias, que no es todo lo que se le pregunta a un
+  agente.
 - Pocos proyectos y lenguajes; otro proyecto puede comportarse de otra forma. Uno de ellos, octoform,
-  es del mismo autor que la herramienta.
+  también es mío.
 - Los intervalos dicen cuánto depende el resultado de qué preguntas salieron de estas. No dicen nada
   de otros proyectos ni de otros tipos de pregunta.
 - El coste es el que indicó Claude Code en cada ejecución. Depende de lo que ya hubiera en la caché de
