@@ -121,5 +121,5 @@ Where graphify used directly did better than Sharedgraph:
 
 The runs, the questions, the statistics and the programs that compute them are in the
 `benchmark` folder of
-[hector-ae21/ai_sharedgraph](https://github.com/hector-ae21/ai_sharedgraph/tree/v1.2.0/benchmark). The
+[hector-ae21/ai_sharedgraph](https://github.com/hector-ae21/ai_sharedgraph/tree/v1.3.0/benchmark). The
 [method](method.md) says how the runs were made and how to repeat them.

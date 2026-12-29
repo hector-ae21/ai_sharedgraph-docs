@@ -37,6 +37,10 @@ named `sharedgraph` that points somewhere else. The message says how to remove i
 
 Update the plugin from `/plugin` when you update Sharedgraph.
 
+The hook is a script that runs with `node`. If you installed Sharedgraph without Node.js, the
+skill works, but Claude Code is not told about the graph when a session starts until Node.js is
+on `PATH`.
+
 ## Remove it
 
 ```console

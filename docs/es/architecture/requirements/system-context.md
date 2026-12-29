@@ -22,7 +22,8 @@ description: Quién inicia Sharedgraph, a través de qué interfaz, y qué lee, 
 | Almacén | Un repositorio Git. Lo lee quien pregunta y lo escribe quien publica. |
 | Repositorios de los proyectos | Los contacta `sync`, que los copia, y `add`, que pregunta por la rama por defecto. |
 | Modelo | Lo contacta el motor, nunca Sharedgraph, y solo cuando lo permite la [política de modelos](../../guides/privacy-and-models.md). |
-| Registro de npm | Distribuye el paquete. No se contacta con él en tiempo de ejecución. |
+| Registro de npm, releases de GitHub y registros de imágenes | Distribuyen el programa. No se contactan al ejecutar. |
+| Registro MCP | Lista el servidor MCP. No se contacta al ejecutar. |
 
 ## Interfaces { #interfaces }
 

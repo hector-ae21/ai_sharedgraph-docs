@@ -7,7 +7,7 @@ description: El hook responde con lo que hay en el equipo, y una actualización 
 
 | Atributo | Valor |
 | --- | --- |
-| Estado | En vigor en `1.2.0` |
+| Estado | En vigor en `1.3.0` |
 | Primera versión que lo muestra | `0.1.0`, publicada el 2026-12-27 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)); las esperas tras un fallo desde `0.2.0` |
 
 ## Contexto { #context }
@@ -31,17 +31,13 @@ intento espera una hora, y después un día.
 
 ## Evidencia { #evidence }
 
--
-  [`src/agents/session.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/agents/session.ts),
+- [`src/agents/session.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/agents/session.ts),
   [`src/agents/refresh.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/agents/refresh.ts),
   [`src/core/backoff.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/core/backoff.ts),
   [`hooks/hooks.json`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/hooks/hooks.json)
--
-  [`main.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/main.test.ts):
+- [`main.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/main.test.ts):
   "the hook exits 0 and prints nothing when something is wrong"
--
-  [`session.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/agents/session.test.ts):
+- [`session.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/agents/session.test.ts):
   "without a graph nothing is said, and a project without a copy is fetched"
--
-  [`backoff.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/core/backoff.test.ts):
+- [`backoff.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/core/backoff.test.ts):
   "a failed refresh waits an hour, then a day, and a success ends the wait"

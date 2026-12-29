@@ -66,27 +66,20 @@ cambiaron, confirmados o no. Esos ficheros se leen como texto y no del grafo.
 
 ## Evidencia { #evidence }
 
--
-  [`src/storage/resolve.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/resolve.ts),
+- [`src/storage/resolve.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/resolve.ts),
   [`src/storage/not-found.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/not-found.ts),
   [`src/sync/pull.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/pull.ts),
   [`src/sync/local.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/local.ts),
   [`src/cli/commands/status.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/cli/commands/status.ts)
--
-  [`git-store.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/git-store.test.ts):
+- [`git-store.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/git-store.test.ts):
   "the store of a project comes from config.yml or the graphs repository"
--
-  [`git-store.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/git-store.test.ts):
+- [`git-store.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/git-store.test.ts):
   "the store is looked for over the protocol of the project remote first"
--
-  [`work.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/work.test.ts):
+- [`work.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/work.test.ts):
   "a local build stays until the store has a graph that it does not include"
--
-  [`defects.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/defects.test.ts):
+- [`defects.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/defects.test.ts):
   "the graph built here and then published is not fetched again"
--
-  [`calls.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/calls.test.ts):
+- [`calls.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/calls.test.ts):
   "files changed since the graph are read from the text and the answer says how far behind"
--
-  [`usability.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/usability.test.ts):
+- [`usability.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/usability.test.ts):
   "status with no graph names the one next step"

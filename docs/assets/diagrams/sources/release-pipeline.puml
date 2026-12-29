@@ -8,15 +8,21 @@ component "ci.yml\nsystems and versions of Node.js,\ncoverage, oldest Git" as CI
 component "ci.yml on push\nchecks metadata, creates the tag" as Tag
 component "release.yml: validate\ntag, branch, version" as Validate
 component "release.yml: build\ndist without publish rights" as Build
+component "release.yml: executables\nsix systems, built and tried" as Executables
 component "release.yml: publish\nOIDC, no stored token" as Publish
+component "release.yml: image\nand MCP registry" as Channels
 cloud "npm\nwith provenance" as Npm
-cloud "GitHub Release\nnotes, schemas, checksums" as Release
+cloud "GitHub Release\nnotes, schemas,\nexecutables, checksums" as Release
+cloud "GHCR, Docker Hub\nand MCP registry" as Registries
 
 PR --> CI
 CI --> Tag : merged
 Tag -right-> Validate : dispatches
 Validate --> Build
-Build --> Publish
+Build --> Executables
+Executables --> Publish
 Publish --> Npm
 Publish --> Release
+Publish -right-> Channels
+Channels --> Registries
 @enduml

@@ -37,6 +37,10 @@ O escribe esto en Claude Code:
 
 Actualiza el plugin desde `/plugin` cuando actualices Sharedgraph.
 
+El hook es un script que se ejecuta con `node`. Si instalaste Sharedgraph sin Node.js, la skill
+funciona, pero a Claude Code no se le avisa del grafo al empezar una sesión hasta que Node.js esté
+en el `PATH`.
+
 ## Quítalo { #remove-it }
 
 ```console

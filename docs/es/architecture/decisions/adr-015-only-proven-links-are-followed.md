@@ -7,7 +7,7 @@ description: Un uso en otro proyecto cuenta como afectado solo cuando el grafo e
 
 | Atributo | Valor |
 | --- | --- |
-| Estado | En vigor en `1.2.0` |
+| Estado | En vigor en `1.3.0` |
 | Primera versión que lo muestra | `0.5.0`, publicada el 2026-12-28 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 
 ## Contexto { #context }
@@ -33,12 +33,9 @@ sigue. Un fichero que importa un paquete se lista sin nombres.
 
 ## Evidencia { #evidence }
 
--
-  [`src/query/links.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/query/links.ts),
+- [`src/query/links.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/query/links.ts),
   [`src/query/impact.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/query/impact.ts)
--
-  [`impact.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/impact.test.ts):
+- [`impact.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/impact.test.ts):
   "the same name alone stays apart, is not followed, and package imports are said"
--
-  [`impact.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/impact.test.ts):
+- [`impact.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/impact.test.ts):
   "a PHP class imported under a prefix of the project is proven and followed"

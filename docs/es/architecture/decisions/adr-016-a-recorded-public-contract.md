@@ -7,7 +7,7 @@ description: Lo que 1.x promete conservar es un fichero, y una prueba falla cuan
 
 | Atributo | Valor |
 | --- | --- |
-| Estado | En vigor en `1.2.0` |
+| Estado | En vigor en `1.3.0` |
 | Primera versión que lo muestra | `1.0.0`, publicada el 2026-12-28 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 
 ## Contexto { #context }
@@ -34,16 +34,12 @@ pruebas leen además ficheros de cada versión anterior a `1.0`.
 
 ## Evidencia { #evidence }
 
--
-  [`test/contract/contract.json`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/contract/contract.json),
+- [`test/contract/contract.json`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/contract/contract.json),
   [`docs/compatibility.md`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/docs/compatibility.md),
   [`src/core/config.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/core/config.ts)
--
-  [`contract.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/contract/contract.test.ts):
+- [`contract.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/contract/contract.test.ts):
   "the public contract is the reviewed one"
--
-  [`contract.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/contract/contract.test.ts):
+- [`contract.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/contract/contract.test.ts):
   "a change says what changed and the version step it needs"
--
-  [`migration.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/migration/migration.test.ts):
+- [`migration.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/migration/migration.test.ts):
   "there are fixtures of every version before 1.0"

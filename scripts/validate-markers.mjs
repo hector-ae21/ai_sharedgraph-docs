@@ -20,6 +20,38 @@ export function findMarkers(pages) {
 }
 
 /**
+ * Lists the list markers that stand alone on a line, outside front matter and
+ * fenced code. The site renderer does not join them with the text below: it shows
+ * a literal marker or turns the line above into a heading.
+ *
+ * @param {Map<string, string>} pages Sources keyed by page.
+ * @returns {string[]} One `page:line` for each bare marker.
+ */
+export function findBareListMarkers(pages) {
+  return [...pages].flatMap(([page, source]) => {
+    const lines = source.split(/\r?\n/u);
+    const found = [];
+    let front = lines[0] === '---';
+    let fence = '';
+    for (const [index, line] of lines.entries()) {
+      if (front) {
+        front = index === 0 || line !== '---';
+        continue;
+      }
+      const mark = /^\s*(`{3,}|~{3,})/u.exec(line)?.[1] ?? '';
+      if (fence) {
+        if (mark.startsWith(fence) && line.trim() === mark) fence = '';
+      } else if (mark) {
+        fence = mark;
+      } else if (/^\s*(?:[-*+]|\d+\.)\s*$/u.test(line)) {
+        found.push(`${page}:${index + 1}`);
+      }
+    }
+    return found;
+  });
+}
+
+/**
  * Checks the pages for markers. A release build does not accept any.
  *
  * @param {Map<string, string>} pages Sources keyed by page.
@@ -40,6 +72,8 @@ async function main() {
   for (const path of (await readdir(docs, { recursive: true })).sort()) {
     if (path.endsWith('.md')) pages.set(path.replaceAll('\\', '/'), await readFile(resolve(docs, path), 'utf8'));
   }
+  const bare = findBareListMarkers(pages);
+  if (bare.length) throw new Error(`List markers without text on their line:\n${bare.join('\n')}`);
   const markers = validateMarkers(pages, process.argv.includes('--release'));
   console.log(markers.length
     ? `${markers.length} ${MARKER} markers left, accepted outside a release:\n${markers.join('\n')}`

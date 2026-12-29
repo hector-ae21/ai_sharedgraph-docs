@@ -7,7 +7,7 @@ description: An answer uses the graph of a commit and the files as they are now.
 
 | Attribute | Value |
 | --- | --- |
-| Status | In force in `1.2.0` |
+| Status | In force in `1.3.0` |
 | First version that shows it | `0.1.0`, released on 2026-12-27 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 
 ## Context
@@ -34,13 +34,10 @@ it is listed as unresolved.
 
 ## Evidence
 
--
-  [`src/query/search.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/query/search.ts),
+- [`src/query/search.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/query/search.ts),
   [`src/query/assign.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/query/assign.ts),
   [`src/query/source.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/query/source.ts)
--
-  [`calls.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/calls.test.ts):
+- [`calls.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/calls.test.ts):
   "callers joins the graph with the text and leaves out comments, strings and tests"
--
-  [`calls.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/calls.test.ts):
+- [`calls.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/calls.test.ts):
   "files changed since the graph are read from the text and the answer says how far behind"

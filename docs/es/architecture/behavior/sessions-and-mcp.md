@@ -63,33 +63,24 @@ el siguiente se responde como siempre. Los argumentos de cada herramienta están
 
 ## Evidencia { #evidence }
 
--
-  [`hooks/session-start.mjs`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/hooks/session-start.mjs),
+- [`hooks/session-start.mjs`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/hooks/session-start.mjs),
   [`src/agents/session.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/agents/session.ts),
   [`src/core/backoff.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/core/backoff.ts),
   [`src/mcp/server.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/mcp/server.ts),
   [`src/mcp/folder.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/mcp/folder.ts)
--
-  [`session.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/agents/session.test.ts):
+- [`session.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/agents/session.test.ts):
   "at most six lines say which graph exists and how to query it"
--
-  [`session.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/agents/session.test.ts):
+- [`session.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/agents/session.test.ts):
   "a copy checked more than an hour ago is updated in the background"
--
-  [`plugin.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/agents/plugin.test.ts):
+- [`plugin.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/agents/plugin.test.ts):
   "the hook prints at most six lines of the command, and nothing when it fails"
--
-  [`backoff.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/core/backoff.test.ts):
+- [`backoff.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/core/backoff.test.ts):
   "a failed refresh waits an hour, then a day, and a success ends the wait"
--
-  [`hardening.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/hardening.test.ts):
+- [`hardening.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/hardening.test.ts):
   "a refresh that dies counts as failed"
--
-  [`server.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/mcp/server.test.ts):
+- [`server.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/mcp/server.test.ts):
   "the tools answer as the commands do"
--
-  [`server.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/mcp/server.test.ts):
+- [`server.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/mcp/server.test.ts):
   "the folder comes from cwd, then the roots of the client, then the server"
--
-  [`server.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/mcp/server.test.ts):
+- [`server.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/mcp/server.test.ts):
   "malformed input gets an error and the server goes on"

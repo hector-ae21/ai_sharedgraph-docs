@@ -1,9 +1,30 @@
 ---
 title: Registro de cambios
-description: Cambios de cada versión de Sharedgraph, de la 0.1.0 a la 1.2.0.
+description: Cambios de cada versión de Sharedgraph, de la 0.1.0 a la 1.3.0.
 ---
 
 # Registro de cambios { #changelog }
+
+## 1.3.0 - 2026-12-29 { #130 }
+
+### Añadido { #added-130 }
+
+- Un [ejecutable único](../getting-started/installation.md) para Linux, macOS y Windows, en x64 y
+  arm64, adjunto a cada release de GitHub. No necesita Node.js.
+- Una imagen de contenedor, `ghcr.io/hector-ae21/sharedgraph` y `hectorarrechea/sharedgraph` en
+  Docker Hub, para consultar grafos y ofrecerlos por MCP.
+- El servidor MCP figura en el registro MCP como
+  [`io.github.hector-ae21/sharedgraph`](../reference/mcp-tools.md#mcp-registry).
+
+### Cambiado { #changed-130 }
+
+- `directory/sharedgraph` solo contiene las consultas: publicar y comprobar un almacén quedan para
+  la edición completa.
+
+### Corregido { #fixed-130 }
+
+- Un lector que cierra antes la tubería, como hace `head`, ya no termina el comando con una traza
+  de `EPIPE`.
 
 ## 1.2.0 - 2026-12-29 { #120 }
 

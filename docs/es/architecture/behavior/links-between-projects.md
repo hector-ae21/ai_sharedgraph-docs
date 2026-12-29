@@ -43,23 +43,17 @@ rechaza, se nombra con su código. La respuesta sigue con el resto.
 
 ## Evidencia { #evidence }
 
--
-  [`src/query/links.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/query/links.ts),
+- [`src/query/links.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/query/links.ts),
   [`src/query/impact.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/query/impact.ts),
   [`src/sync/packages.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/packages.ts),
   [`src/cli/commands/query.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/cli/commands/query.ts)
--
-  [`impact.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/impact.test.ts):
+- [`impact.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/impact.test.ts):
   "a PHP class imported under a prefix of the project is proven and followed"
--
-  [`impact.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/impact.test.ts):
+- [`impact.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/impact.test.ts):
   "a Java class and a Rust use path are proven, through callers too"
--
-  [`impact.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/impact.test.ts):
+- [`impact.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/query/impact.test.ts):
   "the same name alone stays apart, is not followed, and package imports are said"
--
-  [`impact.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/impact.test.ts):
+- [`impact.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/impact.test.ts):
   "impact reads the other projects of a group and goes on without the missing"
--
-  [`impact.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/impact.test.ts):
+- [`impact.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/impact.test.ts):
   "a graph the signature policy refuses is named and not used"

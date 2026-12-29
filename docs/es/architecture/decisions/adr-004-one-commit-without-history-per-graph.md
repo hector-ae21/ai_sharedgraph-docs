@@ -7,7 +7,7 @@ description: Una publicación sustituye la rama de un grafo por un commit que no
 
 | Atributo | Valor |
 | --- | --- |
-| Estado | En vigor en `1.2.0` en los almacenes sin `layout`; en los demás la sustituye [ADR-017](adr-017-every-graph-in-one-branch.md) |
+| Estado | En vigor en `1.3.0` en los almacenes sin `layout`; en los demás la sustituye [ADR-017](adr-017-every-graph-in-one-branch.md) |
 | Primera versión que lo muestra | `0.1.0`, publicada el 2026-12-27 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 
 ## Contexto { #context }
@@ -34,15 +34,11 @@ con un push que nombra la revisión que espera encontrar.
 
 ## Evidencia { #evidence }
 
--
-  [`src/storage/git-store.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/git-store.ts),
+- [`src/storage/git-store.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/git-store.ts),
   [`src/sync/publish.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/publish.ts)
--
-  [`sync.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts):
+- [`sync.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts):
   "a publication over an unexpected revision is a conflict"
--
-  [`sync.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts):
+- [`sync.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts):
   "two publishers at once leave the newer graph"
--
-  [`content.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/content.test.ts):
+- [`content.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/content.test.ts):
   "a graph branch is fetched without its history"

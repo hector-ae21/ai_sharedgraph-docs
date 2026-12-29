@@ -51,7 +51,7 @@ What a graph is worth to an agent, and where it does not help, is in the
 
 ## Constraints
 
-- Node.js 24 or newer and Git 2.38 or newer. See
+- Git 2.38 or newer, and Node.js 24 or newer for the npm package. See
   [compatibility](../../reference/compatibility.md).
 - An engine only where graphs are built.
 - One runtime dependency, `yaml`. See

@@ -7,7 +7,7 @@ description: El motor lee un archivo de un commit y nunca el árbol de trabajo d
 
 | Atributo | Valor |
 | --- | --- |
-| Estado | En vigor en `1.2.0` |
+| Estado | En vigor en `1.3.0` |
 | Primera versión que lo muestra | `0.1.0`, publicada el 2026-12-27 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 
 ## Contexto { #context }
@@ -33,15 +33,11 @@ del repositorio, y da esa carpeta al motor.
 
 ## Evidencia { #evidence }
 
--
-  [`src/sync/build.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/build.ts),
+- [`src/sync/build.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/build.ts),
   [`src/sync/tar.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/tar.ts)
--
-  [`sync.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts):
+- [`sync.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts):
   "a build exports the commit and leaves the project as it was"
--
-  [`sync.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts):
+- [`sync.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts):
   "the same graph gives the same checksum"
--
-  [`content.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/content.test.ts):
+- [`content.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/content.test.ts):
   "a build never runs a filter of the repository"

@@ -7,7 +7,7 @@ description: Un motor es un programa aparte detrás de una interfaz pequeña, y 
 
 | Atributo | Valor |
 | --- | --- |
-| Estado | En vigor en `1.2.0` |
+| Estado | En vigor en `1.3.0` |
 | Primera versión que lo muestra | `0.6.0`, publicada el 2026-12-28 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 
 ## Contexto { #context }
@@ -33,14 +33,11 @@ Una batería de pruebas comprueba cada adaptador. Se rechaza una versión que no
 
 ## Evidencia { #evidence }
 
--
-  [`src/types/engine.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/types/engine.ts),
+- [`src/types/engine.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/types/engine.ts),
   [`src/engines/index.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/engines/index.ts),
   [`docs/adding-an-engine.md`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/docs/adding-an-engine.md),
   [`test/engines/contract.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/engines/contract.ts)
--
-  [`graphify.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/engines/graphify.test.ts):
+- [`graphify.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/engines/graphify.test.ts):
   "other models and versions are refused"
--
-  [`codebase-memory.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/engines/codebase-memory.test.ts):
+- [`codebase-memory.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/engines/codebase-memory.test.ts):
   "it is chosen by its id, and no other version is taken"

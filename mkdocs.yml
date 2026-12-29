@@ -76,6 +76,7 @@ plugins:
             "Static page of a store": "Página estática de un almacén"
             "Coding agents": "Agentes de programación"
             "Claude Code": "Claude Code"
+            "Visual Studio Code": "Visual Studio Code"
             "Choose an engine": "Elegir un motor"
             "Secrets": "Secretos"
             "Signatures": "Firmas"
@@ -229,6 +230,7 @@ nav:
       - Static page of a store: guides/static-site.md
       - Coding agents: guides/coding-agents.md
       - Claude Code: guides/claude-code.md
+      - Visual Studio Code: guides/vs-code.md
       - Choose an engine: guides/choose-an-engine.md
       - Privacy and models: guides/privacy-and-models.md
       - Secrets: guides/secrets.md

@@ -52,7 +52,7 @@ Cuánto vale un grafo para un agente, y dónde no ayuda, está en las
 
 ## Restricciones { #constraints }
 
-- Node.js 24 o posterior y Git 2.38 o posterior. Consulta
+- Git 2.38 o posterior, y Node.js 24 o posterior para el paquete de npm. Consulta
   [compatibilidad](../../reference/compatibility.md).
 - Un motor, solo donde se construyen grafos.
 - Una sola dependencia en ejecución, `yaml`. Consulta

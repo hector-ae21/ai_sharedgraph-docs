@@ -22,7 +22,8 @@ description: Who starts Sharedgraph, through which interface, and what it reads,
 | Store | A Git repository. Read by everyone who asks, written by those who publish. |
 | Repositories of the projects | Contacted by `sync`, which copies them, and by `add`, which asks for the default branch. |
 | Model | Contacted by the engine, never by Sharedgraph, and only when the [model policy](../../guides/privacy-and-models.md) allows it. |
-| npm registry | Distributes the package. It is not contacted at run time. |
+| npm registry, GitHub releases and image registries | Distribute the program. They are not contacted at run time. |
+| MCP registry | Lists the MCP server. It is not contacted at run time. |
 
 ## Interfaces
 

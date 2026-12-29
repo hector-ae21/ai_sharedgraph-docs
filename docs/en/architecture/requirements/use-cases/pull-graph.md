@@ -75,8 +75,7 @@ inside another one. One failure is listed and does not stop the rest.
 
 ## References
 
--
-  [Publishing and fetching](../../behavior/publishing-and-fetching.md#what-is-checked-on-the-way-in)
+- [Publishing and fetching](../../behavior/publishing-and-fetching.md#what-is-checked-on-the-way-in)
 - [The copy that answers](../../behavior/the-copy-that-answers.md)
 - Code:
   [`src/cli/commands/pull.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/cli/commands/pull.ts),

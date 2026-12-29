@@ -51,7 +51,7 @@ loadConfig src/config.js:6
 <div class="site-facts" markdown>
 
 <div markdown>**Apache-2.0**<span markdown>Licencia de la herramienta</span></div>
-<div markdown>**Node.js 24+**<span markdown>Entorno de ejecución</span></div>
+<div markdown>**Node.js 24+**<span markdown>Para el paquete de npm</span></div>
 <div markdown>**Solo Git**<span markdown>Los grafos se guardan en un repositorio</span></div>
 <div markdown>**1.x**<span markdown>Línea documentada</span></div>
 

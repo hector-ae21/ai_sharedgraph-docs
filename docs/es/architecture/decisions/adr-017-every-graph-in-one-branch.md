@@ -7,7 +7,7 @@ description: Un almacén guarda todos sus grafos en una rama sin historial, con 
 
 | Atributo | Valor |
 | --- | --- |
-| Estado | En vigor en `1.2.0` |
+| Estado | En vigor en `1.3.0` |
 | Primera versión que lo muestra | `1.1.0` ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 | Sustituye | [ADR-004](adr-004-one-commit-without-history-per-graph.md), en los almacenes con `layout: folders` |
 
@@ -36,13 +36,9 @@ vuelve a leer la rama y, mientras su carpeta esté como esperaba, lo intenta otr
 
 ## Evidencia { #evidence }
 
--
-  [`src/storage/folders.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/folders.ts),
+- [`src/storage/folders.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/folders.ts),
   [`src/storage/layout.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/layout.ts),
   [`src/storage/migrate.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/migrate.ts)
--
-  [`folders.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/folders.test.ts): "publishers in two processes all succeed"
--
-  [`folders.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/folders.test.ts): "one folder of a store of 200 projects is pushed without the others"
--
-  [`migrate.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/migrate.test.ts): "a store is moved to folders byte for byte, once"
+- [`folders.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/folders.test.ts): "publishers in two processes all succeed"
+- [`folders.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/folders.test.ts): "one folder of a store of 200 projects is pushed without the others"
+- [`migrate.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/migrate.test.ts): "a store is moved to folders byte for byte, once"

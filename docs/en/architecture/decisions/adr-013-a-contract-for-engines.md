@@ -7,7 +7,7 @@ description: An engine is a separate program behind a small interface, and only 
 
 | Attribute | Value |
 | --- | --- |
-| Status | In force in `1.2.0` |
+| Status | In force in `1.3.0` |
 | First version that shows it | `0.6.0`, released on 2026-12-28 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 
 ## Context
@@ -33,14 +33,11 @@ tests checks each adapter. A version that was not tried is refused.
 
 ## Evidence
 
--
-  [`src/types/engine.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/types/engine.ts),
+- [`src/types/engine.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/types/engine.ts),
   [`src/engines/index.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/engines/index.ts),
   [`docs/adding-an-engine.md`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/docs/adding-an-engine.md),
   [`test/engines/contract.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/engines/contract.ts)
--
-  [`graphify.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/engines/graphify.test.ts):
+- [`graphify.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/engines/graphify.test.ts):
   "other models and versions are refused"
--
-  [`codebase-memory.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/engines/codebase-memory.test.ts):
+- [`codebase-memory.test.ts`](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/engines/codebase-memory.test.ts):
   "it is chosen by its id, and no other version is taken"
