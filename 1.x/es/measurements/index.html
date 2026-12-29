@@ -4339,7 +4339,7 @@ menos, o que acertó menos preguntas. Entre paréntesis, el intervalo del 95 % s
 <li><strong>Los proyectos pequeños ganan menos.</strong> Los tokens totales cambian -17 % con Haiku en los pequeños y -32 % con Haiku y -38 % con Sonnet en los grandes.</li>
 <li><strong>Respuestas totalmente correctas:</strong> express con Haiku tuvo 27/30 con Sharedgraph y 28/30 sin grafo.</li>
 <li><strong>Respuestas totalmente correctas:</strong> hugo con Haiku tuvo 26/30 con Sharedgraph y 29/30 sin grafo.</li>
-<li><strong>Hugo con Haiku</strong>, respuestas leídas a mano. <code>hugo-01</code> omitió la misma llamada,
+<li><strong>Hugo con Haiku</strong>, respuestas revisadas una a una. <code>hugo-01</code> omitió la misma llamada,
   <code>OpenFilesForWriting</code>, en 3 de 5 rondas, y <code>hugo-03</code> terminó con una respuesta vacía
   en 1 de 5.</li>
 <li><strong>Ejecuciones en las que el agente no llamó al comando.</strong> El agente decide si llama a
@@ -4449,11 +4449,12 @@ real.</p>
 
 <h2 id="limits">Límites<a class="headerlink" href="#limits" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Las preguntas se escribieron para esta medición, por los autores de la herramienta, con la prueba de
-  cada respuesta anotada en los ficheros de preguntas. Son pocas, y tratan de quién llama, a qué se
-  llama, impacto, recorridos, ubicaciones y ausencias, que no es todo lo que se le pregunta a un agente.</li>
+<li>Las preguntas se escribieron para esta medición, como parte del desarrollo de Sharedgraph, con la
+  prueba de cada respuesta anotada en los ficheros de preguntas. Son pocas, y tratan de quién llama, a
+  qué se llama, impacto, recorridos, ubicaciones y ausencias, que no es todo lo que se le pregunta a un
+  agente.</li>
 <li>Pocos proyectos y lenguajes; otro proyecto puede comportarse de otra forma. Uno de ellos, octoform,
-  es del mismo autor que la herramienta.</li>
+  también es mío.</li>
 <li>Los intervalos dicen cuánto depende el resultado de qué preguntas salieron de estas. No dicen nada
   de otros proyectos ni de otros tipos de pregunta.</li>
 <li>El coste es el que indicó Claude Code en cada ejecución. Depende de lo que ya hubiera en la caché de
