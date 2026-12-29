@@ -47,7 +47,9 @@ retrocede.
 cuyo modelo es `gemini` o `claude` solo se construye con `sync --yes`.
 
 En un almacén que guarda [más ramas](protected-branches.md), `sync` hace lo mismo con cada rama
-elegida, y quita el grafo de una rama que ya no existe o que ha dejado de estar elegida.
+elegida, y quita el grafo de una rama que ya no existe o que ha dejado de estar elegida. Una rama
+elegida [sin nada que analizar](protected-branches.md#branches-with-nothing-to-analyze) aparece
+como `empty` y no es un fallo.
 
 ## Publica de nuevo sin que la rama se haya movido { #publish-again-when-the-branch-did-not-move }
 

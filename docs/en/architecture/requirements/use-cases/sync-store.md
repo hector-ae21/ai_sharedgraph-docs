@@ -56,6 +56,11 @@ In a store with folders, the graph of a branch that is gone or no longer selecte
 only when the list of branches was read in full. `--keep-removed` removes nothing, and the listed
 branch is never removed.
 
+## Branches with nothing to analyze
+
+A selected branch whose files give the engine nothing to analyze is reported as `empty`, and a graph
+it had is removed under the same conditions. On the listed branch it is a failure.
+
 ## One failure does not stop the others
 
 Two projects are built at once unless `--max` says otherwise. A project that fails is
@@ -77,7 +82,7 @@ listed with its code, the rest go on, and the command ends with `1`.
 
 | Exit | Meaning |
 | --- | --- |
-| `0` | Every selected project is current, or has a newer graph from someone else |
+| `0` | Every selected project is current, or has a newer graph from someone else; a branch other than the listed one may be `empty` |
 | `1` | At least one project failed, or the store could not be read |
 | `2` | A wrong option |
 

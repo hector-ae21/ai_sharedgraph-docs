@@ -7,7 +7,7 @@ description: Sharedgraph lo guarda todo en una carpeta propia y deja un proyecto
 
 | Atributo | Valor |
 | --- | --- |
-| Estado | En vigor en `1.1.0` |
+| Estado | En vigor en `1.2.0` |
 | Primera versión que lo muestra | `0.1.0`, publicada el 2026-12-27 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 
 ## Contexto { #context }

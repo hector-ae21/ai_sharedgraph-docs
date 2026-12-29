@@ -17,10 +17,10 @@ escribió `init --ci`, de cualquier versión desde 0.1.0, siguen funcionando.
     git --version
     ```
 
-2. Instala la 1.1.0.
+2. Instala la 1.2.0.
 
     ```console
-    npm install --global sharedgraph@1.1.0
+    npm install --global sharedgraph@1.2.0
     ```
 
 3. Ejecuta `sharedgraph doctor`.
@@ -59,6 +59,6 @@ escribió `init --ci`, de cualquier versión desde 0.1.0, siguen funcionando.
     | `home`, `graphDir` | Ejecuta `sharedgraph status --json` para el grafo de un proyecto; la carpeta es `SHAREDGRAPH_HOME` o `~/.sharedgraph` |
     | `currentProject` | Ejecuta `git remote get-url origin` y pasa la dirección a `parseRemote` |
     | `knownRoots`, `rememberRoot` | Nada: servían al propio Sharedgraph |
-    | Tipos distintos de los de la [entrada principal](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.1.0/src/index.ts) | Declara los tuyos; las formas de las respuestas `--json` son [estables](../reference/compatibility.md) |
+    | Tipos distintos de los de la [entrada principal](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.2.0/src/index.ts) | Declara los tuyos; las formas de las respuestas `--json` son [estables](../reference/compatibility.md) |
 
 Consulta el [registro de cambios](../project/changelog.md) para ver todo lo que ha cambiado.

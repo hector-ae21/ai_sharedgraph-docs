@@ -17,10 +17,10 @@ version from 0.1.0, keep working.
     git --version
     ```
 
-2. Install 1.1.0.
+2. Install 1.2.0.
 
     ```console
-    npm install --global sharedgraph@1.1.0
+    npm install --global sharedgraph@1.2.0
     ```
 
 3. Run `sharedgraph doctor`.
@@ -59,6 +59,6 @@ version from 0.1.0, keep working.
     | `home`, `graphDir` | Run `sharedgraph status --json` for the graph of a project; the home folder is `SHAREDGRAPH_HOME` or `~/.sharedgraph` |
     | `currentProject` | Run `git remote get-url origin` and give the address to `parseRemote` |
     | `knownRoots`, `rememberRoot` | Nothing: they served Sharedgraph itself |
-    | Types other than those of the [main entry](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.1.0/src/index.ts) | Declare your own; the shapes of `--json` answers are [stable](../reference/compatibility.md) |
+    | Types other than those of the [main entry](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.2.0/src/index.ts) | Declare your own; the shapes of `--json` answers are [stable](../reference/compatibility.md) |
 
 See the [changelog](../project/changelog.md) for everything that changed.

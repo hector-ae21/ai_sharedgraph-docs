@@ -78,6 +78,35 @@ rama listada conserva su grafo aunque el repositorio pierda la rama.
 Un proyecto tiene como mucho 20 ramas con grafo, o `maxBranches`, hasta 100. Por encima se toman
 la listada y las de commits más recientes, con un aviso.
 
+## Ramas sin nada que analizar { #branches-with-nothing-to-analyze }
+
+Una rama elegida puede no tener nada que el motor lea: solo un `README.md`, por ejemplo, o nada que
+quede tras las exclusiones. `sync` la muestra como `empty`, y no es un fallo. Aquí `release/2.0`
+solo tiene un `README.md`:
+
+```text
+published app main 193ae91f28
+published app release/1.0 193ae91f28
+empty app release/2.0 b966e9ba81
+1 project, 3 graphs: 2 published, 0 up to date, 1 empty, 0 failed
+```
+
+Cuando una rama que tenía grafo se queda sin nada que analizar, `sync` quita ese grafo, en las
+mismas condiciones que el de una rama que deja de estar elegida. Aquí se borró el código de
+`release/1.0`:
+
+```text
+current app main 193ae91f28
+empty app release/1.0 9aa4414b76
+removed app release/1.0
+empty app release/2.0 b966e9ba81
+1 project, 3 graphs: 0 published, 1 removed, 1 up to date, 2 empty, 0 failed
+```
+
+Una rama vacía no tiene grafo con el que comparar, así que cada ejecución la vuelve a mirar. Una
+ejecución con `--dry-run` no construye nada, así que la muestra como una que publicaría. En la rama
+listada, no tener nada que analizar es un fallo.
+
 ## Lee la lista de ramas protegidas { #read-the-list-of-protected-branches }
 
 Sharedgraph pregunta a la API de GitHub, GitHub Enterprise o GitLab por HTTPS, con la credencial

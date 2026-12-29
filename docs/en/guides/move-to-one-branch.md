@@ -11,7 +11,7 @@ optional. You need it to keep [a graph for each protected branch](protected-bran
 
 ## Before you start
 
-- Install 1.1.0 on every computer that uses the store. 1.0.x cannot use a moved store. It fails
+- Install 1.2.0 on every computer that uses the store. 1.0.x cannot use a moved store. It fails
   like this:
 
     ```text
@@ -57,7 +57,7 @@ optional. You need it to keep [a graph for each protected branch](protected-bran
     command runs is not lost: the command reads the branches again before it deletes them. A
     branch that cannot be read stays, and the command says why.
 
-3. Write the scheduled job again, if the store has one, so that it installs 1.1.0:
+3. Write the scheduled job again, if the store has one, so that it installs 1.2.0:
 
     ```console
     sharedgraph init https://github.com/acme/graphs.git --ci github

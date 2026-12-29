@@ -56,6 +56,11 @@ En un almacén con carpetas, el grafo de una rama que ya no existe o que ha deja
 se quita, solo cuando la lista de ramas se leyó entera. Con `--keep-removed` no se quita nada, y
 la rama listada nunca se quita.
 
+## Ramas sin nada que analizar { #branches-with-nothing-to-analyze }
+
+Una rama elegida cuyos ficheros no dan al motor nada que analizar aparece como `empty`, y se quita
+el grafo que tuviera, en las mismas condiciones. En la rama listada es un fallo.
+
 ## Un fallo no detiene a los demás { #one-failure-does-not-stop-the-others }
 
 Se construyen dos proyectos a la vez salvo que `--max` diga otra cosa. Un proyecto que
@@ -77,7 +82,7 @@ falla se lista con su código, el resto sigue y el comando termina con `1`.
 
 | Salida | Significado |
 | --- | --- |
-| `0` | Cada proyecto elegido está al día, o tiene un grafo más nuevo de otra persona |
+| `0` | Cada proyecto elegido está al día, o tiene un grafo más nuevo de otra persona; una rama que no sea la listada puede estar `empty` |
 | `1` | Falló al menos un proyecto, o no se pudo leer el almacén |
 | `2` | Una opción incorrecta |
 

@@ -85,5 +85,5 @@ hint: Install it, or set its path under engines in config.yml.
 ## Añade un motor { #add-an-engine }
 
 Un motor es un adaptador pequeño. Consulta
-[Adding an engine](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.1.0/docs/adding-an-engine.md)
+[Adding an engine](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.2.0/docs/adding-an-engine.md)
 en el repositorio de la herramienta.
