@@ -5,8 +5,14 @@ top to bottom direction
 cloud "npm registry" as Registry {
   component "sharedgraph" as Package
 }
+cloud "GitHub Release" as Releases {
+  component "Executables" as Executable
+}
+cloud "Image registries" as Images {
+  component "Container image" as Image
+}
 node "Computer of a developer                                        " as Workstation {
-  component "Node.js 24 or newer\nand Git 2.38 or newer" as Local
+  component "sharedgraph\nand Git 2.38 or newer" as Local
   file "Home folder" as LocalHome
   file "Clones" as Clones
 }
@@ -20,6 +26,8 @@ node "                                                           Git server" as 
 }
 
 Package --> Local : npm install
+Executable --> Local : unpack, Homebrew\nor Scoop
+Image --> Local : docker run,\nqueries only
 Package --> Hosted : npm install,\none exact version
 Local -right-> LocalHome
 Local -left-> Clones

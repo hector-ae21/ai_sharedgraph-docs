@@ -669,6 +669,8 @@
       
         
       
+        
+      
     
     
     
@@ -854,6 +856,36 @@
     
   
     Claude Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/vs-code/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Studio Code
   
 
     
@@ -2739,6 +2771,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#ways-to-run-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ways to run it
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#systems" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4348,6 +4391,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#ways-to-run-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ways to run it
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#systems" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4400,7 +4454,7 @@
 </div>
 <div class="site-switch__views">
 <div aria-label="Scrollable UML deployment diagram" class="site-diagram" role="region" tabindex="0">
-<p><img alt="The npm package is installed on a computer and on the runner of the scheduled job; both reach the store on the Git server" height="521" src="../../../assets/diagrams/deployment-view.svg" width="919" /></p>
+<p><img alt="A computer gets Sharedgraph from npm, a GitHub release or an image registry, and the runner of the scheduled job from npm; both reach the store on the Git server" height="521" src="../../../assets/diagrams/deployment-view.svg" width="919" /></p>
 </div>
 <div class="site-switch__source">
 <div aria-label="UML code" class="site-switch__scroll" role="group" tabindex="0">
@@ -4411,29 +4465,37 @@
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>cloud &quot;npm registry&quot; as Registry {
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>  component &quot;sharedgraph&quot; as Package
 </span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>}
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>node &quot;Computer of a developer                                        &quot; as Workstation {
-</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>  component &quot;Node.js 24 or newer\nand Git 2.38 or newer&quot; as Local
-</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>  file &quot;Home folder&quot; as LocalHome
-</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>  file &quot;Clones&quot; as Clones
-</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>}
-</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>node &quot;Runner of the scheduled job&quot; as Runner {
-</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>  component &quot;Node.js 24, Git\nand the engines&quot; as Hosted
-</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>  file &quot;Temporary home folder&quot; as HostedHome
-</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>}
-</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>node &quot;                                                           Git server&quot; as Server {
-</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>  database &quot;Store&quot; as Store
-</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>  database &quot;Projects&quot; as Projects
-</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>}
-</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>
-</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>Package --&gt; Local : npm install
-</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>Package --&gt; Hosted : npm install,\none exact version
-</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>Local -right-&gt; LocalHome
-</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>Local -left-&gt; Clones
-</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a>Hosted -right-&gt; HostedHome
-</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>Local ---&gt; Store : HTTPS or SSH,\nthe Git login of the user
-</span><span id="__span-0-28"><a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>Hosted ---&gt; Store : HTTPS,\na token
-</span><span id="__span-0-29"><a id="__codelineno-0-29" name="__codelineno-0-29" href="#__codelineno-0-29"></a>Hosted ---&gt; Projects : HTTPS,\na read token
-</span><span id="__span-0-30"><a id="__codelineno-0-30" name="__codelineno-0-30" href="#__codelineno-0-30"></a>@enduml
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>cloud &quot;GitHub Release&quot; as Releases {
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>  component &quot;Executables&quot; as Executable
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>}
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>cloud &quot;Image registries&quot; as Images {
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>  component &quot;Container image&quot; as Image
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>}
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>node &quot;Computer of a developer                                        &quot; as Workstation {
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>  component &quot;sharedgraph\nand Git 2.38 or newer&quot; as Local
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>  file &quot;Home folder&quot; as LocalHome
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>  file &quot;Clones&quot; as Clones
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>}
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>node &quot;Runner of the scheduled job&quot; as Runner {
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>  component &quot;Node.js 24, Git\nand the engines&quot; as Hosted
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>  file &quot;Temporary home folder&quot; as HostedHome
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>}
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>node &quot;                                                           Git server&quot; as Server {
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>  database &quot;Store&quot; as Store
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>  database &quot;Projects&quot; as Projects
+</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a>}
+</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>
+</span><span id="__span-0-28"><a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>Package --&gt; Local : npm install
+</span><span id="__span-0-29"><a id="__codelineno-0-29" name="__codelineno-0-29" href="#__codelineno-0-29"></a>Executable --&gt; Local : unpack, Homebrew\nor Scoop
+</span><span id="__span-0-30"><a id="__codelineno-0-30" name="__codelineno-0-30" href="#__codelineno-0-30"></a>Image --&gt; Local : docker run,\nqueries only
+</span><span id="__span-0-31"><a id="__codelineno-0-31" name="__codelineno-0-31" href="#__codelineno-0-31"></a>Package --&gt; Hosted : npm install,\none exact version
+</span><span id="__span-0-32"><a id="__codelineno-0-32" name="__codelineno-0-32" href="#__codelineno-0-32"></a>Local -right-&gt; LocalHome
+</span><span id="__span-0-33"><a id="__codelineno-0-33" name="__codelineno-0-33" href="#__codelineno-0-33"></a>Local -left-&gt; Clones
+</span><span id="__span-0-34"><a id="__codelineno-0-34" name="__codelineno-0-34" href="#__codelineno-0-34"></a>Hosted -right-&gt; HostedHome
+</span><span id="__span-0-35"><a id="__codelineno-0-35" name="__codelineno-0-35" href="#__codelineno-0-35"></a>Local ---&gt; Store : HTTPS or SSH,\nthe Git login of the user
+</span><span id="__span-0-36"><a id="__codelineno-0-36" name="__codelineno-0-36" href="#__codelineno-0-36"></a>Hosted ---&gt; Store : HTTPS,\na token
+</span><span id="__span-0-37"><a id="__codelineno-0-37" name="__codelineno-0-37" href="#__codelineno-0-37"></a>Hosted ---&gt; Projects : HTTPS,\na read token
+</span><span id="__span-0-38"><a id="__codelineno-0-38" name="__codelineno-0-38" href="#__codelineno-0-38"></a>@enduml
 </span></code></pre></div>
 </div>
 <p><a href="../../../assets/diagrams/sources/deployment-view.puml">Open the PlantUML source</a></p>
@@ -4452,7 +4514,7 @@
 <tbody>
 <tr>
 <td>Computer that asks</td>
-<td>Node.js and Git</td>
+<td>Git, and Node.js for the npm package; or Docker, for the image</td>
 <td>The Git login of the user, over SSH or HTTPS</td>
 </tr>
 <tr>
@@ -4474,6 +4536,33 @@
 </table>
 <p>OpenSSH is needed only where graphs are signed or signatures are checked. Versions are
 in <a href="../../../reference/compatibility/#supported-versions">compatibility</a>.</p>
+<h2 id="ways-to-run-it">Ways to run it<a class="headerlink" href="#ways-to-run-it" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Way</th>
+<th>Brings Node.js</th>
+<th>Builds graphs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>npm package</td>
+<td>No</td>
+<td>Yes, with an engine</td>
+</tr>
+<tr>
+<td>Executable, also from Homebrew and Scoop</td>
+<td>Yes</td>
+<td>Yes, with an engine</td>
+</tr>
+<tr>
+<td>Container image</td>
+<td>Yes, and Git</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
 <h2 id="systems">Systems<a class="headerlink" href="#systems" title="Permanent link">&para;</a></h2>
 <p>The tests run on Linux, Windows and macOS. <code>codebase-memory-mcp</code> was tried on Linux
 x86_64 only.</p>

@@ -669,6 +669,8 @@
       
         
       
+        
+      
     
     
     
@@ -854,6 +856,36 @@
     
   
     Claude Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/vs-code/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Studio Code
   
 
     
@@ -4671,35 +4703,28 @@ in place, and the copy that was there keeps answering.</p>
 <a href="../../../guides/store-repository/#how-it-is-read">size limits</a> is stopped, and nothing
 of it is kept.</p>
 <h2 id="evidence">Evidence<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
-<p>-
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/publish.ts"><code>src/sync/publish.ts</code></a>,
+<ul>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/publish.ts"><code>src/sync/publish.ts</code></a>,
   <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/git-store.ts"><code>src/storage/git-store.ts</code></a>,
   <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/remote.ts"><code>src/storage/remote.ts</code></a>,
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/bundle.ts"><code>src/storage/bundle.ts</code></a>
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
-  "two publishers at once leave the newer graph"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
-  "a commit unknown here is compared by its date"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
-  "a corrupt graph is replaced and a newer format is kept"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
-  "a README that cannot be updated is a warning"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
-  "a broken graph leaves the local copy as it was"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/git-store.test.ts"><code>git-store.test.ts</code></a>:
-  "symbolic links, executables and other names are refused"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/hardening.test.ts"><code>hardening.test.ts</code></a>:
-  "the signature is checked before anything of a graph is expanded"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/hardening.test.ts"><code>hardening.test.ts</code></a>:
-  "a store that sends too much is refused and nothing of it is kept"</p>
+  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/bundle.ts"><code>src/storage/bundle.ts</code></a></li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
+  "two publishers at once leave the newer graph"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
+  "a commit unknown here is compared by its date"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
+  "a corrupt graph is replaced and a newer format is kept"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
+  "a README that cannot be updated is a warning"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
+  "a broken graph leaves the local copy as it was"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/storage/git-store.test.ts"><code>git-store.test.ts</code></a>:
+  "symbolic links, executables and other names are refused"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/hardening.test.ts"><code>hardening.test.ts</code></a>:
+  "the signature is checked before anything of a graph is expanded"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/hardening.test.ts"><code>hardening.test.ts</code></a>:
+  "a store that sends too much is refused and nothing of it is kept"</li>
+</ul>
 
 
 

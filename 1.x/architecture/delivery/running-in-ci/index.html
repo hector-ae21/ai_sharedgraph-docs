@@ -669,6 +669,8 @@
       
         
       
+        
+      
     
     
     
@@ -854,6 +856,36 @@
     
   
     Claude Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/vs-code/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Studio Code
   
 
     
@@ -4562,25 +4594,21 @@ while the job runs. See <a href="../../verification/risks-and-limits/#limits">LI
 <li>It does not verify the store. <code>sharedgraph verify --all</code> in a job of your own does.</li>
 </ul>
 <h2 id="evidence">Evidence<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
-<p>-
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/ci/jobs.ts"><code>src/ci/jobs.ts</code></a>,
+<ul>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/ci/jobs.ts"><code>src/ci/jobs.ts</code></a>,
   <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/cli/commands/init.ts"><code>src/cli/commands/init.ts</code></a>,
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/store.ts"><code>src/sync/store.ts</code></a>
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/ci.test.ts"><code>ci.test.ts</code></a>:
-  "init --ci writes the scheduled job of each platform in the store"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/ci.test.ts"><code>ci.test.ts</code></a>:
-  "each token is only given to its repository on the server of the store"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/ci.test.ts"><code>ci.test.ts</code></a>:
-  "a dry run writes nothing and a file that is not ours is left alone"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/ci.test.ts"><code>ci.test.ts</code></a>:
-  "the job writes the signing key to a file only when it is given one"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/hardening.test.ts"><code>hardening.test.ts</code></a>:
-  "the jobs unset the secrets once they are used"</p>
+  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/store.ts"><code>src/sync/store.ts</code></a></li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/ci.test.ts"><code>ci.test.ts</code></a>:
+  "init --ci writes the scheduled job of each platform in the store"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/ci.test.ts"><code>ci.test.ts</code></a>:
+  "each token is only given to its repository on the server of the store"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/ci.test.ts"><code>ci.test.ts</code></a>:
+  "a dry run writes nothing and a file that is not ours is left alone"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/ci.test.ts"><code>ci.test.ts</code></a>:
+  "the job writes the signing key to a file only when it is given one"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/hardening.test.ts"><code>hardening.test.ts</code></a>:
+  "the jobs unset the secrets once they are used"</li>
+</ul>
 
 
 

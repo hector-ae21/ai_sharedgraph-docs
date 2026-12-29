@@ -669,6 +669,8 @@
       
         
       
+        
+      
     
     
     
@@ -854,6 +856,36 @@
     
   
     Claude Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/vs-code/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Studio Code
   
 
     
@@ -4427,7 +4459,7 @@
 <tbody>
 <tr>
 <td>Status</td>
-<td>In force in <code>1.2.0</code></td>
+<td>In force in <code>1.3.0</code></td>
 </tr>
 <tr>
 <td>First version that shows it</td>
@@ -4451,20 +4483,18 @@ hour, and then a day.</p>
 <li>A failure is silent. <code>status</code> says when the store cannot be read.</li>
 </ul>
 <h2 id="evidence">Evidence<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
-<p>-
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/agents/session.ts"><code>src/agents/session.ts</code></a>,
+<ul>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/agents/session.ts"><code>src/agents/session.ts</code></a>,
   <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/agents/refresh.ts"><code>src/agents/refresh.ts</code></a>,
   <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/core/backoff.ts"><code>src/core/backoff.ts</code></a>,
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/hooks/hooks.json"><code>hooks/hooks.json</code></a>
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/main.test.ts"><code>main.test.ts</code></a>:
-  "the hook exits 0 and prints nothing when something is wrong"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/agents/session.test.ts"><code>session.test.ts</code></a>:
-  "without a graph nothing is said, and a project without a copy is fetched"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/core/backoff.test.ts"><code>backoff.test.ts</code></a>:
-  "a failed refresh waits an hour, then a day, and a success ends the wait"</p>
+  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/hooks/hooks.json"><code>hooks/hooks.json</code></a></li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/cli/main.test.ts"><code>main.test.ts</code></a>:
+  "the hook exits 0 and prints nothing when something is wrong"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/agents/session.test.ts"><code>session.test.ts</code></a>:
+  "without a graph nothing is said, and a project without a copy is fetched"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/core/backoff.test.ts"><code>backoff.test.ts</code></a>:
+  "a failed refresh waits an hour, then a day, and a success ends the wait"</li>
+</ul>
 
 
 

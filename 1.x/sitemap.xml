@@ -561,6 +561,13 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/guides/update-from-0x/"/>
     </url>
     <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/guides/vs-code/</loc>
+        <lastmod>2026-12-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/guides/vs-code/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xes/guides/vs-code/"/>
+    </url>
+    <url>
         <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/guides/which-graph-is-used/</loc>
         <lastmod>2026-12-29</lastmod>
         <changefreq>daily</changefreq>
@@ -1203,6 +1210,13 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/guides/update-from-0x/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xguides/update-from-0x/"/>
+    </url>
+    <url>
+        <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/guides/vs-code/</loc>
+        <lastmod>2026-12-29</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/guides/vs-code/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://hector-ae21.github.io/ai_sharedgraph-docs/1.xguides/vs-code/"/>
     </url>
     <url>
         <loc>https://hector-ae21.github.io/ai_sharedgraph-docs/1.x/es/guides/which-graph-is-used/</loc>

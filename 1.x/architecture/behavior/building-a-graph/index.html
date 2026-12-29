@@ -669,6 +669,8 @@
       
         
       
+        
+      
     
     
     
@@ -854,6 +856,36 @@
     
   
     Claude Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/vs-code/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Studio Code
   
 
     
@@ -4536,29 +4568,24 @@ model.</p>
 build that fails removes it. A build that was killed leaves it, and a later one removes
 it after a day. Two builds of the same project wait for each other.</p>
 <h2 id="evidence">Evidence<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
-<p>-
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/build.ts"><code>src/sync/build.ts</code></a>,
+<ul>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/build.ts"><code>src/sync/build.ts</code></a>,
   <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/tar.ts"><code>src/sync/tar.ts</code></a>,
   <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/packages.ts"><code>src/sync/packages.ts</code></a>,
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/engines/graphify.ts"><code>src/engines/graphify.ts</code></a>
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
-  "a build exports the commit and leaves the project as it was"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
-  "the same graph gives the same checksum"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/content.test.ts"><code>content.test.ts</code></a>:
-  "a build never runs a filter of the repository"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/hardening.test.ts"><code>hardening.test.ts</code></a>:
-  "a build in a partial clone without the files says how to fetch them"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/hardening.test.ts"><code>hardening.test.ts</code></a>:
-  "engines do not get the tokens, the signing key or the Git settings of a job"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/work.test.ts"><code>work.test.ts</code></a>:
-  "the run folder does not grow with the key, and two builds never share one"</p>
+  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/engines/graphify.ts"><code>src/engines/graphify.ts</code></a></li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
+  "a build exports the commit and leaves the project as it was"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
+  "the same graph gives the same checksum"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/content.test.ts"><code>content.test.ts</code></a>:
+  "a build never runs a filter of the repository"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/hardening.test.ts"><code>hardening.test.ts</code></a>:
+  "a build in a partial clone without the files says how to fetch them"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/hardening.test.ts"><code>hardening.test.ts</code></a>:
+  "engines do not get the tokens, the signing key or the Git settings of a job"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/work.test.ts"><code>work.test.ts</code></a>:
+  "the run folder does not grow with the key, and two builds never share one"</li>
+</ul>
 
 
 

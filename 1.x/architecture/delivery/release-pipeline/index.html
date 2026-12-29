@@ -8,7 +8,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="How a version of Sharedgraph goes from a pull request to npm, and how this site is published.">
+        <meta name="description" content="How a version of Sharedgraph goes from a pull request to its channels, and how this site is published.">
       
       
         <meta name="author" content="Hector Arrechea">
@@ -669,6 +669,8 @@
       
         
       
+        
+      
     
     
     
@@ -854,6 +856,36 @@
     
   
     Claude Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/vs-code/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Studio Code
   
 
     
@@ -3264,10 +3296,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#the-package" class="md-nav__link">
+  <a href="#the-release" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The package
+        The release
       
     </span>
   </a>
@@ -3279,17 +3311,6 @@
     <span class="md-ellipsis">
       
         Other checks
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#dependencies-are-reviewed-in-each-pull-request-and-codeql-also-runs-every-week" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Dependencies are reviewed in each pull request, and CodeQL also runs every week.
       
     </span>
   </a>
@@ -4359,10 +4380,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#the-package" class="md-nav__link">
+  <a href="#the-release" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The package
+        The release
       
     </span>
   </a>
@@ -4374,17 +4395,6 @@
     <span class="md-ellipsis">
       
         Other checks
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#dependencies-are-reviewed-in-each-pull-request-and-codeql-also-runs-every-week" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Dependencies are reviewed in each pull request, and CodeQL also runs every week.
       
     </span>
   </a>
@@ -4437,7 +4447,7 @@
 
 
 <h1 id="release-pipeline">Release pipeline<a class="headerlink" href="#release-pipeline" title="Permanent link">&para;</a></h1>
-<h2 id="the-package">The package<a class="headerlink" href="#the-package" title="Permanent link">&para;</a></h2>
+<h2 id="the-release">The release<a class="headerlink" href="#the-release" title="Permanent link">&para;</a></h2>
 <div class="site-switch">
 <div aria-label="Diagram view" class="site-switch__bar" role="radiogroup">
 <label><input type="radio" name="site-switch-1" value="drawing" checked><span>Diagram</span></label>
@@ -4445,7 +4455,7 @@
 </div>
 <div class="site-switch__views">
 <div aria-label="Scrollable UML component diagram of the release pipeline" class="site-diagram" role="region" tabindex="0">
-<p><img alt="A pull request runs ci.yml; after the merge a tag is made, and release.yml validates, builds and publishes to npm and GitHub" height="674" src="../../../assets/diagrams/release-pipeline.svg" width="701" /></p>
+<p><img alt="A pull request runs ci.yml; after the merge a tag is made, and release.yml validates, builds and publishes to npm, GitHub, the image registries and the MCP registry" height="804" src="../../../assets/diagrams/release-pipeline.svg" width="767" /></p>
 </div>
 <div class="site-switch__source">
 <div aria-label="UML code" class="site-switch__scroll" role="group" tabindex="0">
@@ -4459,18 +4469,24 @@
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>component &quot;ci.yml on push\nchecks metadata, creates the tag&quot; as Tag
 </span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>component &quot;release.yml: validate\ntag, branch, version&quot; as Validate
 </span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>component &quot;release.yml: build\ndist without publish rights&quot; as Build
-</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>component &quot;release.yml: publish\nOIDC, no stored token&quot; as Publish
-</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>cloud &quot;npm\nwith provenance&quot; as Npm
-</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>cloud &quot;GitHub Release\nnotes, schemas, checksums&quot; as Release
-</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>
-</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>PR --&gt; CI
-</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>CI --&gt; Tag : merged
-</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>Tag -right-&gt; Validate : dispatches
-</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>Validate --&gt; Build
-</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>Build --&gt; Publish
-</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>Publish --&gt; Npm
-</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>Publish --&gt; Release
-</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>@enduml
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>component &quot;release.yml: executables\nsix systems, built and tried&quot; as Executables
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>component &quot;release.yml: publish\nOIDC, no stored token&quot; as Publish
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>component &quot;release.yml: image\nand MCP registry&quot; as Channels
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>cloud &quot;npm\nwith provenance&quot; as Npm
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>cloud &quot;GitHub Release\nnotes, schemas,\nexecutables, checksums&quot; as Release
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>cloud &quot;GHCR, Docker Hub\nand MCP registry&quot; as Registries
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>PR --&gt; CI
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>CI --&gt; Tag : merged
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>Tag -right-&gt; Validate : dispatches
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>Validate --&gt; Build
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>Build --&gt; Executables
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>Executables --&gt; Publish
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>Publish --&gt; Npm
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>Publish --&gt; Release
+</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a>Publish -right-&gt; Channels
+</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>Channels --&gt; Registries
+</span><span id="__span-0-28"><a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>@enduml
 </span></code></pre></div>
 </div>
 <p><a href="../../../assets/diagrams/sources/release-pipeline.puml">Open the PlantUML source</a></p>
@@ -4487,7 +4503,7 @@
 <tbody>
 <tr>
 <td>Pull request</td>
-<td>The whole suite on Linux and Windows with Node.js 24 and 26, and on macOS with 24; a floor for the coverage; the tests with Git 2.38.0</td>
+<td>The whole suite on Linux and Windows with Node.js 24 and 26, and on macOS with 24; a floor for the coverage; the tests with Git 2.38.0; the executables built and tried on Linux, macOS and Windows; the container image; the wheel and the Chocolatey package</td>
 </tr>
 <tr>
 <td>Push to a version branch</td>
@@ -4502,19 +4518,32 @@
 <td>The package is compiled in a job that cannot publish</td>
 </tr>
 <tr>
+<td>Executables</td>
+<td>Each one is built and tried on a runner of its system and processor, and all have to succeed before anything is published</td>
+</tr>
+<tr>
 <td>Publish</td>
 <td>The package has every file it needs. npm gets it through OIDC, with provenance, and no npm token is stored</td>
+</tr>
+<tr>
+<td>Image</td>
+<td>After npm, it goes to GitHub Container Registry and then to Docker Hub, for <code>linux/amd64</code> and <code>linux/arm64</code></td>
+</tr>
+<tr>
+<td>MCP registry</td>
+<td>Once npm serves the version, the entry is published through OIDC</td>
 </tr>
 </tbody>
 </table>
 <p>A tag that has no GitHub Release is an unfinished release, and the next push starts it
-again. The release has the notes of the changelog, the JSON schemas and their checksums.</p>
+again. The release has the notes of the changelog, the JSON schemas, the executables and their checksums. The
+workflow also builds Python wheels and packs a Chocolatey package and tries it; each goes to its
+index only once the repository is set up for it.</p>
 <h2 id="other-checks">Other checks<a class="headerlink" href="#other-checks" title="Permanent link">&para;</a></h2>
 <ul>
 <li><code>verify</code> ends with a check that no tracked file changed.</li>
-<li>
-<h2 id="dependencies-are-reviewed-in-each-pull-request-and-codeql-also-runs-every-week">Dependencies are reviewed in each pull request, and CodeQL also runs every week.<a class="headerlink" href="#dependencies-are-reviewed-in-each-pull-request-and-codeql-also-runs-every-week" title="Permanent link">&para;</a></h2>
-<a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/contract/contract.json"><code>test/contract/contract.json</code></a>
+<li>Dependencies are reviewed in each pull request, and CodeQL also runs every week.</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/contract/contract.json"><code>test/contract/contract.json</code></a>
   is compared with the code. See
   <a href="../../decisions/adr-016-a-recorded-public-contract/">ADR-016</a>.</li>
 <li>The package is installed and started from its archive, and the MCP server is tried
@@ -4562,18 +4591,17 @@ again. The release has the notes of the changelog, the JSON schemas and their ch
 <p>The site has a repository of its own. Each merge gives a tag that does not change and
 updates the edition <code>1.x</code>. The published pages are checked after they are deployed.</p>
 <h2 id="evidence">Evidence<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
-<p>-
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/.github/workflows/ci.yml"><code>.github/workflows/ci.yml</code></a>,
+<ul>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/.github/workflows/ci.yml"><code>.github/workflows/ci.yml</code></a>,
   <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/.github/workflows/release.yml"><code>.github/workflows/release.yml</code></a>,
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/.github/workflows/security.yml"><code>.github/workflows/security.yml</code></a>
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/scripts/release-metadata.mjs"><code>scripts/release-metadata.mjs</code></a>,
+  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/.github/workflows/security.yml"><code>.github/workflows/security.yml</code></a></li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/scripts/release-metadata.mjs"><code>scripts/release-metadata.mjs</code></a>,
   <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/scripts/verify-package.mjs"><code>scripts/verify-package.mjs</code></a>,
   <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/scripts/verify-inspector.mjs"><code>scripts/verify-inspector.mjs</code></a>,
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/scripts/coverage-floor.json"><code>scripts/coverage-floor.json</code></a>
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph-docs/blob/v1.x/.github/workflows/publish.yml"><code>publish.yml</code></a>
-  of this site</p>
+  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/scripts/coverage-floor.json"><code>scripts/coverage-floor.json</code></a></li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph-docs/blob/v1.x/.github/workflows/publish.yml"><code>publish.yml</code></a>
+  of this site</li>
+</ul>
 
 
 

@@ -621,6 +621,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#linux-executables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejecutables de Linux
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#check-the-installation" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -763,6 +774,8 @@
     
     
     
+      
+        
       
         
       
@@ -981,6 +994,36 @@
     
   
     Claude Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../guides/vs-code/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Studio Code
   
 
     
@@ -4401,6 +4444,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#linux-executables" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ejecutables de Linux
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#check-the-installation" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -4489,12 +4543,12 @@
 </thead>
 <tbody>
 <tr>
-<td>Node.js 24 o posterior</td>
-<td>Ejecutar Sharedgraph</td>
+<td>Git 2.38 o posterior</td>
+<td>Leer el proyecto y guardar los grafos. La imagen trae el suyo</td>
 </tr>
 <tr>
-<td>Git 2.38 o posterior</td>
-<td>Leer el proyecto y guardar los grafos</td>
+<td>Node.js 24 o posterior</td>
+<td>El paquete de npm y el hook de sesión del <a href="../../guides/claude-code/">plugin de Claude Code</a>. Los ejecutables y la imagen traen el suyo para ejecutar el comando</td>
 </tr>
 <tr>
 <td>Un motor: <a href="https://pypi.org/project/graphifyy/">graphify</a> 0.9.134 o una versión 0.9 posterior, o codebase-memory-mcp 0.13.0</td>
@@ -4510,22 +4564,123 @@
 Sharedgraph busca el motor en <code>PATH</code>, o en la ruta absoluta que indiques en
 <a href="../../reference/configuration/#config-yml"><code>config.yml</code></a>.</p>
 <h2 id="install-the-command">Instala el comando<a class="headerlink" href="#install-the-command" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="go">npm install --global sharedgraph@1.2.0</span>
+<p>Elige una forma de instalarlo.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="1:5"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><input id="__tabbed_1_3" name="__tabbed_1" type="radio" /><input id="__tabbed_1_4" name="__tabbed_1" type="radio" /><input id="__tabbed_1_5" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">npm</label><label for="__tabbed_1_2">Homebrew</label><label for="__tabbed_1_3">Scoop</label><label for="__tabbed_1_4">Ejecutable</label><label for="__tabbed_1_5">Imagen de contenedor</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<p>Necesitas Node.js 24 o posterior y Git 2.38 o posterior.</p>
+<div class="highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="go">npm install --global sharedgraph@1.3.0</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="go">sharedgraph --version</span>
 </span></code></pre></div>
+<p>Para actualizar, ejecuta el mismo comando con la versión nueva.</p>
+</div>
+<div class="tabbed-block">
+<p><em>Disponible desde 1.3.0.</em> Para macOS y Linux. No necesita Node.js. Necesita Git 2.38 o
+posterior. En Linux instala el ejecutable, con los <a href="#linux-executables">requisitos</a> de más
+abajo.</p>
+<div class="highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="go">brew install hector-ae21/tap/sharedgraph</span>
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="go">sharedgraph --version</span>
+</span></code></pre></div>
+<p>Para actualizar:</p>
+<div class="highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="go">brew update</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="go">brew upgrade hector-ae21/tap/sharedgraph</span>
+</span></code></pre></div>
+</div>
+<div class="tabbed-block">
+<p><em>Disponible desde 1.3.0.</em> Para Windows. No necesita Node.js. Necesita Git 2.38 o posterior.</p>
+<div class="highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="go">scoop bucket add hector-ae21 https://github.com/hector-ae21/scoop-bucket</span>
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="go">scoop install hector-ae21/sharedgraph</span>
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="go">sharedgraph --version</span>
+</span></code></pre></div>
+<p>Para actualizar:</p>
+<div class="highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="go">scoop update</span>
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a><span class="go">scoop update sharedgraph</span>
+</span></code></pre></div>
+</div>
+<div class="tabbed-block">
+<p><em>Disponible desde 1.3.0.</em> No necesita Node.js. Necesita Git 2.38 o posterior. Cada
+<a href="https://github.com/hector-ae21/ai_sharedgraph/releases">release</a> tiene un archivo para cada
+sistema (<code>linux</code>, <code>macos</code>, <code>windows</code>) y procesador (<code>x64</code>, <code>arm64</code>), y un fichero
+<code>SHA256SUMS</code>. Descarga el archivo de tu máquina y <code>SHA256SUMS</code> en la misma carpeta, comprueba
+el archivo y descomprímelo. Cambia el nombre del archivo por el del sistema y el procesador
+que hayas descargado.</p>
+<div class="tabbed-set tabbed-alternate" data-tabs="2:3"><input checked="checked" id="__tabbed_2_1" name="__tabbed_2" type="radio" /><input id="__tabbed_2_2" name="__tabbed_2" type="radio" /><input id="__tabbed_2_3" name="__tabbed_2" type="radio" /><div class="tabbed-labels"><label for="__tabbed_2_1">Linux</label><label for="__tabbed_2_2">macOS</label><label for="__tabbed_2_3">Windows</label></div>
+<div class="tabbed-content">
+<div class="tabbed-block">
+<div class="highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a><span class="go">sha256sum --check --ignore-missing SHA256SUMS</span>
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a><span class="go">tar -xzf sharedgraph-1.3.0-linux-x64.tar.gz</span>
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a><span class="go">./sharedgraph --version</span>
+</span></code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a><span class="go">shasum -a 256 --check --ignore-missing SHA256SUMS</span>
+</span><span id="__span-6-2"><a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a><span class="go">tar -xzf sharedgraph-1.3.0-macos-arm64.tar.gz</span>
+</span><span id="__span-6-3"><a id="__codelineno-6-3" name="__codelineno-6-3" href="#__codelineno-6-3"></a><span class="go">./sharedgraph --version</span>
+</span></code></pre></div>
+</div>
+<div class="tabbed-block">
+<div class="highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="nv">$file</span> <span class="p">=</span> <span class="s1">&#39;sharedgraph-1.3.0-windows-x64.zip&#39;</span>
+</span><span id="__span-7-2"><a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="nv">$expected</span> <span class="p">=</span> <span class="p">(</span><span class="nb">Select-String</span> <span class="n">-Path</span> <span class="n">SHA256SUMS</span> <span class="n">-SimpleMatch</span> <span class="nv">$file</span><span class="p">).</span><span class="n">Line</span><span class="p">.</span><span class="n">Split</span><span class="p">(</span><span class="s1">&#39; &#39;</span><span class="p">)[</span><span class="n">0</span><span class="p">]</span>
+</span><span id="__span-7-3"><a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="p">(</span><span class="nb">Get-FileHash</span> <span class="nv">$file</span> <span class="n">-Algorithm</span> <span class="n">SHA256</span><span class="p">).</span><span class="n">Hash</span> <span class="o">-eq</span> <span class="nv">$expected</span>
+</span><span id="__span-7-4"><a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="nb">Expand-Archive</span> <span class="nv">$file</span> <span class="n">-DestinationPath</span> <span class="n">sharedgraph</span>
+</span><span id="__span-7-5"><a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="p">.\</span><span class="n">sharedgraph</span><span class="p">\</span><span class="n">sharedgraph</span><span class="p">.</span><span class="n">exe</span> <span class="p">-</span><span class="n">-version</span>
+</span></code></pre></div>
+</div>
+</div>
+</div>
+<p>En Linux y macOS la comprobación muestra <code>OK</code> para el archivo; en Windows muestra <code>True</code>. No
+uses un archivo que no la supere. Después pon <code>sharedgraph</code> en una carpeta de tu <code>PATH</code>.</p>
+<p>Los ejecutables de Windows y macOS no tienen firma de pago, así que el sistema puede mostrar
+un aviso. Ignoran <code>NODE_OPTIONS</code>.</p>
+<p>Para actualizar, descarga y comprueba el archivo nuevo y sustituye el fichero.</p>
+</div>
+<div class="tabbed-block">
+<p><em>Disponible desde 1.3.0.</em> La imagen es para <code>linux/amd64</code> y <code>linux/arm64</code>. Se publica como
+<code>ghcr.io/hector-ae21/sharedgraph</code>, y como <code>hectorarrechea/sharedgraph</code> en Docker Hub. No
+necesita Node.js ni Git en tu equipo. Sirve para consultar grafos, desde una terminal o por
+MCP. Ejecútala en la carpeta de tu proyecto:</p>
+<div class="highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="go">docker run --rm -v &quot;$PWD:/work:ro&quot; -v sharedgraph:/home/node/.sharedgraph ghcr.io/hector-ae21/sharedgraph:1.3.0 pull</span>
+</span><span id="__span-8-2"><a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a><span class="go">docker run --rm -v &quot;$PWD:/work:ro&quot; -v sharedgraph:/home/node/.sharedgraph ghcr.io/hector-ae21/sharedgraph:1.3.0 callers parseConfig</span>
+</span></code></pre></div>
+<p>La imagen puede:</p>
+<ul>
+<li>descargar grafos con <code>pull</code> y responder a <code>status</code>, <code>callers</code>, <code>calls</code>, <code>path</code> e <code>impact</code>;</li>
+<li>ofrecer las <a href="../../reference/mcp-tools/#run-the-server-from-the-image">herramientas MCP</a>;</li>
+<li>comprobar grafos firmados, porque contiene <code>ssh-keygen</code>.</li>
+</ul>
+<p>La imagen no puede:</p>
+<ul>
+<li>construir grafos, porque no contiene ningún motor, así que tampoco publica una construcción
+  ni ejecuta <code>sync</code>;</li>
+<li>llegar a un almacén por SSH, porque no tiene cliente SSH. Llega a los almacenes por HTTPS.
+  Para uno privado, da a Git un asistente de credenciales con sus variables <code>GIT_CONFIG_COUNT</code>;</li>
+<li>ejecutar <code>setup</code>, <code>uninstall</code>, <code>hook</code> ni <code>measure</code>, que actúan sobre los agentes de un equipo.</li>
+</ul>
+<p>Se ejecuta como el usuario 1000 y guarda sus copias de los grafos en <code>/home/node/.sharedgraph</code>;
+monta ahí un volumen para conservarlas. El Git de la imagen confía en toda carpeta montada, sea
+de quien sea.</p>
+<p>Para actualizar, cambia la etiqueta por la versión nueva.</p>
+</div>
+</div>
+</div>
+<h2 id="linux-executables">Ejecutables de Linux<a class="headerlink" href="#linux-executables" title="Permanent link">&para;</a></h2>
+<p>Los ejecutables de Linux, también el que instala Homebrew, necesitan glibc. Se prueban en
+Debian 12, Ubuntu 22.04 y Fedora 45 tal como se publican, sin añadir bibliotecas. En Alpine,
+usa la imagen de contenedor.</p>
 <h2 id="check-the-installation">Comprueba la instalación<a class="headerlink" href="#check-the-installation" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="go">sharedgraph doctor</span>
+<div class="highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="go">sharedgraph doctor</span>
 </span></code></pre></div>
 <p>En un proyecto que ya tiene almacén y grafo:</p>
-<div class="highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>ok    node: 24.14.0
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>ok    git: git version 2.52.0.windows.1
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>ok    home: ~/.sharedgraph is private to its user
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>ok    config: ~/.sharedgraph (1 store)
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>ok    engine: graphify 0.9.137
-</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>ok    agents: codex, cursor, gemini, copilot
-</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>ok    stats: counted only in ~/.sharedgraph/stats.json; stats: false in config.yml turns it off
-</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>ok    project: github.com/acme/app
-</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>ok    store: https://github.com/acme/graphs.git (3 graphs)
-</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>ok    graph: commit 728eb864a9
+<div class="highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>ok    node: 24.14.0
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>ok    git: git version 2.52.0.windows.1
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a>ok    home: ~/.sharedgraph is private to its user
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a>ok    config: ~/.sharedgraph (1 store)
+</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a>ok    engine: graphify 0.9.137
+</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>ok    agents: codex, cursor, gemini, copilot
+</span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a>ok    stats: counted only in ~/.sharedgraph/stats.json; stats: false in config.yml turns it off
+</span><span id="__span-10-8"><a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a>ok    project: github.com/acme/app
+</span><span id="__span-10-9"><a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a>ok    store: https://github.com/acme/graphs.git (3 graphs)
+</span><span id="__span-10-10"><a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a>ok    graph: commit 728eb864a9
 </span></code></pre></div>
 <p><code>warn</code> señala algo que falta pero no siempre hace falta, como graphify en un equipo que solo
 descarga grafos. Un <code>fail</code> hace que el comando termine con 1.</p>
@@ -4533,15 +4688,19 @@ descarga grafos. Un <code>fail</code> hace que el comando termine con 1.</p>
 <p><code>sharedgraph setup</code> instala Sharedgraph en los agentes que encuentra en este equipo: el plugin
 y su skill <code>sharedgraph</code> en Claude Code, y el servidor MCP en Codex, Cursor, Gemini CLI y
 GitHub Copilot CLI. Consulta <a href="../../guides/coding-agents/">Agentes de programación</a>.</p>
+<p>El hook de sesión del plugin de Claude Code es un script que se ejecuta con <code>node</code>. Sin Node.js
+en el <code>PATH</code>, a Claude Code no se le avisa del grafo al empezar una sesión.</p>
 <h2 id="update">Actualiza<a class="headerlink" href="#update" title="Permanent link">&para;</a></h2>
-<p>Ejecuta la orden de instalación con la versión nueva. Después, ejecuta de nuevo
-<code>sharedgraph setup</code> si Node.js o Sharedgraph han cambiado de sitio, y actualiza el plugin desde
+<p>Actualiza de la misma forma en que lo instalaste. Después, ejecuta de nuevo
+<code>sharedgraph setup</code> si Node.js o Sharedgraph han cambiado de sitio, lo que puede pasar con cada
+actualización de Homebrew o Scoop, y actualiza el plugin desde
 <code>/plugin</code> en Claude Code. Si vienes de 0.x, lee
 <a href="../../guides/update-from-0x/">Actualizar desde 0.x</a>.</p>
 <h2 id="remove">Quítalo<a class="headerlink" href="#remove" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="go">sharedgraph uninstall</span>
-</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a><span class="go">npm uninstall --global sharedgraph</span>
+<div class="highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="go">sharedgraph uninstall</span>
 </span></code></pre></div>
+<p>Después quita el programa de la forma en que lo instalaste: <code>npm uninstall --global sharedgraph</code>,
+<code>brew uninstall sharedgraph</code>, <code>scoop uninstall sharedgraph</code>, o borra el ejecutable.</p>
 <p><code>uninstall</code> retira lo que <code>setup</code> añadió. Los ajustes y las copias locales se quedan en
 <code>~/.sharedgraph/</code>; borra esa carpeta para quitarlos. Sharedgraph no escribe nada dentro de tus
 proyectos.</p>

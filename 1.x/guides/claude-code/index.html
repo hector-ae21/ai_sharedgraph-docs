@@ -20,7 +20,7 @@
         <link rel="prev" href="../coding-agents/">
       
       
-        <link rel="next" href="../choose-an-engine/">
+        <link rel="next" href="../vs-code/">
       
       
         
@@ -671,6 +671,8 @@
       
         
       
+        
+      
     
     
     
@@ -967,6 +969,36 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../vs-code/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Studio Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -4455,6 +4487,9 @@ to query the graph.</p>
 <p><code>setup</code> stops with <code>agent.failed</code> if Claude Code already has a plugin marketplace
 named <code>sharedgraph</code> that points somewhere else. The message says how to remove it.</p>
 <p>Update the plugin from <code>/plugin</code> when you update Sharedgraph.</p>
+<p>The hook is a script that runs with <code>node</code>. If you installed Sharedgraph without Node.js, the
+skill works, but Claude Code is not told about the graph when a session starts until Node.js is
+on <code>PATH</code>.</p>
 <h2 id="remove-it">Remove it<a class="headerlink" href="#remove-it" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="go">sharedgraph uninstall --dry-run</span>
 </span></code></pre></div>
@@ -4542,9 +4577,9 @@ removed from what the commands print.</p>
       </a>
     
     
-      <a href="../choose-an-engine/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
+      <a href="../vs-code/" class="md-footer__link md-footer__link--next site-pager__card site-pager__card--next">
         <span class="site-pager__direction">Next</span>
-        <span class="site-pager__title">Choose an engine</span>
+        <span class="site-pager__title">Visual Studio Code</span>
       </a>
     
   </nav>

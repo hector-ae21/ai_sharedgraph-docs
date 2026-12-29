@@ -669,6 +669,8 @@
       
         
       
+        
+      
     
     
     
@@ -854,6 +856,36 @@
     
   
     Claude Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/vs-code/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Studio Code
   
 
     
@@ -4575,36 +4607,29 @@ otro en el que cada petición dice su revisión. Un mensaje mal formado recibe u
 el siguiente se responde como siempre. Los argumentos de cada herramienta están en
 <a href="../../../reference/mcp-tools/">herramientas MCP</a>.</p>
 <h2 id="evidence">Evidencia<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
-<p>-
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/hooks/session-start.mjs"><code>hooks/session-start.mjs</code></a>,
+<ul>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/hooks/session-start.mjs"><code>hooks/session-start.mjs</code></a>,
   <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/agents/session.ts"><code>src/agents/session.ts</code></a>,
   <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/core/backoff.ts"><code>src/core/backoff.ts</code></a>,
   <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/mcp/server.ts"><code>src/mcp/server.ts</code></a>,
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/mcp/folder.ts"><code>src/mcp/folder.ts</code></a>
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/agents/session.test.ts"><code>session.test.ts</code></a>:
-  "at most six lines say which graph exists and how to query it"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/agents/session.test.ts"><code>session.test.ts</code></a>:
-  "a copy checked more than an hour ago is updated in the background"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/agents/plugin.test.ts"><code>plugin.test.ts</code></a>:
-  "the hook prints at most six lines of the command, and nothing when it fails"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/core/backoff.test.ts"><code>backoff.test.ts</code></a>:
-  "a failed refresh waits an hour, then a day, and a success ends the wait"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/hardening.test.ts"><code>hardening.test.ts</code></a>:
-  "a refresh that dies counts as failed"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/mcp/server.test.ts"><code>server.test.ts</code></a>:
-  "the tools answer as the commands do"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/mcp/server.test.ts"><code>server.test.ts</code></a>:
-  "the folder comes from cwd, then the roots of the client, then the server"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/mcp/server.test.ts"><code>server.test.ts</code></a>:
-  "malformed input gets an error and the server goes on"</p>
+  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/mcp/folder.ts"><code>src/mcp/folder.ts</code></a></li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/agents/session.test.ts"><code>session.test.ts</code></a>:
+  "at most six lines say which graph exists and how to query it"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/agents/session.test.ts"><code>session.test.ts</code></a>:
+  "a copy checked more than an hour ago is updated in the background"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/agents/plugin.test.ts"><code>plugin.test.ts</code></a>:
+  "the hook prints at most six lines of the command, and nothing when it fails"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/core/backoff.test.ts"><code>backoff.test.ts</code></a>:
+  "a failed refresh waits an hour, then a day, and a success ends the wait"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/hardening.test.ts"><code>hardening.test.ts</code></a>:
+  "a refresh that dies counts as failed"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/mcp/server.test.ts"><code>server.test.ts</code></a>:
+  "the tools answer as the commands do"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/mcp/server.test.ts"><code>server.test.ts</code></a>:
+  "the folder comes from cwd, then the roots of the client, then the server"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/mcp/server.test.ts"><code>server.test.ts</code></a>:
+  "malformed input gets an error and the server goes on"</li>
+</ul>
 
 
 

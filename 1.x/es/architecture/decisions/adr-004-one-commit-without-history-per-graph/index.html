@@ -669,6 +669,8 @@
       
         
       
+        
+      
     
     
     
@@ -854,6 +856,36 @@
     
   
     Claude Code
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../guides/vs-code/" class="md-nav__link">
+        
+  
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Visual Studio Code
   
 
     
@@ -4427,7 +4459,7 @@
 <tbody>
 <tr>
 <td>Estado</td>
-<td>En vigor en <code>1.2.0</code> en los almacenes sin <code>layout</code>; en los demás la sustituye <a href="../adr-017-every-graph-in-one-branch/">ADR-017</a></td>
+<td>En vigor en <code>1.3.0</code> en los almacenes sin <code>layout</code>; en los demás la sustituye <a href="../adr-017-every-graph-in-one-branch/">ADR-017</a></td>
 </tr>
 <tr>
 <td>Primera versión que lo muestra</td>
@@ -4454,18 +4486,16 @@ con un push que nombra la revisión que espera encontrar.</p>
   publicar.</li>
 </ul>
 <h2 id="evidence">Evidencia<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
-<p>-
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/git-store.ts"><code>src/storage/git-store.ts</code></a>,
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/publish.ts"><code>src/sync/publish.ts</code></a>
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
-  "a publication over an unexpected revision is a conflict"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
-  "two publishers at once leave the newer graph"
--
-  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/content.test.ts"><code>content.test.ts</code></a>:
-  "a graph branch is fetched without its history"</p>
+<ul>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/storage/git-store.ts"><code>src/storage/git-store.ts</code></a>,
+  <a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/src/sync/publish.ts"><code>src/sync/publish.ts</code></a></li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
+  "a publication over an unexpected revision is a conflict"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/sync/sync.test.ts"><code>sync.test.ts</code></a>:
+  "two publishers at once leave the newer graph"</li>
+<li><a href="https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/test/security/content.test.ts"><code>content.test.ts</code></a>:
+  "a graph branch is fetched without its history"</li>
+</ul>
 
 
 
