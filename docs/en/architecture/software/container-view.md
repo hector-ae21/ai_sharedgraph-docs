@@ -17,7 +17,7 @@ description: The processes and data stores of Sharedgraph 1.x and what crosses b
 
 | Container | Technology | Responsibility |
 | --- | --- | --- |
-| `sharedgraph` | A Node.js process for each command | Everything a command does. It ends when the command ends. |
+| `sharedgraph` | A process for each command, on Node.js: the installed one, or the one of the executable or the image | Everything a command does. It ends when the command ends. |
 | MCP server | The same program, running `sharedgraph mcp` | Turn tool calls into commands until its input closes |
 | Session hook | A small script of the plugin | Find the installed command and start it |
 | Engine | A program of its own | Turn a folder of sources into a graph |

@@ -7,7 +7,7 @@ description: Navigate the requirements, software structure, behavior, trust, del
 
 These views explain how Sharedgraph `1.x` turns one commit of a project into a graph,
 shares it through a Git repository, and answers questions with it. They describe version
-`1.2.0` and were written from its code and its tests.
+`1.3.0` and were written from its code and its tests.
 
 Every diagram is drawn from a versioned PlantUML source. The site serves static SVG
 files, and sends nothing to an external diagram service.

@@ -8,6 +8,8 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const PINS = [
   { name: 'install command', pattern: /sharedgraph@(\d+\.\d+\.\d+)/gu },
   { name: 'source link', pattern: /hector-ae21\/ai_sharedgraph\/(?:blob|tree)\/v(\d+\.\d+\.\d+)/gu },
+  { name: 'image tag', pattern: /(?:ghcr\.io\/hector-ae21|hectorarrechea)\/sharedgraph:(\d+\.\d+\.\d+)/gu },
+  { name: 'archive name', pattern: /sharedgraph-(\d+\.\d+\.\d+)-(?:linux|macos|windows)-/gu },
   { name: 'validated patch declaration', pattern: /validated_application_version: "(\d+\.\d+\.\d+)"/gu },
 ];
 

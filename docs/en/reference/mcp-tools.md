@@ -9,6 +9,41 @@ description: The tools of the Sharedgraph MCP server, their arguments and their 
 [Codex, Cursor, Gemini CLI and GitHub Copilot CLI](../guides/coding-agents.md). It answers the
 2026-07-28 revision of the Model Context Protocol and the 2025-06-18 and 2025-11-25 ones.
 
+## MCP registry
+
+The server is listed in the MCP registry as `io.github.hector-ae21/sharedgraph`, since 1.3.0.
+The entry starts the npm package with the argument `mcp`, over standard input and output, so it
+needs Node.js 24 or later and Git 2.38 or later.
+
+## Run the server from the image
+
+For an MCP client, the command is `docker run -i --rm`, with the volumes of the
+[container image](../getting-started/installation.md), and the argument `mcp`. Write the absolute
+path of your project:
+
+```json
+{
+  "mcpServers": {
+    "sharedgraph": {
+      "command": "docker",
+      "args": [
+        "run", "-i", "--rm",
+        "-v", "/home/ada/app:/work:ro",
+        "-v", "sharedgraph:/home/node/.sharedgraph",
+        "ghcr.io/hector-ae21/sharedgraph:1.3.0",
+        "mcp"
+      ]
+    }
+  }
+}
+```
+
+The project is mounted at `/work`, where the server starts. A client that gives its folders as
+roots gives paths of your computer, which do not exist in the container: the call then has to
+pass `cwd` as `/work`.
+
+## Tools
+
 | Tool | Answers | Required | Optional |
 | --- | --- | --- | --- |
 | `callers` | Who calls a function, or constructs a type | `name` | `deep`, `tests`, `limit`, `within`, `cwd` |

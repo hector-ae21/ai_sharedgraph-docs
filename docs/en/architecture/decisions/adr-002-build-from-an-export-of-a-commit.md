@@ -7,7 +7,7 @@ description: The engine reads an archive of one commit and never the working tre
 
 | Attribute | Value |
 | --- | --- |
-| Status | In force in `1.2.0` |
+| Status | In force in `1.3.0` |
 | First version that shows it | `0.1.0`, released on 2026-12-27 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 
 ## Context

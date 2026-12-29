@@ -84,5 +84,5 @@ hint: Install it, or set its path under engines in config.yml.
 ## Add an engine
 
 An engine is a small adapter. See
-[Adding an engine](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.2.0/docs/adding-an-engine.md)
+[Adding an engine](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.3.0/docs/adding-an-engine.md)
 in the repository of the tool.

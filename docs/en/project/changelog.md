@@ -1,9 +1,30 @@
 ---
 title: Changelog
-description: Changes of each version of Sharedgraph, from 0.1.0 to 1.2.0.
+description: Changes of each version of Sharedgraph, from 0.1.0 to 1.3.0.
 ---
 
 # Changelog
+
+## 1.3.0 - 2026-12-29
+
+### Added
+
+- A [single executable](../getting-started/installation.md) for Linux, macOS and Windows, on x64
+  and arm64, attached to each GitHub release. It needs no Node.js.
+- A container image, `ghcr.io/hector-ae21/sharedgraph` and `hectorarrechea/sharedgraph` on Docker
+  Hub, to query graphs and serve them over MCP.
+- The MCP server is listed in the MCP registry as
+  [`io.github.hector-ae21/sharedgraph`](../reference/mcp-tools.md#mcp-registry).
+
+### Changed
+
+- `directory/sharedgraph` only holds the queries: publishing and checking a store are left to the
+  full edition.
+
+### Fixed
+
+- A reader that closes the pipe early, as `head` does, no longer ends the command with an
+  `EPIPE` stack trace.
 
 ## 1.2.0 - 2026-12-29
 

@@ -7,7 +7,7 @@ description: What a clone or a store holds is data, never a program and never ou
 
 | Attribute | Value |
 | --- | --- |
-| Status | In force in `1.2.0` |
+| Status | In force in `1.3.0` |
 | First version that shows it | `0.1.0`, released on 2026-12-27 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)); made stricter in `1.0.0` |
 | Reason | Stated in the [security policy](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/.github/SECURITY.md) |
 

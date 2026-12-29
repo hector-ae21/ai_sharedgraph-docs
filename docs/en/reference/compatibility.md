@@ -12,11 +12,15 @@ earlier version, see [Update from 0.x](../guides/update-from-0x.md).
 
 | Program | Versions |
 | --- | --- |
-| Node.js | 24 and newer. Tests run with 24 and 26 on Linux and Windows, and with 24 on macOS |
+| Node.js, for the npm package | 24 and newer. Tests run with 24 and 26 on Linux and Windows, and with 24 on macOS |
 | Git | 2.38 and newer. Tests run with 2.38.0 on Linux and with the current Git of the CI runners |
 | OpenSSH, only for signatures | 8.3 and newer |
 | graphify | 0.9.134 and later 0.9.x |
 | codebase-memory-mcp | 0.13.0, tried on Linux x86_64 only |
+
+Since 1.3.0 there are also executables for Linux, macOS and Windows on x64 and arm64, and a
+container image for `linux/amd64` and `linux/arm64`. Both bring their own Node.js. The Linux
+executables need glibc; see [Linux executables](../getting-started/installation.md#linux-executables).
 
 Dropping a version listed here needs a major version. A minor version may add some.
 

@@ -52,7 +52,7 @@ A new store starts with `graphify`, `none` and these exclusions: `*.svg`, `*.loc
 `package-lock.json`, `pnpm-lock.yaml`, `*.min.js`, `dist/**`, `build/**`. Unknown keys are errors.
 Commands that edit the file keep its comments and the order of its keys. Do not put passwords or
 tokens in a URL: use a Git credential helper or SSH. The
-[schemas](https://github.com/hector-ae21/ai_sharedgraph/tree/v1.2.0/schemas) folder holds a JSON
+[schemas](https://github.com/hector-ae21/ai_sharedgraph/tree/v1.3.0/schemas) folder holds a JSON
 Schema of the file.
 
 ## config.yml { #config-yml }

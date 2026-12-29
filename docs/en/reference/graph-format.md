@@ -69,7 +69,7 @@ In a store without `layout`, it is the branch `graph/<project>`. See the
 }
 ```
 
-The [schemas](https://github.com/hector-ae21/ai_sharedgraph/tree/v1.2.0/schemas) folder holds a
+The [schemas](https://github.com/hector-ae21/ai_sharedgraph/tree/v1.3.0/schemas) folder holds a
 JSON Schema of it. A graph with a higher `formatVersion` is refused with `graph.version`, and
 `publish` and `sync` do not write over it.
 
@@ -91,7 +91,7 @@ A JSON object with `nodes` and `links` (`edges` is also read).
 | `source_file`, `source_location` | For calls, where the call is written |
 
 Other properties of nodes and edges depend on the engine and are not stable. See
-[Adding an engine](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.2.0/docs/adding-an-engine.md).
+[Adding an engine](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.3.0/docs/adding-an-engine.md).
 
 ## Checks on download
 

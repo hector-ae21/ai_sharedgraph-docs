@@ -102,4 +102,6 @@ Settings and local copies stay in ~/.sharedgraph; delete it to remove them.
 entrada y la salida estándar, en la revisión 2026-07-28 y en las revisiones 2025-06-18 y
 2025-11-25. Puedes añadirlo a mano a cualquier cliente que arranque servidores así: el comando
 es `sharedgraph` y el argumento `mcp`. Sus herramientas están en
-[Herramientas MCP](../reference/mcp-tools.md).
+[Herramientas MCP](../reference/mcp-tools.md),
+con su entrada en el [registro MCP](../reference/mcp-tools.md#mcp-registry) y cómo
+[ejecutarlo desde la imagen](../reference/mcp-tools.md#run-the-server-from-the-image).

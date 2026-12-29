@@ -8,7 +8,8 @@ description: Install Sharedgraph into Claude Code, Codex, Cursor, Gemini CLI and
 ## Install into the agents of this computer
 
 Install the [command](../getting-started/installation.md) first, and do not run `setup` through
-`npx`: the entry it writes holds the absolute paths of Node.js and of Sharedgraph.
+`npx`: the entry it writes holds the absolute paths of Node.js and of Sharedgraph, or that of the
+executable.
 
 1. See what would change.
 
@@ -100,4 +101,6 @@ Settings and local copies stay in ~/.sharedgraph; delete it to remove them.
 `sharedgraph mcp` speaks the [Model Context Protocol](https://modelcontextprotocol.io) on
 standard input and output, in the 2026-07-28 revision and in the 2025-06-18 and 2025-11-25
 ones. You can add it by hand to any client that starts such servers: the command is
-`sharedgraph` and the argument `mcp`. Its tools are in [MCP tools](../reference/mcp-tools.md).
+`sharedgraph` and the argument `mcp`. Its tools are in [MCP tools](../reference/mcp-tools.md),
+with its entry in the [MCP registry](../reference/mcp-tools.md#mcp-registry) and how to
+[run it from the image](../reference/mcp-tools.md#run-the-server-from-the-image).

@@ -7,7 +7,7 @@ description: A graph with a finding does not leave the computer, and known token
 
 | Attribute | Value |
 | --- | --- |
-| Status | In force in `1.2.0` |
+| Status | In force in `1.3.0` |
 | First version that shows it | `0.3.0`, released on 2026-12-28 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 
 ## Context

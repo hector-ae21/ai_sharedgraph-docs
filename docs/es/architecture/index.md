@@ -7,7 +7,7 @@ description: Recorre los requisitos, la estructura del software, el comportamien
 
 Estas vistas explican cómo Sharedgraph `1.x` convierte un commit de un proyecto en un
 grafo, lo comparte en un repositorio Git y responde preguntas con él. Describen la
-versión `1.2.0` y se han escrito a partir de su código y sus pruebas.
+versión `1.3.0` y se han escrito a partir de su código y sus pruebas.
 
 Cada diagrama se dibuja desde un código PlantUML versionado. El sitio sirve ficheros SVG
 estáticos y no envía nada a un servicio de diagramas externo.

@@ -15,6 +15,9 @@ test('rejects every kind of stale reference', () => {
     'sharedgraph@0.9.9',
     'https://github.com/hector-ae21/ai_sharedgraph/blob/v0.9.9/schemas',
     'validated_application_version: "0.9.9"',
+    'docker run ghcr.io/hector-ae21/sharedgraph:0.9.9 pull',
+    'docker run hectorarrechea/sharedgraph:0.9.9 pull',
+    'tar -xzf sharedgraph-0.9.9-linux-x64.tar.gz',
   ]) {
     const pages = new Map([['a.md', reference]]);
     assert.throws(() => validatePins({ pinned: '1.0.0', pages }), /names 0\.9\.9, not 1\.0\.0/u);

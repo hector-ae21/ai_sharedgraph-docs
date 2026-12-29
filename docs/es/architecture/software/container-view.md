@@ -17,7 +17,7 @@ description: Los procesos y los almacenes de datos de Sharedgraph 1.x y lo que c
 
 | Contenedor | Tecnología | Responsabilidad |
 | --- | --- | --- |
-| `sharedgraph` | Un proceso de Node.js para cada comando | Todo lo que hace un comando. Termina cuando termina el comando. |
+| `sharedgraph` | Un proceso por comando, sobre Node.js: el instalado, o el del ejecutable o la imagen | Todo lo que hace un comando. Termina cuando termina el comando. |
 | Servidor MCP | El mismo programa, ejecutando `sharedgraph mcp` | Convertir llamadas a herramientas en comandos hasta que se cierra su entrada |
 | Hook de sesión | Un script pequeño del plugin | Encontrar el comando instalado e iniciarlo |
 | Motor | Un programa independiente | Convertir una carpeta de código en un grafo |
