@@ -69,7 +69,7 @@ un almacén sin `layout`, es la rama `graph/<project>`. Consulta la
 }
 ```
 
-La carpeta [schemas](https://github.com/hector-ae21/ai_sharedgraph/tree/v1.1.0/schemas) contiene
+La carpeta [schemas](https://github.com/hector-ae21/ai_sharedgraph/tree/v1.2.0/schemas) contiene
 un JSON Schema. Un grafo con un `formatVersion` mayor se rechaza con `graph.version`, y `publish`
 y `sync` no escriben sobre él.
 
@@ -91,7 +91,7 @@ Un objeto JSON con `nodes` y `links` (también se lee `edges`).
 | `source_file`, `source_location` | En las llamadas, dónde está escrita |
 
 Las demás propiedades de nodos y aristas dependen del motor y no son estables. Consulta
-[Adding an engine](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.1.0/docs/adding-an-engine.md).
+[Adding an engine](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.2.0/docs/adding-an-engine.md).
 
 ## Comprobaciones al descargar { #checks-on-download }
 

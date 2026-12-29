@@ -7,7 +7,7 @@ description: A store keeps all its graphs in one branch without history, with a 
 
 | Attribute | Value |
 | --- | --- |
-| Status | In force in `1.1.0` |
+| Status | In force in `1.2.0` |
 | First version that shows it | `1.1.0` ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 | Replaces | [ADR-004](adr-004-one-commit-without-history-per-graph.md), for stores with `layout: folders` |
 

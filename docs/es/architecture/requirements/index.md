@@ -5,7 +5,7 @@ description: Las páginas que dicen para qué sirve Sharedgraph 1.x, quién lo u
 
 # Requisitos
 
-Estas páginas describen la versión `1.1.0` tal como la muestran su código y sus pruebas.
+Estas páginas describen la versión `1.2.0` tal como la muestran su código y sus pruebas.
 La [referencia](../../reference/commands.md) lista cada opción. Aquí encuentras para qué
 sirve un comando y qué promete.
 

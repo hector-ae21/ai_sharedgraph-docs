@@ -12,7 +12,7 @@ sigue funcionando con él. Los almacenes nuevos guardan todos los grafos en una 
 
 ## Antes de empezar { #before-you-start }
 
-- Instala la 1.1.0 en todos los equipos que usen el almacén. La 1.0.x no puede usar un almacén ya
+- Instala la 1.2.0 en todos los equipos que usen el almacén. La 1.0.x no puede usar un almacén ya
   cambiado. Falla así:
 
     ```text
@@ -58,7 +58,7 @@ sigue funcionando con él. Los almacenes nuevos guardan todos los grafos en una 
     se ejecuta el comando no se pierde: el comando vuelve a leer las ramas antes de borrarlas. Una
     rama que no se puede leer se queda, y el comando dice por qué.
 
-3. Escribe de nuevo la tarea programada, si el almacén tiene una, para que instale la 1.1.0:
+3. Escribe de nuevo la tarea programada, si el almacén tiene una, para que instale la 1.2.0:
 
     ```console
     sharedgraph init https://github.com/acme/graphs.git --ci github

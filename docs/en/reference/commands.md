@@ -373,6 +373,8 @@ current shop 80e1229e01
 3 projects: 1 published, 2 up to date, 0 failed
 ```
 
+A branch other than the listed one that has nothing to analyze is reported as `empty`, which is not a failure.
+
 Exit codes: `0` done, `1` a project or the command failed, `2` wrong usage.
 
 ### `sharedgraph pull`

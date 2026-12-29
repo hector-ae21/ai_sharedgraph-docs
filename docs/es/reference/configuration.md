@@ -52,7 +52,7 @@ Un almacén nuevo empieza con `graphify`, `none` y estas exclusiones: `*.svg`, `
 `package-lock.json`, `pnpm-lock.yaml`, `*.min.js`, `dist/**`, `build/**`. Las claves desconocidas
 son un error. Los comandos que editan el fichero conservan sus comentarios y el orden de sus
 claves. No pongas contraseñas ni tokens en una URL: usa un asistente de credenciales de Git o
-SSH. La carpeta [schemas](https://github.com/hector-ae21/ai_sharedgraph/tree/v1.1.0/schemas)
+SSH. La carpeta [schemas](https://github.com/hector-ae21/ai_sharedgraph/tree/v1.2.0/schemas)
 contiene un JSON Schema del fichero.
 
 ## config.yml { #config-yml }

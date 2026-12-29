@@ -1,9 +1,17 @@
 ---
 title: Registro de cambios
-description: Cambios de cada versión de Sharedgraph, de la 0.1.0 a la 1.1.0.
+description: Cambios de cada versión de Sharedgraph, de la 0.1.0 a la 1.2.0.
 ---
 
 # Registro de cambios { #changelog }
+
+## 1.2.0 - 2026-12-29 { #120 }
+
+### Cambiado { #changed-120 }
+
+- Una rama sin nada que analizar, salvo la listada, ya no hace fallar a `sync`. Tiene el estado
+  [`empty`](../guides/protected-branches.md#branches-with-nothing-to-analyze), también en
+  `--json`, y se quita el grafo que tuviera de un commit anterior.
 
 ## 1.1.0 - 2026-12-29 { #110 }
 

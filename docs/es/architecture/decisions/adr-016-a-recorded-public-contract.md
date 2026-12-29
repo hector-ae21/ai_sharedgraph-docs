@@ -7,7 +7,7 @@ description: Lo que 1.x promete conservar es un fichero, y una prueba falla cuan
 
 | Atributo | Valor |
 | --- | --- |
-| Estado | En vigor en `1.1.0` |
+| Estado | En vigor en `1.2.0` |
 | Primera versión que lo muestra | `1.0.0`, publicada el 2026-12-28 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 
 ## Contexto { #context }

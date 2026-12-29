@@ -7,7 +7,7 @@ description: El hook responde con lo que hay en el equipo, y una actualización 
 
 | Atributo | Valor |
 | --- | --- |
-| Estado | En vigor en `1.1.0` |
+| Estado | En vigor en `1.2.0` |
 | Primera versión que lo muestra | `0.1.0`, publicada el 2026-12-27 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)); las esperas tras un fallo desde `0.2.0` |
 
 ## Contexto { #context }

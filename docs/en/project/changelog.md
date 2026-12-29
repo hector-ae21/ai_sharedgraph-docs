@@ -1,9 +1,17 @@
 ---
 title: Changelog
-description: Changes of each version of Sharedgraph, from 0.1.0 to 1.1.0.
+description: Changes of each version of Sharedgraph, from 0.1.0 to 1.2.0.
 ---
 
 # Changelog
+
+## 1.2.0 - 2026-12-29
+
+### Changed
+
+- A branch with nothing to analyze, other than the listed one, no longer makes `sync` fail. It has
+  the state [`empty`](../guides/protected-branches.md#branches-with-nothing-to-analyze), also in
+  `--json`, and a graph it had from an earlier commit is removed.
 
 ## 1.1.0 - 2026-12-29
 

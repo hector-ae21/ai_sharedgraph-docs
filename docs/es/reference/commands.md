@@ -376,6 +376,8 @@ current shop 80e1229e01
 3 projects: 1 published, 2 up to date, 0 failed
 ```
 
+Una rama que no sea la listada y no tenga nada que analizar aparece como `empty`, que no es un fallo.
+
 Códigos de salida: `0` hecho, `1` ha fallado un proyecto o el comando, `2` uso incorrecto.
 
 ### `sharedgraph pull` {#sharedgraph-pull}

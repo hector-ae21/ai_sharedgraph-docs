@@ -7,7 +7,7 @@ description: Una firma sobre meta.json cubre todo el grafo, y ssh-keygen la hace
 
 | Atributo | Valor |
 | --- | --- |
-| Estado | En vigor en `1.1.0` |
+| Estado | En vigor en `1.2.0` |
 | Primera versión que lo muestra | `0.3.0`, publicada el 2026-12-28 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 
 ## Contexto { #context }

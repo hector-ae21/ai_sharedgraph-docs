@@ -7,7 +7,7 @@ description: Lo que contiene un clon o un almacén son datos, nunca un programa 
 
 | Atributo | Valor |
 | --- | --- |
-| Estado | En vigor en `1.1.0` |
+| Estado | En vigor en `1.2.0` |
 | Primera versión que lo muestra | `0.1.0`, publicada el 2026-12-27 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)); más estricta desde `1.0.0` |
 | Motivo | Escrito en la [política de seguridad](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/.github/SECURITY.md) |
 

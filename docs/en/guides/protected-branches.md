@@ -77,6 +77,34 @@ keeps its graph even if the repository loses the branch.
 A project has at most 20 branches with a graph, or `maxBranches`, up to 100. Above that, the
 listed branch and the most recently committed ones are taken, with a warning.
 
+## Branches with nothing to analyze
+
+A selected branch can hold nothing that the engine reads: only a `README.md`, for example, or
+nothing that is left after the exclusions. `sync` reports it as `empty`, and it is not a failure.
+Here `release/2.0` holds only a `README.md`:
+
+```text
+published app main 193ae91f28
+published app release/1.0 193ae91f28
+empty app release/2.0 b966e9ba81
+1 project, 3 graphs: 2 published, 0 up to date, 1 empty, 0 failed
+```
+
+When a branch that had a graph becomes empty, `sync` removes that graph, under the same conditions
+as for a branch that is no longer selected. Here the code of `release/1.0` was deleted:
+
+```text
+current app main 193ae91f28
+empty app release/1.0 9aa4414b76
+removed app release/1.0
+empty app release/2.0 b966e9ba81
+1 project, 3 graphs: 0 published, 1 removed, 1 up to date, 2 empty, 0 failed
+```
+
+An empty branch has no graph to compare with, so every run looks at it again. A dry run builds
+nothing, so it lists such a branch as one it would publish. On the listed branch, having nothing to
+analyze is a failure.
+
 ## Read the list of protected branches
 
 Sharedgraph asks the API of GitHub, GitHub Enterprise or GitLab over HTTPS, with the credential

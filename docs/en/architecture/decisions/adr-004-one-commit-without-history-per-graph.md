@@ -7,7 +7,7 @@ description: A publication replaces the branch of a graph with a commit that has
 
 | Attribute | Value |
 | --- | --- |
-| Status | In force in `1.1.0` for stores without `layout`; replaced by [ADR-017](adr-017-every-graph-in-one-branch.md) for the others |
+| Status | In force in `1.2.0` for stores without `layout`; replaced by [ADR-017](adr-017-every-graph-in-one-branch.md) for the others |
 | First version that shows it | `0.1.0`, released on 2026-12-27 ([changelog](https://github.com/hector-ae21/ai_sharedgraph/blob/v1.x/CHANGELOG.md)) |
 
 ## Context

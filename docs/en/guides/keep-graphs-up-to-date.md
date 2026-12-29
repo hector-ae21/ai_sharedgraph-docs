@@ -47,7 +47,9 @@ back.
 model is `gemini` or `claude` is only built by `sync --yes`.
 
 In a store that keeps [more branches](protected-branches.md), `sync` does the same for each
-selected branch, and removes the graph of a branch that is gone or no longer selected.
+selected branch, and removes the graph of a branch that is gone or no longer selected. A selected
+branch with [nothing to analyze](protected-branches.md#branches-with-nothing-to-analyze) is
+reported as `empty` and is not a failure.
 
 ## Publish again when the branch did not move
 
