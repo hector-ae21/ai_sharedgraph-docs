@@ -13,6 +13,7 @@ test('accepts references that match the documented version', () => {
 test('rejects every kind of stale reference', () => {
   for (const reference of [
     'sharedgraph@0.9.9',
+    'pipx install sharedgraph==0.9.9',
     'https://github.com/hector-ae21/ai_sharedgraph/blob/v0.9.9/schemas',
     'validated_application_version: "0.9.9"',
     'docker run ghcr.io/hector-ae21/sharedgraph:0.9.9 pull',

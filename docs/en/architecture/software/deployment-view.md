@@ -30,7 +30,7 @@ in [compatibility](../../reference/compatibility.md#supported-versions).
 | Way | Brings Node.js | Builds graphs |
 | --- | --- | --- |
 | npm package | No | Yes, with an engine |
-| Executable, also from Homebrew and Scoop | Yes | Yes, with an engine |
+| Executable, also from Homebrew, Scoop and PyPI | Yes | Yes, with an engine |
 | Container image | Yes, and Git | No |
 
 ## Systems

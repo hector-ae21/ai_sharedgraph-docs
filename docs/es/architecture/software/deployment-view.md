@@ -30,7 +30,7 @@ están en [compatibilidad](../../reference/compatibility.md#supported-versions).
 | Forma | Trae Node.js | Construye grafos |
 | --- | --- | --- |
 | Paquete de npm | No | Sí, con un motor |
-| Ejecutable, también con Homebrew y Scoop | Sí | Sí, con un motor |
+| Ejecutable, también con Homebrew, Scoop y PyPI | Sí | Sí, con un motor |
 | Imagen de contenedor | Sí, y Git | No |
 
 ## Sistemas { #systems }
